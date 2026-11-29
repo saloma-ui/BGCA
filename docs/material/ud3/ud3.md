@@ -4,114 +4,59 @@
 
 ## 1. La vida dins la història de la Terra
 
-La Terra té una història de més de **4.500 milions d’anys**. Durant aquest temps han canviat els continents i els oceans, la composició de l’atmosfera, el clima i també els éssers vius que habiten el planeta.
+Durant els més de 4.500 milions d’anys d’història de la Terra han canviat els continents, els oceans, l’atmosfera, el clima i els organismes que habiten el planeta.
 
-A la UD01 vàrem aprendre que aquesta història no es pot observar directament: la reconstruïm a partir de les **evidències conservades en el registre geològic**. Ara utilitzarem aquesta mateixa manera de raonar per centrar-nos en una part concreta de la història terrestre: **la història de la vida**.
+La vida no només s’ha adaptat a aquests canvis, sinó que també ha contribuït a transformar les condicions del planeta.
 
-La pregunta ja no serà només *quan es va formar una roca?* o *quin esdeveniment va passar abans?*. Ens interessarà també saber:
+### 1.1. Com reconstruïm la història de la vida?
 
-- quines evidències indiquen que hi havia vida;
-- com han canviat els organismes al llarg del temps;
-- com la vida ha modificat les condicions del planeta;
-- per què alguns llinatges s’han extingit mentre que d’altres han persistit i s’han diversificat;
-- i com aquesta història explica la biodiversitat actual.
+Com hem vist a la UD01, el passat de la Terra es reconstrueix a partir de les evidències que s’han conservat. Per estudiar la història de la vida disposam de diferents fonts d’informació:
 
-### 1.1. Del registre geològic al registre de la vida
-
-Els organismes del passat no han deixat una crònica escrita de la seva existència. El que podem estudiar són **traces conservades** i altres canvis del registre que poden ser interpretats com a evidències de processos biològics.
-
-Els **fòssils** són una de les fonts principals d’informació. Poden ser restes d’organismes, impressions, motlles, petjades, galeries o altres traces d’activitat biològica. A la UD01 els vàrem utilitzar sobretot per ordenar i correlacionar materials. En aquesta unitat ens interessaran especialment perquè també permeten reconstruir **quins organismes varen existir, com varen canviar les comunitats i quan apareixen o desapareixen determinats llinatges**.
-
-Però els fòssils no són l’única evidència. La història de la vida també es pot investigar combinant informació procedent de:
-
-- **roques i sediments**, que conserven estructures i minerals formats en determinades condicions ambientals;
-- **senyals geoquímiques**, que poden registrar canvis en la composició dels oceans o de l’atmosfera relacionats amb l’activitat biològica;
-- **característiques dels organismes actuals**, incloses semblances anatòmiques, cel·lulars i moleculars que permeten formular hipòtesis sobre el parentiu evolutiu.
-
-Cap d’aquestes fonts, considerada tota sola, proporciona una narració completa. La reconstrucció es fa **integrant evidències diferents** i cercant una explicació compatible amb totes elles.
-
-### 1.2. Un registre incomplet
-
-El registre de la vida és necessàriament incomplet.
-
-La major part dels organismes que han viscut mai no s’han fossilitzat. Perquè una resta o una traça es conservi durant milions d’anys s’han de donar unes condicions poc habituals: enterrament, preservació dels materials, transformació en fòssil i, finalment, que la roca que el conté no sigui destruïda abans que la puguem estudiar.
-
-A més, el mateix registre geològic pot perdre informació per **erosió, metamorfisme, fusió, deformació o manca de sedimentació**. Per això, l’absència d’un fòssil en una capa determinada no demostra automàticament que aquell organisme no existís en aquell moment o en aquella regió.
-
-Aquesta limitació té una conseqüència important: en història de la vida hem de distingir sempre entre:
-
-**allò que les evidències mostren → allò que podem inferir → allò que encara no podem determinar.**
-
-Una reconstrucció científica rigorosa no és la que omple tots els buits, sinó la que reconeix quines conclusions estan ben sostingudes i quines continuen sent incertes.
-
-### 1.3. Canvis que només s’entenen a escala geològica
-
-La major part dels processos que estudiarem no tenen sentit a l’escala temporal d’una vida humana.
-
-Alguns canvis varen necessitar **centenars de milions d’anys**. D’altres varen ser relativament ràpids des del punt de vista geològic però, tot i així, varen durar molt més que qualsevol observació directa possible.
-
-Per orientar-nos utilitzarem algunes grans fites temporals com a punts de referència:
-
-| Moment aproximat | Esdeveniment de referència |
+| Evidència | Informació que ens aporta |
 |---|---|
-| **4,6 Ga** | Formació del Sistema Solar |
-| **4,4–4,3 Ga** | Presència d’oceans molt primerencs a la Terra |
-| **2,7–2,5 Ga** | Fotosíntesi oxigènica ja present |
-| **2,4–2,1 Ga** | Gran Esdeveniment Oxidatiu |
-| **541 Ma** | Inici del Cambrià i gran diversificació d’organismes animals al registre fòssil |
-| **Actualitat** | Biodiversitat resultant de milers de milions d’anys d’evolució, extinció i diversificació |
+| Fòssils | Organismes del passat, diversificacions i extincions. |
+| Roques i sediments | Condicions ambientals del passat. |
+| Senyals geoquímiques | Canvis en la composició dels oceans i de l’atmosfera, alguns relacionats amb l’activitat biològica. |
+| Característiques dels organismes actuals | Parentiu i història evolutiva dels diferents llinatges. |
 
-> **Recorda les unitats**
->
-> - **Ga** = gigaanys = milers de milions d’anys.
-> - **Ma** = milions d’anys.
+El registre geològic i fòssil és **incomplet**. No tots els organismes es fossilitzen ni totes les roques es conserven. Per això, l’absència de fòssils no demostra necessàriament l’absència d’un organisme.
 
-Aquesta taula no és una llista per memoritzar. Serveix per situar esdeveniments que anirem estudiant i, sobretot, per no perdre de vista la **magnitud del temps** que separa uns processos dels altres.
+Reconstruir la història de la vida exigeix combinar evidències i distingir entre allò que observam, allò que podem inferir i allò que encara desconeixem.
+
+### 1.2. La vida a escala del temps geològic
+
+Els grans canvis de la història de la vida s’han produït al llarg de milers de milions d’anys.
+
+| Moment aproximat | Esdeveniment |
+|---|---|
+| 4.600 Ma | Formació del Sistema Solar. |
+| 4.540 Ma | Formació de la Terra. |
+| 3.500 Ma | Evidències de vida microbiana antiga. |
+| Abans de 2.400 Ma | Aparició de la fotosíntesi oxigènica. |
+| 2.400 Ma | Gran Esdeveniment Oxidatiu. |
+| 1.800 Ma | Evidències d’organismes eucariotes antics. |
+| 580 Ma | Diversificació d’organismes macroscòpics de l’Ediacarà. |
+| 539 Ma | Inici del Cambrià i gran diversificació animal. |
+| 470–360 Ma | Colonització progressiva del medi terrestre per plantes i animals. |
+| 252 Ma | Extinció massiva del final del Permià. |
+| 230 Ma | Aparició dels primers dinosaures. |
+| 66 Ma | Extinció del final del Cretaci i diversificacions posteriors. |
+| Actualitat | Biodiversitat resultant d’aquesta història evolutiva. |
+
+**Ma** = milions d’anys.  
+**Ga** = milers de milions d’anys.
+
+Aquestes dates són aproximades i serveixen per situar els esdeveniments, no per memoritzar-los.
 
 ![Figura 1 · Grans fites de la història de la vida dins la història de la Terra](figures/ud03-guia-f01-historia-vida-escala-temporal.png)
 
-<!--
-FIGURA UD03-GUIA-F01
-Funció: figura de referència per a tota la unitat.
+### 1.3. L’evolució no és una escala de progrés
 
-Disseny:
-- línia temporal molt neta, pensada primer per a web però llegible impresa;
-- de la formació de la Terra fins a l'actualitat;
-- no convertir-la en una infografia enciclopèdica;
-- mostrar només grans fites que es desenvolupen després a la guia:
-  Terra primerenca / oceans;
-  vida primerenca (sense fixar una data excessivament precisa);
-  fotosíntesi oxigènica;
-  Gran Esdeveniment Oxidatiu;
-  eucariotes;
-  pluricel·lularitat;
-  Cambrià;
-  grans extincions;
-  biodiversitat actual.
-- destacar visualment que les distàncies temporals són molt desiguals;
-- poc text i cap explicació causal dins la figura.
--->
+L’evolució no segueix un camí lineal des dels organismes més simples fins als més complexos ni té un objectiu final.
 
-### 1.4. La història de la vida no és una escala de progrés
+Els llinatges evolucionen, es ramifiquen, es diversifiquen i, en alguns casos, s’extingeixen. Els organismes actuals representen les branques d’aquesta història evolutiva que han arribat fins al present.
 
-Quan representem la història biològica com una seqüència temporal és fàcil interpretar-la erròniament com un camí lineal:
-
-**formes simples → formes complexes → organismes actuals**
-
-Aquesta representació és enganyosa.
-
-L’evolució no té un objectiu final ni produeix una successió ordenada d’organismes cada vegada «més evolucionats». Els llinatges es **ramifiquen**, canvien, s’extingeixen o persisteixen. Durant gran part de la història terrestre varen coexistir molts tipus d’organismes diferents, i els organismes actuals no constitueixen el final d’una escala, sinó les branques que han arribat fins al present.
-
-Aquesta idea serà especialment important quan estudiem:
-
-- les grans transicions de la biosfera;
-- les extincions i les diversificacions posteriors;
-- els cladogrames i l’arbre de la vida;
-- la biodiversitat actual.
-
-Per tant, la pregunta central de la unitat no serà «quin organisme va ser primer i quin va venir després?» com si cada grup substituís l’anterior. Intentarem reconstruir una història molt més ramificada:
-
-> **com va aparèixer la vida, com va transformar el planeta, com els llinatges han canviat i s’han diversificat i com aquesta història ha produït la biodiversitat actual.**
+La biodiversitat actual és el resultat de tots aquests processos.
 
 ---
 
