@@ -35,5 +35,6 @@ Les fonts i els drets de les figures noves requereixen una revisió individual.
 
 | Fitxer | Tipus | Origen | Autor | Llicència | Escala / observacions | Estat |
 |:--|:--|:--|:--|:--|:--|:--|
+| [Biodiversitat de les Illes Balears.png](https://github.com/saloma-ui/BGCA/blob/main/docs/material/ud3/figures/Biodiversitat%20de%20les%20Illes%20Balears.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [Evidències de l’oxigenació terrestre.png](https://github.com/saloma-ui/BGCA/blob/main/docs/material/ud3/figures/Evide%CC%80ncies%20de%20l%E2%80%99oxigenacio%CC%81%20terrestre.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 <!-- FIGURES_AUTO_FI -->
