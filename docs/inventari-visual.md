@@ -156,7 +156,7 @@ Les figures noves s'afegeixen automàticament al registre i inicialment queden p
 
 El sistema registra les figures noves, però no n'infereix l'autoria ni la llicència.
 
-**Fitxers actuals:** 106 · **Incorporacions:** 6 · **Pendents de verificar:** 6.
+**Fitxers actuals:** 105 · **Incorporacions:** 6 · **Pendents de verificar:** 6.
 
 | Fitxer | Tipus | Origen | Autor | Llicència | Escala / observacions | Estat |
 |:--|:--|:--|:--|:--|:--|:--|
