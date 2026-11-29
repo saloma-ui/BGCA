@@ -270,334 +270,117 @@ Els organismes procariotes, els eucariotes unicel·lulars i els pluricel·lulars
 
 ## 4. Evolució, extincions i noves oportunitats
 
-La història de la vida no és només una successió d’aparicions. Els llinatges **canvien, es ramifiquen, persisteixen durant intervals molt llargs o s’extingeixen**. De vegades aquests canvis són graduals; altres vegades, una crisi ambiental elimina una fracció important de la biodiversitat i altera profundament els ecosistemes.
+La biodiversitat ha canviat al llarg de la història de la Terra com a resultat de l’evolució, la diversificació i l’extinció dels llinatges.
 
-Per interpretar aquests patrons necessitam connectar dues escales diferents:
+### 4.1. Com evolucionen les poblacions?
 
-- els **mecanismes evolutius** que actuen sobre les poblacions;
-- els **patrons del registre fòssil** que observam al llarg de milions d’anys.
+L’**evolució biològica** consisteix en el canvi de les característiques heretables de les poblacions al llarg de les generacions. Els individus no evolucionen durant la seva vida.
 
-Aquesta connexió és essencial per entendre per què una extinció no afecta tots els grups igual, per què sobreviure no significa ser «més evolucionat» i per què, després d’una crisi, alguns llinatges es diversifiquen mentre que d’altres no.
+Les mutacions generen noves variants genètiques i la recombinació contribueix a generar noves combinacions.
 
-### 4.1. Evolucionen les poblacions, no els individus
+La **selecció natural** actua quan existeix variació heretable i determinades variants afavoreixen la supervivència o la reproducció en unes condicions ambientals concretes.
 
-Els individus poden créixer, desenvolupar-se, aprendre o aclimatar-se, però en biologia evolutiva deim que **evolucionen les poblacions**.
-
-Una població conté variació entre els individus. Una part d’aquesta variació és **heretable**, és a dir, pot transmetre’s a la descendència.
-
-Les mutacions introdueixen noves variants genètiques i, en els organismes amb reproducció sexual, la recombinació contribueix a generar noves combinacions d’al·lels.
-
-Si, generació rere generació, canvia la freqüència d’aquestes variants, la població ha evolucionat.
-
-Per tant:
-
-> **evolució biològica = canvi heretable en les poblacions al llarg de les generacions**
-
-Aquesta definició és deliberadament àmplia: no tot canvi evolutiu és conseqüència directa de la selecció natural.
-
-### 4.2. Selecció natural: l’ambient no produeix la característica que «fa falta»
-
-La **selecció natural** pot actuar quan es compleixen tres condicions:
-
-1. els individus d’una població presenten **variació**;
-2. una part d’aquesta variació és **heretable**;
-3. les variants influeixen en la probabilitat de sobreviure i, sobretot, de deixar descendència en unes condicions determinades.
-
-Si una característica heretable afavoreix la reproducció en aquell ambient, les variants associades poden fer-se més freqüents al llarg de les generacions.
-
-Això pot originar una **adaptació**: una característica heretable que augmenta l’èxit reproductiu en un context determinat.
-
-Però la selecció natural no funciona així:
-
-**canvia l’ambient → l’organisme necessita una característica → la característica apareix**
-
-La variació no apareix perquè sigui necessària. La selecció actua sobre variacions que ja existeixen o que apareixen sense anticipar les necessitats futures.
-
-A més, una característica avantatjosa en un ambient pot ser neutra o fins i tot perjudicial en un altre.
-
-> **No existeix una característica universalment «millor». La seva conseqüència depèn del context ambiental.**
+Com a conseqüència, aquestes variants poden augmentar la seva freqüència al llarg de les generacions (figura 7).
 
 ![Figura 7 · De la variació al canvi evolutiu](figures/ud03-guia-f07-variacio-seleccio-poblacions.png)
 
-<!--
-FIGURA UD03-GUIA-F07
-Funció: material de consulta per explicar selecció sense suggerir que l'ambient crea la variació necessària.
+No tot canvi evolutiu és conseqüència de la selecció natural. Les freqüències de les variants genètiques també poden canviar per atzar, especialment en poblacions petites. Aquest procés s’anomena **deriva genètica**.
 
-Disseny:
-- població inicial amb variació heretable;
-- canvi o condició ambiental;
-- diferències en supervivència/reproducció;
-- generació posterior amb freqüències diferents;
-- deixar visibles diverses variants: no representar una substitució necessàriament completa;
-- incorporar una nota visual mínima: "la variació és prèvia a la selecció";
-- evitar personificar la selecció natural.
--->
+### 4.2. Especiació i diversificació
 
-### 4.3. No tot és selecció: atzar i història també importen
+Quan dues poblacions queden aïllades i disminueix l’intercanvi de gens entre elles, poden acumular diferències al llarg de les generacions.
 
-La selecció natural és un mecanisme central de l’evolució, però **no és l’únic**.
+Si arriben a desenvolupar un aïllament reproductiu, poden originar espècies diferents. Aquest procés s’anomena **especiació**.
 
-En poblacions finites, les freqüències de les variants genètiques també poden canviar per **atzar**. Aquest procés s’anomena **deriva genètica** i pot ser especialment important en poblacions petites.
+L’aparició d’innovacions evolutives, la colonització de nous ambients o la desaparició de competidors poden generar **oportunitats ecològiques**.
 
-També importa la història concreta de cada llinatge. Una població només pot evolucionar a partir de:
+Quan un llinatge es diversifica relativament ràpidament i origina espècies adaptades a diferents recursos o ambients, parlam de **radiació adaptativa**.
 
-- la variació que té disponible;
-- les característiques heretades dels seus avantpassats;
-- els canvis ambientals que experimenta;
-- els esdeveniments fortuïts que l’afecten.
+Les oportunitats ecològiques poden afavorir la diversificació, però no la garanteixen.
 
-Aquesta dependència de la història i dels esdeveniments particulars s’anomena sovint **contingència històrica**.
+### 4.3. Grans transicions de la història de la vida
 
-Això és especialment important quan estudiam extincions massives. Que un llinatge sobrevisqui a una crisi no implica necessàriament que fos «superior» als que desaparegueren. Algunes característiques poden haver estat avantatjoses sota aquella crisi concreta i l’atzar també pot haver influït en quines poblacions varen persistir.
+Després de l’aparició dels eucariotes i de la pluricel·lularitat, la vida va experimentar grans diversificacions i va ocupar ambients cada vegada més diversos.
 
-### 4.4. De la divergència a la diversificació
+#### L’Ediacarà i la diversificació cambriana
 
-Quan poblacions d’un mateix llinatge deixen d’intercanviar gens de manera efectiva, poden acumular diferències al llarg del temps.
+Durant l’Ediacarà apareixen al registre fòssil diversos organismes pluricel·lulars macroscòpics, molts dels quals tenien el cos tou.
 
-L’**aïllament geogràfic** és una manera freqüent de reduir aquest intercanvi: una serralada, una illa, un canvi del curs d’un riu o la fragmentació d’un hàbitat poden separar poblacions. Però també poden aparèixer barreres reproductives sense una separació geogràfica completa.
+A partir de l’inici del Cambrià, fa aproximadament 539 Ma, es produí una gran diversificació animal, amb l’aparició al registre fòssil de molts dels grans plans corporals animals.
 
-Si la divergència arriba al punt que les poblacions ja no intercanvien gens de manera efectiva, podem parlar de **formació de llinatges independents** i, segons el concepte d’espècie que utilitzem, d’**especiació**.
+#### La colonització del medi terrestre
 
-Amb el temps, la repetició de processos d’aquest tipus produeix un patró ramificat:
+Durant el Paleozoic, plantes, fongs i diferents grups d’animals varen colonitzar progressivament els continents.
 
-**un llinatge ancestral → dos llinatges → noves ramificacions → diversificació**
+La vida fora de l’aigua va plantejar nous problemes: evitar la dessecació, sostenir el cos, transportar substàncies i reproduir-se.
 
-Aquest patró és la base de l’**arbre de la vida** que estudiarem al bloc següent.
+Algunes innovacions evolutives varen ampliar les possibilitats de vida en aquests ambients:
 
-La diversificació no té una velocitat constant. Alguns llinatges acumulen espècies ràpidament durant determinats intervals, mentre que altres romanen amb poca diversitat o s’extingeixen.
+| Grup | Innovacions evolutives |
+|---|---|
+| Plantes terrestres | Cutícula protectora i estructures reproductores resistents a la dessecació. |
+| Plantes vasculars | Teixits de transport i sosteniment. |
+| Plantes amb llavor | Pol·len i llavors, que redueixen la dependència de l’aigua externa per a la reproducció. |
+| Artròpodes terrestres | Exoesquelet protector i estructures de respiració aèria en diversos llinatges. |
+| Tetràpodes | Extremitats amb dits, posteriorment adaptades al desplaçament terrestre. |
+| Amniotes | Membranes embrionàries que permeten el desenvolupament de l’embrió sense dependre d’un medi aquàtic extern. |
 
-### 4.5. Oportunitats ecològiques i radiacions adaptatives
+#### Les diversificacions del Mesozoic i del Cenozoic
 
-De vegades un llinatge accedeix a recursos, hàbitats o formes de vida que abans estaven poc explotats. Parlam aleshores d’una **oportunitat ecològica**.
+Durant el Mesozoic es varen diversificar els dinosaures, aparegueren els primers mamífers i s’originaren les aus a partir d’un llinatge de dinosaures.
 
-Pot aparèixer, per exemple, quan:
+També es varen diversificar les angiospermes, plantes caracteritzades per les flors i els fruits.
 
-- es colonitza un territori nou;
-- apareix una innovació que permet utilitzar un recurs d’una manera diferent;
-- desapareixen competidors o depredadors;
-- una extinció deixa disponibles espais ecològics que abans ocupaven altres organismes.
+Després de l’extinció massiva del final del Cretaci, nombrosos grups supervivents, entre els quals els mamífers i les aus, varen experimentar importants diversificacions durant el Cenozoic.
 
-En aquestes situacions, un llinatge pot experimentar una diversificació relativament ràpida associada a l’explotació de diferents recursos o ambients. Aquest patró s’anomena **radiació adaptativa**.
+### 4.4. Diversificacions i extincions
 
-Però convé evitar una regla massa simple:
+El registre fòssil permet detectar les aparicions, diversificacions i desaparicions dels diferents grups d’organismes.
 
-**extinció → nínxols buits → radiació adaptativa inevitable**
+Com que és incomplet, la primera aparició coneguda d’un grup no coincideix necessàriament amb el seu origen, ni la darrera aparició amb el moment exacte de la seva extinció.
 
-Una oportunitat ecològica **pot afavorir** la diversificació, però no obliga cap llinatge a diversificar-se. El resultat depèn de la variació disponible, les característiques del grup, la competència, la geografia, l’atzar i molts altres factors.
+La biodiversitat no ha augmentat de manera contínua. Al llarg del temps hi ha hagut episodis de diversificació i de pèrdua de biodiversitat.
 
-Aquesta distinció serà important quan interpretis grups que mostren recuperacions diferents després d’una mateixa crisi.
+Distingim dos grans patrons:
 
-### 4.6. Què ens mostra el registre fòssil sobre la biodiversitat?
+- **Extinció de fons:** desaparició d’espècies al ritme habitual entre les grans crisis.
+- **Extinció massiva:** pèrdua excepcionalment gran de biodiversitat global en un interval geològicament curt.
 
-El registre fòssil permet estudiar patrons a escales temporals que no podem observar directament.
+### 4.5. Les cinc grans extincions massives
 
-Si seguim un grup al llarg d’una successió de roques podem detectar:
+Durant el Fanerozoic s’identifiquen cinc grans episodis d’extinció massiva.
 
-- la seva **primera aparició coneguda**;
-- intervals en què és abundant o divers;
-- canvis en la seva distribució;
-- la seva **darrera aparició coneguda**.
+| Extinció | Edat aproximada | Factors associats |
+|---|---|---|
+| Final de l’Ordovicià | 444 Ma | Glaciació i descens del nivell de la mar. |
+| Devonià tardà | 372–359 Ma | Anòxia oceànica i canvis ambientals. |
+| Final del Permià | 252 Ma | Vulcanisme massiu i alteracions climàtiques i oceàniques. |
+| Final del Triàsic | 201 Ma | Vulcanisme massiu i canvi climàtic. |
+| Final del Cretaci (K–Pg) | 66 Ma | Impacte de Chicxulub i alteracions ambientals globals. |
 
-Si repetim aquesta anàlisi amb molts grups, podem reconstruir canvis generals de biodiversitat.
-
-Però hem de recordar el que ja hem treballat al bloc 1: el registre fòssil és **incomplet i esbiaixat**.
-
-La probabilitat que un organisme deixi fòssils depèn, entre altres factors, de:
-
-- si té parts dures;
-- l’ambient on viu;
-- la rapidesa amb què queda enterrat;
-- la conservació posterior de la roca;
-- la quantitat de materials que hem pogut mostrejar.
-
-Per això:
-
-> **primera aparició al registre ≠ moment exacte d’origen del grup**
-
-i
-
-> **darrera aparició al registre ≠ necessàriament instant exacte de la seva extinció**
-
-Malgrat aquestes limitacions, els patrons repetits en moltes regions i molts grups permeten detectar grans episodis de **diversificació i extinció**.
-
-### 4.7. La biodiversitat no ha augmentat de manera contínua
-
-La diversitat de la vida ha canviat profundament al llarg del temps.
-
-Hi ha intervals de diversificació important. Un exemple és la gran diversificació d’animals que observam al registre del **Cambrià**, a partir de fa uns 541 Ma. Molts grans plans corporals animals apareixen al registre durant un interval geològicament relativament breu, encara que els seus llinatges tenen arrels evolutives anteriors.
-
-Posteriorment, diferents grups varen diversificar-se als oceans i la vida va colonitzar progressivament els ambients continentals.
-
-Però aquesta història no és una línia ascendent regular. La biodiversitat també ha experimentat:
-
-- extincions constants de molts llinatges;
-- crisis regionals;
-- i alguns episodis excepcionals d’extinció global.
-
-
-### 4.8. Extinció de fons i extinció massiva
-
-L’**extinció** forma part de la història normal de la vida. Les espècies apareixen i desapareixen contínuament al llarg del temps geològic.
-
-Anomenam **extinció de fons** la desaparició de llinatges al ritme habitual entre les grans crisis.
-
-Una **extinció massiva**, en canvi, és un episodi en què desapareix una fracció excepcionalment gran de la biodiversitat global en un interval geològicament curt.
-
-S’utilitza sovint com a referència la pèrdua d’aproximadament **tres quartes parts de les espècies** en un interval relativament breu, però no és una frontera matemàtica única que defineixi tots els casos.
-
-Les extincions massives es reconeixen perquè el registre mostra **darreres aparicions concentrades de molts grups diferents** en regions molt separades.
-
-Això no significa que tots els organismes morin al mateix instant ni que tots els ecosistemes responguin exactament igual.
-
-### 4.9. Les cinc grans extincions del Fanerozoic
-
-Durant els darrers aproximadament 540 milions d’anys s’identifiquen cinc crisis especialment importants, conegudes habitualment com **les cinc grans extincions massives**.
-
-| Crisi | Edat aproximada | Alguns canvis associats |
-|---|---:|---|
-| **Final de l’Ordovicià** | ~444 Ma | Glaciació intensa, descens del nivell de la mar i canvis oceànics |
-| **Devonià tardà** | ~372–359 Ma | Diversos polsos d’extinció; anòxia oceànica i canvis climàtics entre els factors implicats |
-| **Final del Permià** | ~252 Ma | Vulcanisme massiu de les Trapps Siberianes, escalfament, acidificació i anòxia oceànica |
-| **Final del Triàsic** | ~201 Ma | Vulcanisme massiu associat a la fragmentació de Pangea, augment de CO₂ i alteracions climàtiques i oceàniques |
-| **Final del Cretaci (K–Pg)** | **66 Ma** | Impacte de Chicxulub, alteracions atmosfèriques i col·lapse de moltes xarxes tròfiques |
-
-Aquesta taula és una síntesi. Les causes d’una extinció massiva no sempre es poden reduir a un únic factor.
-
-Per exemple, el **Devonià tardà** inclou diversos episodis separats i les seves causes continuen sent més difícils de resumir que les del límit K–Pg.
-
-En el cas de l’extinció del final del Permià, el vulcanisme massiu va alterar profundament el cicle del carboni i els oceans. Al final del Cretaci, en canvi, disposam de diverses línies d’evidència que relacionen la crisi amb l’impacte d’un gran asteroide a Chicxulub.
+Les causes d’aquestes crisis poden ser complexes i no sempre es poden atribuir a un únic factor.
 
 ![Figura 8 · Diversificacions i extincions en el registre de la vida](figures/ud03-guia-f08-diversificacions-extincions-registre-vida.png)
 
-<!--
-FIGURA UD03-GUIA-F08
-Funció: integrar en una sola figura la variació de la biodiversitat al llarg del Fanerozoic i la posició de les cinc grans extincions.
+La corba de la figura 8 és un esquema qualitatiu: no representa dades paleontològiques quantitatives ni permet comparar la magnitud de les extincions.
 
-Disseny:
-- gràfic conceptual de diversitat al llarg del Fanerozoic, sense pretendre una reconstrucció quantitativa exacta;
-- mostrar que la biodiversitat no augmenta de manera lineal: hi ha diversificacions, fluctuacions i caigudes;
-- marcar clarament les cinc grans extincions:
-  final de l'Ordovicià (~444 Ma);
-  Devonià tardà (~372–359 Ma);
-  final del Permià (~252 Ma);
-  final del Triàsic (~201 Ma);
-  final del Cretaci / K–Pg (66 Ma);
-- les cinc crisis han d'aparèixer com a caigudes dins el mateix patró general, no com una llista desconnectada;
-- es pot assenyalar l'inici del Cambrià (~541 Ma) com a referència temporal;
-- no afegir percentatges d'extinció ni valors de diversitat no documentats;
-- no incloure causes detallades: aquestes ja es desenvolupen a la taula i al text;
-- indicar discretament que és un "esquema conceptual";
-- aspecte de gràfic científic net, no de pòster.
--->
+### 4.6. Després d’una extinció massiva
 
-### 4.10. Sobreviure a una crisi no significa ser «millor»
+Una crisi ambiental modifica les condicions de vida i afecta de manera desigual els diferents llinatges.
 
-Una extinció massiva modifica les condicions ambientals a una velocitat i una intensitat extraordinàries.
+La supervivència depèn de les característiques dels organismes, de la naturalesa de la crisi i de factors fortuïts. Sobreviure no significa ser més evolucionat.
 
-Això fa que característiques que abans eren neutres o poc importants puguin convertir-se en avantatges, i que adaptacions que havien funcionat durant milions d’anys deixin de ser útils.
+Després d’una extinció massiva, els ecosistemes es reorganitzen. La desaparició de competidors o depredadors pot generar oportunitats ecològiques que afavoreixin la diversificació dels grups supervivents.
 
-La probabilitat de supervivència pot estar relacionada amb factors com:
+#### Un exemple: l’extinció K–Pg
 
-- amplitud geogràfica;
-- tipus d’alimentació;
-- capacitat de viure en ambients diferents;
-- mida corporal;
-- ritme reproductiu;
-- dependència d’hàbitats o recursos molt específics.
+Fa 66 Ma varen desaparèixer els dinosaures no aviaris, els ammonits i molts altres organismes.
 
-Però **cap d’aquestes característiques garanteix la supervivència en totes les crisis**.
+Entre els supervivents hi havia diversos llinatges de mamífers i aus. Durant els milions d’anys següents, aquests grups varen experimentar importants diversificacions.
 
-La causa concreta de la crisi importa. Una característica útil davant un refredament global no necessàriament ajuda davant una anòxia oceànica o un col·lapse de la producció primària.
+Els mamífers no varen aparèixer després de l’extinció dels dinosaures: ja existien molt abans de la crisi.
 
-A més, les poblacions poden desaparèixer o sobreviure per factors contingents.
-
-Per tant, és incorrecte interpretar una extinció així:
-
-**els organismes pitjor adaptats desapareixen i els millors sobreviuen**
-
-És més rigorós dir:
-
-> **una crisi canvia bruscament les condicions de selecció; els efectes depenen de les característiques dels llinatges, de la naturalesa de la crisi i de la contingència històrica.**
-
-### 4.11. Després de la crisi: ecosistemes reorganitzats
-
-Una extinció massiva no només elimina espècies. També pot provocar:
-
-- desaparició de depredadors o competidors;
-- ruptura de xarxes tròfiques;
-- pèrdua d’organismes constructors d’hàbitat;
-- disponibilitat de recursos abans intensament explotats;
-- aparició de noves combinacions ecològiques.
-
-Els ecosistemes posteriors **no són simplement els ecosistemes antics amb menys espècies**. Es reorganitzen.
-
-Durant aquesta reorganització, alguns llinatges supervivents poden ocupar espais ecològics que abans estaven ocupats per altres grups i, eventualment, diversificar-se.
-
-Però hi ha dues idees que hem de separar:
-
-**recuperació ecològica**  
-= reconstrucció de xarxes tròfiques, biomassa i funcionament dels ecosistemes;
-
-**diversificació evolutiva**  
-= aparició i ramificació de nous llinatges.
-
-No són necessàriament processos simultanis ni tenen la mateixa velocitat.
-
-
-### 4.12. Un exemple: la crisi K–Pg i les diversificacions posteriors
-
-Fa **66 Ma**, al límit entre el Cretaci i el Paleogen, es va produir una de les extincions massives més conegudes.
-
-Entre els grups que varen desaparèixer hi havia:
-
-- els **dinosaures no aviaris**;
-- els ammonits;
-- nombrosos organismes planctònics i molts altres llinatges.
-
-Altres grups varen sobreviure, entre ells les **aus**, que són un llinatge de dinosaures, i diversos llinatges de mamífers.
-
-Després de la crisi, els mamífers varen experimentar importants diversificacions ecològiques i taxonòmiques.
-
-Però seria massa simple afirmar:
-
-> «varen desaparèixer els dinosaures i llavors varen aparèixer els mamífers».
-
-Els mamífers **ja existien des de feia més de 100 milions d’anys** abans de l’extinció K–Pg i ja presentaven certa diversitat.
-
-La crisi va eliminar molts llinatges i va reorganitzar els ecosistemes. Això va generar oportunitats que alguns grups supervivents varen poder aprofitar durant els milions d’anys següents.
-
-Aquesta és una diferència important entre **originar un grup** i **afavorir-ne una diversificació posterior**.
-
-### 4.13. I l’actual pèrdua de biodiversitat?
-
-Avui observam una disminució ràpida de nombroses poblacions i l’extinció d’espècies associada principalment a activitats humanes.
-
-Per això és freqüent trobar l’expressió **«sisena extinció massiva»**.
-
-La comparació amb les crisis del passat és útil, però l’hem de formular amb precisió.
-
-Les taxes actuals d’extinció són molt superiors a les taxes de fons estimades per a molts grups, i la velocitat dels canvis ambientals és preocupant. Tanmateix, si utilitzam estrictament el criteri paleontològic d’haver perdut aproximadament tres quartes parts de les espècies, **encara no s’ha assolit aquesta magnitud global**.
-
-Per tant, és més rigorós afirmar que:
-
-> **estam en una crisi de biodiversitat d’origen principalment humà que, si continua, podria arribar a tenir una magnitud comparable a una extinció massiva.**
-
-En aquesta unitat ens interessa sobretot la comparació amb el registre geològic. Les causes actuals de pèrdua de biodiversitat i les estratègies de conservació s’estudiaran amb més profunditat en la unitat d’ecologia i sostenibilitat.
-
----
-
-> **Idees clau del bloc 4**
->
-> - L’**evolució** és el canvi heretable de les poblacions al llarg de les generacions; els individus no evolucionen biològicament durant la seva vida.
-> - La **selecció natural** actua sobre variació heretable existent i el valor d’una característica depèn del context ambiental.
-> - La **deriva genètica** i la **contingència històrica** també contribueixen a explicar l’evolució dels llinatges.
-> - L’aïllament i la divergència poden originar nous llinatges; en determinades circumstàncies poden produir-se **radiacions adaptatives**.
-> - El registre fòssil mostra aparicions, diversificacions i extincions, però és **incomplet i esbiaixat**.
-> - Una **extinció massiva** és una pèrdua excepcionalment gran de biodiversitat global en un interval geològicament curt.
-> - Les cinc grans extincions varen tenir causes i dinàmiques diferents; no totes es poden explicar amb un únic mecanisme.
-> - Sobreviure a una crisi **no significa ser més evolucionat ni universalment millor adaptat**.
-> - Després d’una extinció, els ecosistemes es reorganitzen i alguns llinatges poden diversificar-se aprofitant **oportunitats ecològiques**, però aquesta resposta no és automàtica.
-> - La crisi actual de biodiversitat presenta taxes d’extinció elevades, però no s’ha de confondre sense matisos amb haver completat ja una sisena extinció massiva.
+Per tant, una extinció pot afavorir la diversificació d’un llinatge preexistent sense ser la causa del seu origen.
 
 ---
 
