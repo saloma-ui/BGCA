@@ -2,7 +2,7 @@
 
 **Biologia, Geologia i Ciències Ambientals · 1r de Batxillerat**
 
-## 0. La vida dins la història de la Terra
+## 1. La vida dins la història de la Terra
 
 La Terra té una història de més de **4.500 milions d’anys**. Durant aquest temps han canviat els continents i els oceans, la composició de l’atmosfera, el clima i també els éssers vius que habiten el planeta.
 
@@ -16,7 +16,7 @@ La pregunta ja no serà només *quan es va formar una roca?* o *quin esdevenimen
 - per què alguns llinatges s’han extingit mentre que d’altres han persistit i s’han diversificat;
 - i com aquesta història explica la biodiversitat actual.
 
-### 0.1. Del registre geològic al registre de la vida
+### 1.1. Del registre geològic al registre de la vida
 
 Els organismes del passat no han deixat una crònica escrita de la seva existència. El que podem estudiar són **traces conservades** i altres canvis del registre que poden ser interpretats com a evidències de processos biològics.
 
@@ -30,7 +30,7 @@ Però els fòssils no són l’única evidència. La història de la vida també
 
 Cap d’aquestes fonts, considerada tota sola, proporciona una narració completa. La reconstrucció es fa **integrant evidències diferents** i cercant una explicació compatible amb totes elles.
 
-### 0.2. Un registre incomplet
+### 1.2. Un registre incomplet
 
 El registre de la vida és necessàriament incomplet.
 
@@ -44,7 +44,7 @@ Aquesta limitació té una conseqüència important: en història de la vida hem
 
 Una reconstrucció científica rigorosa no és la que omple tots els buits, sinó la que reconeix quines conclusions estan ben sostingudes i quines continuen sent incertes.
 
-### 0.3. Canvis que només s’entenen a escala geològica
+### 1.3. Canvis que només s’entenen a escala geològica
 
 La major part dels processos que estudiarem no tenen sentit a l’escala temporal d’una vida humana.
 
@@ -92,7 +92,7 @@ Disseny:
 - poc text i cap explicació causal dins la figura.
 -->
 
-### 0.4. La història de la vida no és una escala de progrés
+### 1.4. La història de la vida no és una escala de progrés
 
 Quan representem la història biològica com una seqüència temporal és fàcil interpretar-la erròniament com un camí lineal:
 
@@ -115,7 +115,7 @@ Per tant, la pregunta central de la unitat no serà «quin organisme va ser prim
 
 ---
 
-## 1. De la matèria a la vida
+## 2. De la matèria a la vida
 
 Els éssers vius estan formats pels mateixos elements químics que trobam a la resta de la Terra. No existeix cap «matèria viva» feta d’elements exclusius de la vida. El que és característic dels organismes és **com aquesta matèria s’organitza i interactua**.
 
@@ -125,7 +125,7 @@ Això planteja una de les preguntes més profundes de la biologia:
 
 Respondre-la obliga a distingir dues qüestions relacionades però diferents. La primera és **què caracteritza els éssers vius actuals**. La segona és **com varen poder aparèixer els primers sistemes capaços de mantenir-se, reproduir-se i evolucionar**.
 
-### 1.1. La vida està feta de matèria ordinària
+### 2.1. La vida està feta de matèria ordinària
 
 La matèria dels éssers vius està constituïda principalment per un nombre reduït d’elements químics. Els més abundants són **carboni (C), hidrogen (H), oxigen (O), nitrogen (N), fòsfor (P) i sofre (S)**, encara que els organismes necessiten també altres elements en quantitats menors.
 
@@ -145,7 +145,7 @@ El **carboni** té un paper especialment important perquè pot formar quatre enl
 Però convé evitar una confusió: **orgànic no significa necessàriament produït per un organisme**. Moltes molècules orgàniques senzilles poden formar-se mitjançant processos abiòtics, és a dir, sense intervenció d’éssers vius. Aquesta idea serà important quan estudiem les hipòtesis sobre l’origen de la vida.
 
 
-### 1.2. Organització: la cèl·lula com a unitat bàsica de la vida
+### 2.2. Organització: la cèl·lula com a unitat bàsica de la vida
 
 Podem descriure la matèria biològica en diferents **nivells d’organització**:
 
@@ -165,7 +165,7 @@ Dir que la vida és una **propietat emergent** significa que apareixen propietat
 
 Això també ens adverteix que no podem cercar «la molècula de la vida». Cap biomolècula, per important que sigui, explica tota sola el funcionament d’un organisme.
 
-### 1.3. Què comparteixen els éssers vius?
+### 2.3. Què comparteixen els éssers vius?
 
 No hi ha una única propietat que, considerada tota sola, defineixi sense excepcions què és la vida. El que reconeixem és un **conjunt de característiques que apareixen integrades en els sistemes vius**.
 
@@ -216,7 +216,7 @@ Els individus poden créixer, desenvolupar-se o aclimatar-se, però **no evoluci
 
 Aquesta dificultat per establir una frontera única serà especialment interessant quan estudiem les **formes acel·lulars**, com els virus, a la UD04.
 
-### 1.4. L’origen de la vida és un problema històric
+### 2.4. L’origen de la vida és un problema històric
 
 Sabem estudiar experimentalment organismes actuals, però l’origen de la vida va ocórrer a la Terra primitiva i **no es pot reproduir ni observar directament com un esdeveniment històric**.
 
@@ -250,7 +250,7 @@ Disseny:
 - poc text.
 -->
 
-### 1.5. Poden formar-se molècules orgàniques sense vida?
+### 2.5. Poden formar-se molècules orgàniques sense vida?
 
 Sí. Aquesta és una de les qüestions de l’origen de la vida per a les quals tenim evidències experimentals clares.
 
@@ -287,7 +287,7 @@ C) dues frases molt breus:
 - evitar text llarg i evitar presentar l'atmosfera de l'experiment com la composició demostrada de l'atmosfera primitiva.
 -->
 
-### 1.6. De molècules disperses a compartiments
+### 2.6. De molècules disperses a compartiments
 
 Una cèl·lula no és simplement una dissolució de molècules. Manté els seus components dins un espai delimitat i regula l’intercanvi amb l’exterior.
 
@@ -306,7 +306,7 @@ Aquests sistemes s’utilitzen com a **models de protocèl·lules**.
 
 Una protocèl·lula experimental, però, **no és necessàriament un ésser viu**. Delimitar un compartiment resol només una part del problema. Un sistema viu necessita també mantenir reaccions, gestionar energia, conservar informació i transmetre-la.
 
-### 1.7. El problema de la informació: la hipòtesi del món d’ARN
+### 2.7. El problema de la informació: la hipòtesi del món d’ARN
 
 En les cèl·lules actuals hi ha una divisió funcional aproximada:
 
@@ -327,7 +327,7 @@ Tanmateix, la hipòtesi del món d’ARN **no és una reconstrucció demostrada 
 
 Per això és més correcte parlar d’una **hipòtesi de treball amb suport experimental parcial** que no d’una etapa confirmada de la història terrestre.
 
-### 1.8. Quan pot començar l’evolució?
+### 2.8. Quan pot començar l’evolució?
 
 La química pot produir molècules complexes i estructures autoorganitzades sense que hi hagi vida. El canvi qualitatiu més important apareix quan existeix un sistema que pot:
 
@@ -339,7 +339,7 @@ Aquesta idea és fonamental perquè l’origen de la vida no consisteix únicame
 
 No coneixem el moment exacte ni la seqüència completa que va conduir fins aquí. És probable que entre la química prebiótica i les primeres cèl·lules hi hagués moltes formes intermèdies que no han deixat un registre identificable.
 
-### 1.9. LUCA no va ser necessàriament la primera forma de vida
+### 2.9. LUCA no va ser necessàriament la primera forma de vida
 
 Tots els éssers vius actuals comparteixen característiques molt profundes:
 
@@ -360,7 +360,7 @@ Aquesta distinció ens permet enllaçar l’origen de la vida amb el que estudia
 
 ---
 
-> **Idees clau del bloc 1**
+> **Idees clau del bloc 2**
 >
 > - Els éssers vius no estan formats per una matèria química exclusiva: la vida depèn de l’**organització** i la interacció dels components.
 > - La **cèl·lula** és la unitat bàsica dels sistemes vius actuals i la vida pot entendre’s com una propietat emergent d’aquesta organització.
@@ -372,7 +372,7 @@ Aquesta distinció ens permet enllaçar l’origen de la vida amb el que estudia
 
 ---
 
-## 2. Una biosfera que transforma el planeta
+## 3. Una biosfera que transforma el planeta
 
 Quan varen aparèixer els primers sistemes vius, la Terra ja tenia oceans, atmosfera i una geologia activa. Però la relació entre la vida i el planeta no ha estat unidireccional. Els organismes no només han hagut d’adaptar-se a unes condicions ambientals determinades: **la seva activitat també ha modificat aquestes condicions**.
 
@@ -380,7 +380,7 @@ Un dels exemples més importants és l’oxigen. Avui representa prop del 21 % d
 
 La seva acumulació va ser el resultat d’una llarga interacció entre **innovacions biològiques, processos geoquímics i temps geològic**.
 
-### 2.1. Com sabem que hi havia vida a la Terra antiga?
+### 3.1. Com sabem que hi havia vida a la Terra antiga?
 
 Com més enrere anam en el temps, més difícil és trobar restes directes dels organismes. Les roques més antigues han estat sovint deformades, metamorfosades, erosionades o destruïdes. A més, els primers organismes eren microscòpics i no tenien esquelets ni altres parts dures que fossilitzassin fàcilment.
 
@@ -427,7 +427,7 @@ Disseny:
 - aspecte de làmina científica, no d'infografia carregada.
 -->
 
-### 2.2. Una biosfera sense oxigen lliure abundant
+### 3.2. Una biosfera sense oxigen lliure abundant
 
 Els primers ecosistemes varen existir en una Terra molt diferent de l’actual.
 
@@ -443,7 +443,7 @@ Alguns microorganismes varen desenvolupar formes de **fotosíntesi anoxigènica*
 
 Més endavant va aparèixer una innovació que acabaria tenint conseqüències planetàries: la **fotosíntesi oxigènica**.
 
-### 2.3. La fotosíntesi oxigènica: una innovació que canvia l’entorn
+### 3.3. La fotosíntesi oxigènica: una innovació que canvia l’entorn
 
 La fotosíntesi oxigènica utilitza energia lluminosa per fabricar matèria orgànica a partir de substàncies inorgàniques i allibera **oxigen molecular**.
 
@@ -465,7 +465,7 @@ Això genera una aparent contradicció:
 
 La resposta obliga a diferenciar entre **producció** i **acumulació**.
 
-### 2.4. Produir oxigen no significa acumular-lo
+### 3.4. Produir oxigen no significa acumular-lo
 
 Imaginem un recipient al qual entra aigua però que té diversos desguassos oberts. Encara que hi entri aigua contínuament, el nivell no augmentarà mentre la sortida sigui igual o superior a l’entrada.
 
@@ -507,7 +507,7 @@ Disseny:
 - poc text i fletxes clares.
 -->
 
-### 2.5. Com detectam l’oxigenació d’un planeta antic?
+### 3.5. Com detectam l’oxigenació d’un planeta antic?
 
 No podem prendre una mostra directa de l’atmosfera de fa 2.400 milions d’anys. L’oxigenació s’ha reconstruït a partir de **canvis conservats en les roques**.
 
@@ -581,7 +581,7 @@ Disseny:
 - evitar gràfiques amb valors inventats.
 -->
 
-### 2.6. El Gran Esdeveniment Oxidatiu
+### 3.6. El Gran Esdeveniment Oxidatiu
 
 Anomenam **Gran Esdeveniment Oxidatiu** —o GOE, de l’anglès *Great Oxidation Event*— el gran canvi del sistema Terra durant el qual l’oxigen molecular va començar a mantenir-se de manera persistent a l’atmosfera, aproximadament entre **2,4 i 2,1 Ga**.
 
@@ -599,7 +599,7 @@ però també:
 
 L’oxigen era un producte metabòlic per als organismes que el generaven, però per a molts organismes anaerobis constituïa una substància reactiva i potencialment tòxica. L’augment de l’O₂ va transformar, per tant, els ambients disponibles i les pressions de selecció.
 
-### 2.7. Oxigen i noves possibilitats metabòliques
+### 3.7. Oxigen i noves possibilitats metabòliques
 
 L’oxigen també va obrir una possibilitat energètica molt important: la **respiració aeròbia**.
 
@@ -611,7 +611,7 @@ El que va canviar és que, allà on hi havia oxigen disponible, es va obrir un *
 
 A mesura que l’O₂ atmosfèric augmentava, una part es transformava en **ozó (O₃)** a les capes altes de l’atmosfera. L’ozó absorbeix una part important de la radiació ultraviolada, de manera que el canvi en la composició atmosfèrica també va modificar les condicions de radiació a la superfície.
 
-### 2.8. La cèl·lula eucariota: una nova forma d’organització
+### 3.8. La cèl·lula eucariota: una nova forma d’organització
 
 Durant una gran part de la història de la vida només varen existir organismes procariotes. Més endavant aparegueren les **cèl·lules eucariotes**, caracteritzades per una organització interna més compartimentada, amb nucli i diversos orgànuls delimitats per membranes.
 
@@ -639,7 +639,7 @@ Diverses evidències donen suport a l’origen bacterià de mitocondris i clorop
 
 La teoria endosimbiòtica és, per tant, molt més que una semblança visual entre orgànuls i bacteris: és una explicació sustentada per **evidències estructurals, bioquímiques i moleculars independents**.
 
-### 2.9. Pluricel·lularitat: cooperar i especialitzar-se
+### 3.9. Pluricel·lularitat: cooperar i especialitzar-se
 
 Una altra gran transició de la història de la vida va ser l’aparició de la **pluricel·lularitat**.
 
@@ -661,7 +661,7 @@ La disponibilitat d’oxigen probablement va ampliar les possibilitats energèti
 
 Entre el Gran Esdeveniment Oxidatiu i la diversificació dels grans organismes pluricel·lulars transcorregueren enormes intervals de temps. L’origen i expansió de la pluricel·lularitat depenen de **molts factors biològics i ambientals**, no d’una sola causa.
 
-### 2.10. Les grans transicions no formen una escala lineal
+### 3.10. Les grans transicions no formen una escala lineal
 
 Podem resumir alguns dels grans canvis treballats fins ara:
 
@@ -678,7 +678,7 @@ A més, les transicions no són independents del planeta que les envolta. Cada i
 
 ---
 
-> **Idees clau del bloc 2**
+> **Idees clau del bloc 3**
 >
 > - La vida més antiga es reconstrueix combinant **fòssils, estructures sedimentàries i senyals geoquímiques**; cap evidència aïllada proporciona tota la història.
 > - Durant una gran part de la història terrestre hi va haver vida amb molt poc **O₂ lliure** a l’atmosfera.
@@ -692,7 +692,7 @@ A més, les transicions no són independents del planeta que les envolta. Cada i
 
 ---
 
-## 3. Evolució, extincions i noves oportunitats
+## 4. Evolució, extincions i noves oportunitats
 
 La història de la vida no és només una successió d’aparicions. Els llinatges **canvien, es ramifiquen, persisteixen durant intervals molt llargs o s’extingeixen**. De vegades aquests canvis són graduals; altres vegades, una crisi ambiental elimina una fracció important de la biodiversitat i altera profundament els ecosistemes.
 
@@ -703,7 +703,7 @@ Per interpretar aquests patrons necessitam connectar dues escales diferents:
 
 Aquesta connexió és essencial per entendre per què una extinció no afecta tots els grups igual, per què sobreviure no significa ser «més evolucionat» i per què, després d’una crisi, alguns llinatges es diversifiquen mentre que d’altres no.
 
-### 3.1. Evolucionen les poblacions, no els individus
+### 4.1. Evolucionen les poblacions, no els individus
 
 Els individus poden créixer, desenvolupar-se, aprendre o aclimatar-se, però en biologia evolutiva deim que **evolucionen les poblacions**.
 
@@ -719,7 +719,7 @@ Per tant:
 
 Aquesta definició és deliberadament àmplia: no tot canvi evolutiu és conseqüència directa de la selecció natural.
 
-### 3.2. Selecció natural: l’ambient no produeix la característica que «fa falta»
+### 4.2. Selecció natural: l’ambient no produeix la característica que «fa falta»
 
 La **selecció natural** pot actuar quan es compleixen tres condicions:
 
@@ -757,7 +757,7 @@ Disseny:
 - evitar personificar la selecció natural.
 -->
 
-### 3.3. No tot és selecció: atzar i història també importen
+### 4.3. No tot és selecció: atzar i història també importen
 
 La selecció natural és un mecanisme central de l’evolució, però **no és l’únic**.
 
@@ -774,7 +774,7 @@ Aquesta dependència de la història i dels esdeveniments particulars s’anomen
 
 Això és especialment important quan estudiam extincions massives. Que un llinatge sobrevisqui a una crisi no implica necessàriament que fos «superior» als que desaparegueren. Algunes característiques poden haver estat avantatjoses sota aquella crisi concreta i l’atzar també pot haver influït en quines poblacions varen persistir.
 
-### 3.4. De la divergència a la diversificació
+### 4.4. De la divergència a la diversificació
 
 Quan poblacions d’un mateix llinatge deixen d’intercanviar gens de manera efectiva, poden acumular diferències al llarg del temps.
 
@@ -790,7 +790,7 @@ Aquest patró és la base de l’**arbre de la vida** que estudiarem al bloc seg
 
 La diversificació no té una velocitat constant. Alguns llinatges acumulen espècies ràpidament durant determinats intervals, mentre que altres romanen amb poca diversitat o s’extingeixen.
 
-### 3.5. Oportunitats ecològiques i radiacions adaptatives
+### 4.5. Oportunitats ecològiques i radiacions adaptatives
 
 De vegades un llinatge accedeix a recursos, hàbitats o formes de vida que abans estaven poc explotats. Parlam aleshores d’una **oportunitat ecològica**.
 
@@ -811,7 +811,7 @@ Una oportunitat ecològica **pot afavorir** la diversificació, però no obliga 
 
 Aquesta distinció serà important quan interpretis grups que mostren recuperacions diferents després d’una mateixa crisi.
 
-### 3.6. Què ens mostra el registre fòssil sobre la biodiversitat?
+### 4.6. Què ens mostra el registre fòssil sobre la biodiversitat?
 
 El registre fòssil permet estudiar patrons a escales temporals que no podem observar directament.
 
@@ -824,7 +824,7 @@ Si seguim un grup al llarg d’una successió de roques podem detectar:
 
 Si repetim aquesta anàlisi amb molts grups, podem reconstruir canvis generals de biodiversitat.
 
-Però hem de recordar el que ja hem treballat al bloc 0: el registre fòssil és **incomplet i esbiaixat**.
+Però hem de recordar el que ja hem treballat al bloc 1: el registre fòssil és **incomplet i esbiaixat**.
 
 La probabilitat que un organisme deixi fòssils depèn, entre altres factors, de:
 
@@ -844,7 +844,7 @@ i
 
 Malgrat aquestes limitacions, els patrons repetits en moltes regions i molts grups permeten detectar grans episodis de **diversificació i extinció**.
 
-### 3.7. La biodiversitat no ha augmentat de manera contínua
+### 4.7. La biodiversitat no ha augmentat de manera contínua
 
 La diversitat de la vida ha canviat profundament al llarg del temps.
 
@@ -859,7 +859,7 @@ Però aquesta història no és una línia ascendent regular. La biodiversitat ta
 - i alguns episodis excepcionals d’extinció global.
 
 
-### 3.8. Extinció de fons i extinció massiva
+### 4.8. Extinció de fons i extinció massiva
 
 L’**extinció** forma part de la història normal de la vida. Les espècies apareixen i desapareixen contínuament al llarg del temps geològic.
 
@@ -873,7 +873,7 @@ Les extincions massives es reconeixen perquè el registre mostra **darreres apar
 
 Això no significa que tots els organismes morin al mateix instant ni que tots els ecosistemes responguin exactament igual.
 
-### 3.9. Les cinc grans extincions del Fanerozoic
+### 4.9. Les cinc grans extincions del Fanerozoic
 
 Durant els darrers aproximadament 540 milions d’anys s’identifiquen cinc crisis especialment importants, conegudes habitualment com **les cinc grans extincions massives**.
 
@@ -914,7 +914,7 @@ Disseny:
 - aspecte de gràfic científic net, no de pòster.
 -->
 
-### 3.10. Sobreviure a una crisi no significa ser «millor»
+### 4.10. Sobreviure a una crisi no significa ser «millor»
 
 Una extinció massiva modifica les condicions ambientals a una velocitat i una intensitat extraordinàries.
 
@@ -943,7 +943,7 @@ Per tant, és incorrecte interpretar una extinció així:
 
 > **una crisi canvia bruscament les condicions de selecció; els efectes depenen de les característiques dels llinatges, de la naturalesa de la crisi i de la contingència històrica.**
 
-### 3.11. Després de la crisi: ecosistemes reorganitzats
+### 4.11. Després de la crisi: ecosistemes reorganitzats
 
 Una extinció massiva no només elimina espècies. També pot provocar:
 
@@ -968,7 +968,7 @@ Però hi ha dues idees que hem de separar:
 No són necessàriament processos simultanis ni tenen la mateixa velocitat.
 
 
-### 3.12. Un exemple: la crisi K–Pg i les diversificacions posteriors
+### 4.12. Un exemple: la crisi K–Pg i les diversificacions posteriors
 
 Fa **66 Ma**, al límit entre el Cretaci i el Paleogen, es va produir una de les extincions massives més conegudes.
 
@@ -992,7 +992,7 @@ La crisi va eliminar molts llinatges i va reorganitzar els ecosistemes. Això va
 
 Aquesta és una diferència important entre **originar un grup** i **afavorir-ne una diversificació posterior**.
 
-### 3.13. I l’actual pèrdua de biodiversitat?
+### 4.13. I l’actual pèrdua de biodiversitat?
 
 Avui observam una disminució ràpida de nombroses poblacions i l’extinció d’espècies associada principalment a activitats humanes.
 
@@ -1010,7 +1010,7 @@ En aquesta unitat ens interessa sobretot la comparació amb el registre geològi
 
 ---
 
-> **Idees clau del bloc 3**
+> **Idees clau del bloc 4**
 >
 > - L’**evolució** és el canvi heretable de les poblacions al llarg de les generacions; els individus no evolucionen biològicament durant la seva vida.
 > - La **selecció natural** actua sobre variació heretable existent i el valor d’una característica depèn del context ambiental.
@@ -1025,7 +1025,7 @@ En aquesta unitat ens interessa sobretot la comparació amb el registre geològi
 
 ---
 
-## 4. L’arbre de la vida: parentiu, evolució i classificació
+## 5. L’arbre de la vida: parentiu, evolució i classificació
 
 La biodiversitat actual conté milions d’espècies amb formes, mides i maneres de viure molt diferents. Aquesta diversitat, però, no és un conjunt de peces independents: tots els organismes formen part d’una **història evolutiva comuna**.
 
@@ -1038,9 +1038,9 @@ Reconstruir aquesta història significa intentar respondre preguntes com:
 
 La representació d’aquesta història ramificada és el que anomenam, en sentit ampli, **arbre de la vida**.
 
-### 4.1. Tots els éssers vius actuals comparteixen una història
+### 5.1. Tots els éssers vius actuals comparteixen una història
 
-En el bloc 1 vàrem veure que tots els organismes cel·lulars comparteixen característiques molt profundes: material genètic basat en àcids nucleics, ribosomes, un codi genètic gairebé universal i molts mecanismes bioquímics fonamentals.
+En el bloc 2 vàrem veure que tots els organismes cel·lulars comparteixen característiques molt profundes: material genètic basat en àcids nucleics, ribosomes, un codi genètic gairebé universal i molts mecanismes bioquímics fonamentals.
 
 Aquestes semblances s’expliquen millor si els organismes actuals comparteixen **avantpassats comuns**.
 
@@ -1056,7 +1056,7 @@ Per això, una manera més adequada de representar la història de la vida és:
 
 Moltes branques s’han extingit. Les espècies actuals són només els extrems de les branques que han arribat fins al present.
 
-### 4.2. Què representa un cladograma?
+### 5.2. Què representa un cladograma?
 
 Un **cladograma** és un diagrama que representa una **hipòtesi de parentiu evolutiu** entre organismes o grups d’organismes.
 
@@ -1114,7 +1114,7 @@ Disseny:
 - no utilitzar "més evolucionat", "superior" ni "inferior".
 -->
 
-### 4.3. La forma del dibuix pot enganyar
+### 5.3. La forma del dibuix pot enganyar
 
 Els cladogrames es poden dibuixar de moltes maneres sense modificar la hipòtesi evolutiva que representen.
 
@@ -1172,7 +1172,7 @@ En alguns arbres filogenètics, la longitud de les branques pot representar temp
 
 Per tant, no hem d’interpretar una branca com a «més antiga», «més llarga» o «més evolucionada» si el diagrama no proporciona explícitament una escala.
 
-### 4.4. Què és un clade?
+### 5.4. Què és un clade?
 
 Un **clade** és un grup format per:
 
@@ -1213,7 +1213,7 @@ Disseny:
 - el text del material ja pot aportar l'exemple dels rèptils/aus.
 -->
 
-### 4.5. Quines característiques ens informen sobre el parentiu?
+### 5.5. Quines característiques ens informen sobre el parentiu?
 
 Per reconstruir un arbre filogenètic comparam **caràcters**.
 
@@ -1259,7 +1259,7 @@ Disseny:
 - evitar dir simplement "òrgans anàlegs" sense mostrar el procés evolutiu.
 -->
 
-### 4.6. Caràcters ancestrals i caràcters derivats
+### 5.6. Caràcters ancestrals i caràcters derivats
 
 No basta saber que diversos organismes comparteixen una característica. També interessa saber **quan va aparèixer dins l’arbre**.
 
@@ -1277,7 +1277,7 @@ Per això, en una anàlisi filogenètica:
 
 > **no comptam simplement quantes semblances hi ha; intentam determinar quines semblances informen realment sobre ramificacions concretes.**
 
-### 4.7. Com sabem quin estat és ancestral?
+### 5.7. Com sabem quin estat és ancestral?
 
 Per interpretar els caràcters sovint comparam el grup que volem estudiar amb un **grup extern** (*outgroup*).
 
@@ -1287,7 +1287,7 @@ Si tots els membres del grup extern presenten un estat del caràcter i només un
 
 Aquesta inferència no és infal·lible. Els caràcters poden perdre’s, aparèixer repetidament o canviar més d’una vegada. Per això els arbres moderns no es construeixen a partir d’una sola característica.
 
-### 4.8. Les molècules també conserven història evolutiva
+### 5.8. Les molècules també conserven història evolutiva
 
 Durant molt de temps, les classificacions es varen basar principalment en característiques observables:
 
@@ -1312,7 +1312,7 @@ En general, dues seqüències molt semblants poden indicar un parentiu relativam
 
 Per això, les filogènies modernes solen combinar **moltes dades moleculars** i, quan és possible, també evidències morfològiques, paleontològiques i biogeogràfiques.
 
-### 4.9. Un arbre filogenètic és una hipòtesi científica
+### 5.9. Un arbre filogenètic és una hipòtesi científica
 
 Un cladograma no és una fotografia directa del passat.
 
@@ -1329,7 +1329,7 @@ Això no significa que la classificació sigui arbitrària. Significa que, com q
 
 Una classificació pot canviar encara que els organismes no hagin canviat: el que ha canviat és **la nostra reconstrucció de la seva història**.
 
-### 4.10. Classificar i reconstruir el parentiu no són exactament el mateix
+### 5.10. Classificar i reconstruir el parentiu no són exactament el mateix
 
 **Classificar** és ordenar la diversitat en grups i assignar-hi noms.
 
@@ -1345,7 +1345,7 @@ Aquestes categories ens permeten ordenar i comunicar la informació, però no he
 
 El que té significat evolutiu directe és sobretot **la posició dels grups dins l’arbre i els avantpassats comuns que comparteixen**.
 
-### 4.11. Espècies i noms científics
+### 5.11. Espècies i noms científics
 
 L’**espècie** és la unitat bàsica que utilitzam habitualment per descriure la biodiversitat, però definir què és una espècie no sempre és senzill.
 
@@ -1372,7 +1372,7 @@ El nom del gènere comença amb majúscula; l’epítet específic, amb minúscu
 
 El nom científic no explica per si mateix tota la filogènia, però proporciona una manera internacional i relativament estable d’identificar una espècie.
 
-### 4.12. Els grans llinatges de la vida
+### 5.12. Els grans llinatges de la vida
 
 La classificació actual reconeix tres grans denominacions de **domini**:
 
@@ -1433,7 +1433,7 @@ Disseny:
 - no presentar la figura com una filogènia resolta amb detall.
 -->
 
-### 4.13. Tres dominis com a classificació i un arbre més complex com a història
+### 5.13. Tres dominis com a classificació i un arbre més complex com a història
 
 Aquí convé distingir **categoria taxonòmica** i **hipòtesi filogenètica**.
 
@@ -1447,7 +1447,7 @@ Per al nivell d’aquesta unitat no necessitam resoldre la topologia detallada d
 
 > **les categories que utilitzam per classificar són eines; l’arbre evolutiu és una hipòtesi sobre la història, i aquesta hipòtesi es pot refinar quan apareixen dades noves.**
 
-### 4.14. L’arbre de la vida no és una escala
+### 5.14. L’arbre de la vida no és una escala
 
 Arribats a aquest punt podem corregir definitivament una imatge molt arrelada: la idea d’una escala de progrés que va des de microorganismes «primitius» fins a organismes «superiors».
 
@@ -1468,7 +1468,7 @@ Però expressions com:
 
 no descriuen adequadament el parentiu evolutiu.
 
-### 4.15. De l’arbre a la biodiversitat actual
+### 5.15. De l’arbre a la biodiversitat actual
 
 Reconstruir parentius no serveix només per ordenar noms.
 
@@ -1492,7 +1492,7 @@ Aquesta serà la connexió amb el bloc següent.
 
 ---
 
-> **Idees clau del bloc 4**
+> **Idees clau del bloc 5**
 >
 > - La història de la vida és **ramificada**: els organismes actuals comparteixen avantpassats comuns.
 > - Un **cladograma** representa una hipòtesi de parentiu; els nodes indiquen avantpassats comuns i el parentiu es determina comparant nodes, no la proximitat visual.
@@ -1509,7 +1509,7 @@ Aquesta serà la connexió amb el bloc següent.
 
 ---
 
-## 5. De l’arbre de la vida a la biodiversitat actual
+## 6. De l’arbre de la vida a la biodiversitat actual
 
 La biodiversitat que observam avui és el resultat provisional d’una història de **ramificacions, extincions, dispersions, aïllaments i canvis ambientals** que s’estén durant milers de milions d’anys.
 
@@ -1525,7 +1525,7 @@ Dues regions poden tenir exactament el mateix nombre d’espècies i, tanmateix,
 
 Entendre la biodiversitat implica, per tant, combinar **quantitat, diferència i història evolutiva**.
 
-### 5.1. La biodiversitat existeix a diferents nivells
+### 6.1. La biodiversitat existeix a diferents nivells
 
 Habitualment distingim tres grans nivells de biodiversitat:
 
@@ -1590,7 +1590,7 @@ Disseny:
 - pensada com a figura de referència per comparar territoris.
 -->
 
-### 5.2. Comptar espècies és útil, però no basta
+### 6.2. Comptar espècies és útil, però no basta
 
 La **riquesa específica** és una mesura important perquè és fàcil d’entendre i permet comparar territoris.
 
@@ -1611,7 +1611,7 @@ Aquesta és una idea científica general:
 
 > **una variable complexa no es pot descriure completament amb un únic nombre.**
 
-### 5.3. La història evolutiva també forma part de la biodiversitat
+### 6.3. La història evolutiva també forma part de la biodiversitat
 
 El bloc anterior ens permet afegir una quarta perspectiva: la **diversitat filogenètica**.
 
@@ -1632,7 +1632,7 @@ La diversitat filogenètica no substitueix la diversitat genètica, d’espècie
 > **quanta història evolutiva està representada en una comunitat?**
 
 
-### 5.4. Què és un endemisme?
+### 6.4. Què és un endemisme?
 
 Una espècie és **endèmica** d’un territori quan la seva distribució natural queda restringida a aquell territori.
 
@@ -1652,7 +1652,7 @@ Tampoc significa automàticament «amenaçat». Una espècie endèmica pot tenir
 
 Tanmateix, una distribució molt petita pot augmentar la vulnerabilitat davant determinades amenaces, perquè un canvi local pot afectar una gran part o fins i tot tota la població mundial de l’espècie.
 
-### 5.5. Per què les illes acumulen endemismes?
+### 6.5. Per què les illes acumulen endemismes?
 
 Les illes són laboratoris naturals especialment útils per entendre l’evolució.
 
@@ -1682,7 +1682,7 @@ La biodiversitat d’una illa és, per tant, el resultat d’un equilibri histò
 - **especiació**;
 - **extinció**.
 
-### 5.6. Distància, superfície i diversitat insular
+### 6.6. Distància, superfície i diversitat insular
 
 No totes les illes ofereixen les mateixes oportunitats.
 
@@ -1723,7 +1723,7 @@ Disseny:
 - evitar una fletxa determinista "aïllament = nova espècie".
 -->
 
-### 5.7. La biodiversitat de les Illes Balears: una història insular
+### 6.7. La biodiversitat de les Illes Balears: una història insular
 
 Les Illes Balears constitueixen un bon exemple per aplicar aquestes idees.
 
@@ -1751,7 +1751,7 @@ Per tant, el valor biològic de les Balears combina:
 - espècies mediterrànies compartides amb altres regions;
 - una gran diversitat d’ambients terrestres, litorals i marins.
 
-### 5.8. Endemisme no és el mateix que espècie autòctona
+### 6.8. Endemisme no és el mateix que espècie autòctona
 
 Aquests dos conceptes es confonen sovint.
 
@@ -1771,7 +1771,7 @@ Parlam d’**espècie exòtica invasora** quan una espècie introduïda s’esta
 
 Aquesta precisió és important: no hem d’atribuir automàticament un impacte negatiu a qualsevol organisme que no sigui autòcton.
 
-### 5.9. Quan consideram que una espècie està amenaçada?
+### 6.9. Quan consideram que una espècie està amenaçada?
 
 Una espècie no està amenaçada simplement perquè sigui poc coneguda, rara o endèmica.
 
@@ -1802,7 +1802,7 @@ També existeixen categories com:
 
 «Dades insuficients» no significa que l’espècie estigui fora de perill: significa que **no tenim prou informació per avaluar-ne adequadament el risc**.
 
-### 5.10. Per què disminueix la biodiversitat?
+### 6.10. Per què disminueix la biodiversitat?
 
 Les causes de pèrdua de biodiversitat poden actuar simultàniament.
 
@@ -1825,7 +1825,7 @@ Això no implica que totes les espècies insulars siguin necessàriament fràgil
 
 En aquesta unitat ens interessa comprendre aquesta relació amb la història evolutiva. Els mecanismes ecològics detallats i les estratègies de sostenibilitat es desenvoluparan més endavant.
 
-### 5.11. Conservar què?
+### 6.11. Conservar què?
 
 Dir que volem «conservar la biodiversitat» obliga a concretar què intentam mantenir.
 
@@ -1849,7 +1849,7 @@ Aquesta perspectiva connecta directament amb tota la unitat:
 
 > **conservar biodiversitat significa conservar també una part de la història evolutiva de la Terra i la possibilitat que aquesta història continuï.**
 
-### 5.12. No totes les fonts sobre biodiversitat tenen el mateix valor
+### 6.12. No totes les fonts sobre biodiversitat tenen el mateix valor
 
 Quan cercam informació sobre una espècie podem trobar:
 
@@ -1890,7 +1890,7 @@ Una dada és més robusta quan és coherent amb altres fonts independents de qua
 
 > **Cercar informació científica no consisteix a trobar una pàgina que confirmi el que pensàvem. Consisteix a seleccionar evidències adequades per respondre una pregunta.**
 
-### 5.13. Com documentar una espècie de manera rigorosa
+### 6.13. Com documentar una espècie de manera rigorosa
 
 Una fitxa breu sobre biodiversitat pot separar clarament **dades** i **interpretació**.
 
@@ -1919,7 +1919,7 @@ La mateixa distinció que hem utilitzat durant tota la unitat continua essent v�
 
 **observació o dada → inferència → conclusió**
 
-### 5.14. Una biodiversitat dinàmica
+### 6.14. Una biodiversitat dinàmica
 
 La biodiversitat actual no és un estat final.
 
@@ -1960,7 +1960,7 @@ Disseny:
 - aspecte de mapa conceptual científic, no de pòster.
 -->
 
-### 5.15. La història que hem reconstruït
+### 6.15. La història que hem reconstruït
 
 Al començament de la unitat ens demanàvem com podíem passar del registre geològic a una història de la vida.
 
@@ -1993,7 +1993,7 @@ Aquesta seqüència no és una escala de progrés ni una cadena simple de causes
 
 ---
 
-> **Idees clau del bloc 5**
+> **Idees clau del bloc 6**
 >
 > - La **biodiversitat** inclou diversitat genètica, diversitat d’espècies i diversitat d’ecosistemes; no és simplement el nombre d’espècies.
 > - La riquesa específica és útil, però comunitats amb la mateixa riquesa poden diferir en abundància relativa, endemismes, diversitat genètica, ecosistemes i història evolutiva.
