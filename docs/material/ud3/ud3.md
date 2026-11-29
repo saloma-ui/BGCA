@@ -62,258 +62,110 @@ La biodiversitat actual és el resultat de tots aquests processos.
 
 ## 2. De la matèria a la vida
 
-Els éssers vius estan formats pels mateixos elements químics que trobam a la resta de la Terra. No existeix cap «matèria viva» feta d’elements exclusius de la vida. El que és característic dels organismes és **com aquesta matèria s’organitza i interactua**.
+Els éssers vius estan formats pels mateixos elements químics que trobam a la resta de la natura. Allò que els caracteritza és la manera com aquesta matèria s’organitza i interactua.
 
-Això planteja una de les preguntes més profundes de la biologia:
+### 2.1. Composició química dels éssers vius
 
-> **Com pot un conjunt de molècules arribar a constituir un sistema viu?**
+Els elements químics que formen part dels éssers vius s’anomenen **bioelements**. Els principals són el carboni (C), l’hidrogen (H), l’oxigen (O), el nitrogen (N), el fòsfor (P) i el sofre (S).
 
-Respondre-la obliga a distingir dues qüestions relacionades però diferents. La primera és **què caracteritza els éssers vius actuals**. La segona és **com varen poder aparèixer els primers sistemes capaços de mantenir-se, reproduir-se i evolucionar**.
+Aquests elements formen les substàncies que constitueixen els organismes.
 
-### 2.1. La vida està feta de matèria ordinària
-
-La matèria dels éssers vius està constituïda principalment per un nombre reduït d’elements químics. Els més abundants són **carboni (C), hidrogen (H), oxigen (O), nitrogen (N), fòsfor (P) i sofre (S)**, encara que els organismes necessiten també altres elements en quantitats menors.
-
-Aquests elements formen substàncies inorgàniques, com l’**aigua** i les **sals minerals**, i una gran diversitat de molècules orgàniques.
-
-| Component | Paper general en els éssers vius |
+| Component | Funcions principals |
 |---|---|
-| **Aigua** | Medi on tenen lloc moltes reaccions químiques; transport de substàncies; regulació tèrmica |
-| **Sals minerals i ions** | Equilibri osmòtic, regulació química i participació en nombrosos processos cel·lulars |
-| **Glúcids** | Font d’energia i components estructurals |
-| **Lípids** | Reserva energètica, membranes i altres funcions cel·lulars |
-| **Proteïnes** | Estructura, transport, moviment, regulació i catàlisi mitjançant enzims |
-| **Àcids nucleics** | Emmagatzematge, transmissió i expressió de la informació hereditària |
+| **Aigua** | Medi de les reaccions químiques, transport de substàncies i regulació tèrmica. |
+| **Sals minerals** | Regulació de les condicions internes i funcions estructurals. |
+| **Glúcids** | Funcions energètiques i estructurals. |
+| **Lípids** | Reserva energètica i formació de membranes, entre altres funcions. |
+| **Proteïnes** | Estructura, transport, moviment, regulació i catàlisi de reaccions. |
+| **Àcids nucleics** | Emmagatzematge, transmissió i expressió de la informació hereditària. |
 
-El **carboni** té un paper especialment important perquè pot formar quatre enllaços covalents i construir cadenes, anells i estructures tridimensionals molt diverses. Aquesta versatilitat permet l’existència d’una enorme varietat de molècules orgàniques.
+El carboni pot formar quatre enllaços covalents, fet que permet construir una gran diversitat de molècules orgàniques.
 
-Però convé evitar una confusió: **orgànic no significa necessàriament produït per un organisme**. Moltes molècules orgàniques senzilles poden formar-se mitjançant processos abiòtics, és a dir, sense intervenció d’éssers vius. Aquesta idea serà important quan estudiem les hipòtesis sobre l’origen de la vida.
+**Les molècules orgàniques no són exclusives dels éssers vius:** també es poden formar mitjançant processos abiòtics.
 
+### 2.2. Nivells d’organització
 
-### 2.2. Organització: la cèl·lula com a unitat bàsica de la vida
+La matèria biològica s’organitza en diferents nivells:
 
-Podem descriure la matèria biològica en diferents **nivells d’organització**:
+**Àtoms → molècules → estructures cel·lulars → cèl·lules → organismes.**
 
-**àtoms → molècules → estructures cel·lulars → cèl·lules → organismes**
+En molts organismes pluricel·lulars també trobam teixits, òrgans i sistemes.
 
-En els organismes pluricel·lulars apareixen, a més, nivells com **teixits, òrgans i sistemes**. Però aquests nivells no existeixen en tots els éssers vius: un bacteri o un protist unicel·lular completa totes les seves funcions vitals dins una sola cèl·lula.
+La **cèl·lula** és la unitat estructural i funcional bàsica dels éssers vius. Presenta una membrana que delimita el medi intern, informació hereditària i un conjunt organitzat de reaccions químiques.
 
-La **cèl·lula** és la unitat estructural i funcional bàsica dels éssers vius. En les formes de vida actuals, les cèl·lules comparteixen alguns trets fonamentals:
+La vida es pot entendre com una **propietat emergent**: és el resultat de la interacció organitzada dels components cel·lulars, no una propietat de les molècules considerades individualment.
 
-- una **membrana** que delimita un medi intern;
-- un conjunt organitzat de **reaccions químiques**;
-- informació hereditària;
-- mecanismes que permeten utilitzar aquesta informació;
-- capacitat de mantenir una certa organització interna mentre intercanvien matèria i energia amb el medi.
+### 2.3. Característiques dels éssers vius
 
-Dir que la vida és una **propietat emergent** significa que apareixen propietats noves quan els components interaccionen formant un sistema organitzat. Una proteïna, una molècula d’ADN o una membrana, per separat, **no són éssers vius**. La vida depèn de la interacció coordinada de molts components.
+Els sistemes vius comparteixen un conjunt de característiques:
 
-Això també ens adverteix que no podem cercar «la molècula de la vida». Cap biomolècula, per important que sigui, explica tota sola el funcionament d’un organisme.
+| Característica | Significat |
+|---|---|
+| **Organització cel·lular** | Estan formats per una o més cèl·lules. |
+| **Metabolisme** | Transformen matèria i energia mitjançant reaccions químiques. |
+| **Homeòstasi** | Regulen les condicions internes dins uns marges compatibles amb la vida. |
+| **Resposta al medi** | Detecten canvis i hi responen. |
+| **Creixement i desenvolupament** | Experimenten canvis organitzats durant el cicle vital. |
+| **Reproducció i herència** | Poden originar descendència i transmetre informació hereditària. |
+| **Capacitat d’evolucionar** | Les poblacions experimenten canvis heretables al llarg de les generacions. |
 
-### 2.3. Què comparteixen els éssers vius?
+El metabolisme inclou processos de degradació de molècules (**catabolisme**) i de síntesi de molècules (**anabolisme**).
 
-No hi ha una única propietat que, considerada tota sola, defineixi sense excepcions què és la vida. El que reconeixem és un **conjunt de característiques que apareixen integrades en els sistemes vius**.
+Cap característica aïllada basta per definir la vida. Per exemple, un individu estèril continua essent un ésser viu encara que no es pugui reproduir.
 
-#### Organització cel·lular
+### 2.4. L’origen de la vida
 
-Els organismes estan formats per una o més cèl·lules. La cèl·lula manté un medi intern diferenciat de l’entorn i coordina els processos necessaris per continuar funcionant.
+No podem observar directament com es va originar la vida. Per investigar aquest esdeveniment combinam experiments, models i evidències del passat.
 
-#### Metabolisme
-
-El **metabolisme** és el conjunt de reaccions químiques que tenen lloc en un organisme i que permeten transformar matèria i energia.
-
-Inclou dos grans tipus de processos:
-
-- **catabolisme**: degradació de molècules, sovint associada a l’alliberament d’energia;
-- **anabolisme**: síntesi de molècules i estructures, que requereix matèria i energia.
-
-Els organismes no creen energia. La **transformen** i una part acaba dissipant-se en forma de calor. Per això tots els éssers vius són sistemes oberts que necessiten intercanviar matèria i energia amb l’entorn.
-
-#### Homeòstasi i regulació
-
-Les cèl·lules i els organismes han de mantenir determinades condicions internes dins uns marges compatibles amb el funcionament biològic. Aquesta capacitat de regulació s’anomena **homeòstasi**.
-
-Homeòstasi no significa mantenir totes les variables exactament constants, sinó **regular-les dins determinats intervals malgrat els canvis externs o interns**.
-
-#### Resposta al medi
-
-Els organismes detecten canvis del seu entorn o del seu propi estat intern i hi poden respondre. La resposta pot ser ràpida, com un moviment, o consistir en canvis de creixement, activitat metabòlica o expressió gènica.
-
-#### Creixement i desenvolupament
-
-Els éssers vius poden augmentar de mida i experimentar canvis organitzats al llarg del seu cicle vital. En els organismes pluricel·lulars, el desenvolupament implica també diferenciació i coordinació entre cèl·lules.
-
-#### Reproducció i herència
-
-Els sistemes vius poden originar nous individus i transmetre informació hereditària. Però **la capacitat de reproduir-se no s’ha d’exigir a cada individu concret**: un individu estèril continua essent viu.
-
-El que és essencial a llarg termini és que existeixi una continuïtat entre generacions i que la informació hereditària pugui transmetre’s.
-
-#### Capacitat d’evolucionar
-
-Les poblacions canvien al llarg de les generacions. La variació heretable i les diferències en supervivència i reproducció fan possible l’**evolució biològica**.
-
-Els individus poden créixer, desenvolupar-se o aclimatar-se, però **no evolucionen individualment** en el sentit biològic: l’evolució és un canvi de les poblacions al llarg de les generacions.
-
-> **Idea clau**
->
-> La vida no es defineix bé amb una única prova. És la combinació d’**organització cel·lular, metabolisme, regulació, informació hereditària, reproducció i capacitat d’evolucionar** la que caracteritza els sistemes vius.
-
-Aquesta dificultat per establir una frontera única serà especialment interessant quan estudiem les **formes acel·lulars**, com els virus, a la UD04.
-
-### 2.4. L’origen de la vida és un problema històric
-
-Sabem estudiar experimentalment organismes actuals, però l’origen de la vida va ocórrer a la Terra primitiva i **no es pot reproduir ni observar directament com un esdeveniment històric**.
-
-Per això, investigar-lo s’assembla en alguns aspectes a reconstruir la història geològica: combinam evidències actuals, experiments, models químics i dades del registre antic per determinar **quins processos són possibles i quines hipòtesis són més compatibles amb les evidències**.
-
-Una hipòtesi científica sobre l’origen de la vida ha d’explicar, com a mínim, com es pogueren produir diverses transicions:
-
-1. formació abiòtica de **molècules orgàniques**;
-2. aparició de sistemes químics amb reaccions coordinades;
-3. **compartimentació**, és a dir, separació d’un medi intern respecte de l’exterior;
-4. aparició d’algun sistema capaç d’**emmagatzemar i transmetre informació**;
-5. aparició de reproducció amb variació suficient perquè pogués començar l’**evolució darwiniana**.
-
-No sabem si aquestes transicions varen ocórrer en aquest ordre simple ni si varen tenir lloc en un únic ambient. La seqüència és sobretot una manera d’identificar **problemes que qualsevol model complet ha d’intentar resoldre**.
+Explicar l’origen de la vida implica resoldre diversos problemes científics relacionats entre si (figura 2), sense que coneguem la seqüència exacta dels esdeveniments.
 
 ![Figura 2 · Què ha d’explicar un model sobre l’origen de la vida?](figures/ud03-guia-f02-problemes-origen-vida.png)
 
-<!--
-FIGURA UD03-GUIA-F02
-Funció: organitzar els problemes científics de l'origen de la vida sense presentar una recepta històrica.
+#### L’experiment de Miller-Urey
 
-Disseny:
-- cinc elements connectats, no una fletxa lineal rígida:
-  molècules orgàniques;
-  reaccions/metabolisme;
-  compartimentació;
-  informació i replicació;
-  variació + evolució;
-- remarcar visualment les interaccions entre elements;
-- evitar dibuixar "primera cèl·lula" com a resultat inevitable;
-- poc text.
--->
+L’any 1953, Stanley Miller, sota la direcció de Harold Urey, va demostrar experimentalment que es podien formar molècules orgàniques, entre les quals aminoàcids, a partir de substàncies més senzilles i sense intervenció d’éssers vius.
 
-### 2.5. Poden formar-se molècules orgàniques sense vida?
+La figura 3 mostra el procediment experimental, els resultats i els límits de les conclusions.
 
-Sí. Aquesta és una de les qüestions de l’origen de la vida per a les quals tenim evidències experimentals clares.
-
-A la dècada de 1950, **Stanley Miller**, treballant amb **Harold Urey**, va construir un sistema experimental que contenia aigua i diversos gasos. Una descàrrega elèctrica aportava energia al sistema. Després d’uns dies s’hi havien format diverses molècules orgàniques, entre les quals alguns **aminoàcids**.
-
-L’experiment de Miller-Urey va ser important perquè mostrava que:
-
-> **molècules orgàniques rellevants per a la vida poden formar-se abiòticament a partir de substàncies més senzilles en determinades condicions.**
-
-Però seria incorrecte afirmar que l’experiment:
-
-- va crear vida;
-- va demostrar exactament com es va originar la vida a la Terra;
-- va reproduir amb certesa la composició real de tota l’atmosfera terrestre primitiva.
-
-Els models actuals de l’atmosfera primerenca són més complexos que la mescla utilitzada en aquell experiment. A més, la síntesi prebiòtica podria haver tingut lloc en **ambients diversos**, no necessàriament en una única «sopa primordial».
-
-Els experiments posteriors han mostrat que moltes molècules orgàniques poden formar-se sota diferents condicions. També s’han detectat compostos orgànics en **meteorits**, una evidència addicional que la química orgànica no és exclusiva dels éssers vius.
+La presència de compostos orgànics en alguns meteorits també evidencia que la química orgànica no és exclusiva dels organismes.
 
 ![Figura 3 · Què demostra —i què no demostra— un experiment de química prebiótica](figures/ud03-guia-f03-miller-urey-abast.png)
 
-<!--
-FIGURA UD03-GUIA-F03
-Funció: servir de material de consulta per interpretar experiments sobre origen de la vida.
+### 2.5. De la química a l’evolució
 
-Disseny en tres zones:
-A) esquema molt simplificat de l'aparell:
-   recipient amb aigua → vapor + gasos → descàrrega elèctrica → condensació → recollida;
-B) resultat:
-   molècules orgàniques senzilles / aminoàcids;
-C) dues frases molt breus:
-   "Sí permet concloure: síntesi abiòtica possible en aquestes condicions"
-   "No permet concloure: s'ha creat vida / així va ocórrer exactament a la Terra"
-- evitar text llarg i evitar presentar l'atmosfera de l'experiment com la composició demostrada de l'atmosfera primitiva.
--->
+La formació de molècules orgàniques no és suficient per explicar l’origen de la vida. També cal explicar l’aparició de sistemes organitzats capaços de mantenir-se i evolucionar.
 
-### 2.6. De molècules disperses a compartiments
+#### Compartimentació i protocèl·lules
 
-Una cèl·lula no és simplement una dissolució de molècules. Manté els seus components dins un espai delimitat i regula l’intercanvi amb l’exterior.
+Alguns lípids poden autoorganitzar-se espontàniament en aigua i formar vesícules que delimiten un medi intern.
 
-Per això la **compartimentació** és un problema central en els models sobre l’origen de la vida.
+Aquestes estructures permeten estudiar models de **protocèl·lules**, però no constitueixen necessàriament éssers vius.
 
-Alguns lípids tenen una propietat especialment interessant: en contacte amb aigua poden **autoorganitzar-se espontàniament** i formar membranes, gotes o vesícules. Aquest procés no requereix que les molècules «sàpiguen» construir una cèl·lula; és conseqüència de les seves propietats físiques i químiques.
+#### La hipòtesi del món d’ARN
 
-En experiments de laboratori es poden obtenir vesícules que:
+En les cèl·lules actuals, l’ADN emmagatzema la informació hereditària i les proteïnes duen a terme moltes funcions cel·lulars.
 
-- separen un medi intern de l’exterior;
-- incorporen determinades molècules;
-- poden créixer en algunes condicions;
-- es poden dividir físicament.
+La hipòtesi del món d’ARN proposa que, abans d’aquesta organització, molècules d’ARN o semblants podrien haver combinat dues funcions: emmagatzemar informació i catalitzar reaccions químiques.
 
-Aquests sistemes s’utilitzen com a **models de protocèl·lules**.
+L’existència d’ARN amb activitat catalítica dona suport a aquesta hipòtesi, però no demostra que l’origen de la vida es produís d’aquesta manera.
 
-Una protocèl·lula experimental, però, **no és necessàriament un ésser viu**. Delimitar un compartiment resol només una part del problema. Un sistema viu necessita també mantenir reaccions, gestionar energia, conservar informació i transmetre-la.
+#### L’inici de l’evolució
 
-### 2.7. El problema de la informació: la hipòtesi del món d’ARN
+Quan un sistema és capaç de produir còpies amb variacions heretables, les variants que es repliquen millor en unes condicions determinades poden augmentar la seva freqüència.
 
-En les cèl·lules actuals hi ha una divisió funcional aproximada:
+Així pot començar un procés d’**evolució per selecció natural**.
 
-- l’**ADN** conserva gran part de la informació hereditària;
-- les **proteïnes** duen a terme moltes funcions, inclosa la catàlisi de reaccions;
-- l’**ARN** participa en la transferència i l’ús de la informació, entre altres funcions.
+No sabem en quin ordre exacte varen aparèixer aquests processos ni com es varen integrar per donar lloc a les primeres cèl·lules.
 
-Això planteja un problema per pensar en els primers sistemes vius: si les proteïnes depenen de la informació genètica per ser produïdes i la replicació de la informació actual depèn de proteïnes, **quin sistema podia funcionar abans que aquesta maquinària complexa existís?**
+### 2.6. Un origen comú: LUCA
 
-La **hipòtesi del món d’ARN** proposa que, en una etapa primerenca de l’evolució química, molècules semblants a l’ARN haurien pogut combinar dues propietats:
+Tots els organismes cel·lulars actuals comparteixen característiques fonamentals, com els àcids nucleics, un codi genètic gairebé universal, els ribosomes i l’ús d’ATP.
 
-- **emmagatzemar informació**;
-- **catalitzar algunes reaccions químiques**.
+Aquestes semblances constitueixen evidències d’un origen evolutiu comú.
 
-Sabem que existeixen molècules d’ARN amb activitat catalítica, anomenades **ribozims**, fet que dona plausibilitat a aquesta idea.
+Anomenam **LUCA** el darrer avantpassat comú universal dels llinatges cel·lulars actuals.
 
-Tanmateix, la hipòtesi del món d’ARN **no és una reconstrucció demostrada de l’origen de la vida**. Continua havent-hi problemes oberts, com explicar la síntesi prebiòtica eficient dels seus components, la formació de cadenes suficientment llargues i la seva replicació en condicions naturals primerenques.
-
-Per això és més correcte parlar d’una **hipòtesi de treball amb suport experimental parcial** que no d’una etapa confirmada de la història terrestre.
-
-### 2.8. Quan pot començar l’evolució?
-
-La química pot produir molècules complexes i estructures autoorganitzades sense que hi hagi vida. El canvi qualitatiu més important apareix quan existeix un sistema que pot:
-
-**produir còpies → transmetre informació → generar variació heretable.**
-
-Si algunes variants es repliquen millor que d’altres en unes condicions determinades, pot començar un procés de **selecció**. A partir d’aquí ja no parlam només de química que canvia, sinó de sistemes que poden experimentar **evolució darwiniana**.
-
-Aquesta idea és fonamental perquè l’origen de la vida no consisteix únicament a fabricar molècules orgàniques. Cal explicar l’aparició d’un sistema en què la informació i la reproducció facin possible una història evolutiva acumulativa.
-
-No coneixem el moment exacte ni la seqüència completa que va conduir fins aquí. És probable que entre la química prebiótica i les primeres cèl·lules hi hagués moltes formes intermèdies que no han deixat un registre identificable.
-
-### 2.9. LUCA no va ser necessàriament la primera forma de vida
-
-Tots els éssers vius actuals comparteixen característiques molt profundes:
-
-- utilitzen material genètic basat en àcids nucleics;
-- comparteixen gran part del codi genètic;
-- utilitzen ribosomes per fabricar proteïnes;
-- utilitzen ATP i mecanismes cel·lulars fonamentals molt semblants.
-
-Aquestes coincidències constitueixen una evidència potent que els organismes actuals comparteixen **avantpassats comuns**.
-
-Anomenam **LUCA** (*Last Universal Common Ancestor*, darrer avantpassat comú universal) la població ancestral de la qual deriven tots els llinatges cel·lulars que han arribat fins avui.
-
-Però LUCA **no s’ha de confondre amb el primer ésser viu**.
-
-Abans de LUCA ja havia d’haver existit una història evolutiva prou llarga perquè apareguessin mecanismes cel·lulars complexos que avui són universals. També podrien haver existit altres llinatges antics que s’extingiren sense deixar descendents actuals.
-
-Aquesta distinció ens permet enllaçar l’origen de la vida amb el que estudiarem a continuació: una vegada existeixen sistemes cel·lulars capaços d’evolucionar, **la biosfera mateixa comença a transformar el planeta**.
-
----
-
-> **Idees clau del bloc 2**
->
-> - Els éssers vius no estan formats per una matèria química exclusiva: la vida depèn de l’**organització** i la interacció dels components.
-> - La **cèl·lula** és la unitat bàsica dels sistemes vius actuals i la vida pot entendre’s com una propietat emergent d’aquesta organització.
-> - Els éssers vius comparteixen metabolisme, regulació, informació hereditària, reproducció i capacitat d’evolucionar, entre altres característiques.
-> - Els experiments de química prebiótica mostren que és possible obtenir **molècules orgàniques abiòticament**, però això no equival a crear vida ni a reconstruir exactament el seu origen.
-> - Els models sobre l’origen de la vida han d’explicar, entre altres problemes, la **compartimentació, el metabolisme, la informació, la replicació i l’inici de l’evolució**.
-> - Protocèl·lules i món d’ARN són models i hipòtesis útils, no etapes històriques demostrades.
-> - **LUCA no és la primera vida**, sinó el darrer avantpassat comú dels llinatges cel·lulars actuals.
+LUCA no va ser necessàriament el primer ésser viu. Representa una població ancestral que ja era el resultat d’una història evolutiva anterior.
 
 ---
 
