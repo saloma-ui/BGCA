@@ -386,485 +386,135 @@ Per tant, una extinció pot afavorir la diversificació d’un llinatge preexist
 
 ## 5. L’arbre de la vida: parentiu, evolució i classificació
 
-La biodiversitat actual conté milions d’espècies amb formes, mides i maneres de viure molt diferents. Aquesta diversitat, però, no és un conjunt de peces independents: tots els organismes formen part d’una **història evolutiva comuna**.
+Tots els organismes cel·lulars formen part d’una història evolutiva comuna. Reconstruir les relacions de parentiu ens permet comprendre aquesta història i classificar la biodiversitat.
 
-Reconstruir aquesta història significa intentar respondre preguntes com:
+### 5.1. Com interpretam un cladograma?
 
-- quins organismes comparteixen un avantpassat comú més recent;
-- quines característiques varen aparèixer en cada llinatge;
-- quines semblances reflecteixen parentiu i quines han aparegut independentment;
-- i com podem construir una classificació que representi aquestes relacions.
+Un **cladograma** és un diagrama que representa una hipòtesi sobre les relacions de parentiu evolutiu entre organismes.
 
-La representació d’aquesta història ramificada és el que anomenam, en sentit ampli, **arbre de la vida**.
+Les branques representen llinatges, els nodes indiquen avantpassats comuns, els terminals representen els organismes o grups estudiats i l’arrel indica la base de l’arbre.
 
-### 5.1. Tots els éssers vius actuals comparteixen una història
+Dos grups estan més estretament emparentats com més recent és l’avantpassat comú que comparteixen.
 
-En el bloc 2 vàrem veure que tots els organismes cel·lulars comparteixen característiques molt profundes: material genètic basat en àcids nucleics, ribosomes, un codi genètic gairebé universal i molts mecanismes bioquímics fonamentals.
-
-Aquestes semblances s’expliquen millor si els organismes actuals comparteixen **avantpassats comuns**.
-
-Això no significa que existís una única cadena:
-
-**primer grup → segon grup → tercer grup → organismes actuals**
-
-La història evolutiva té forma de **ramificació**. Quan un llinatge ancestral es divideix i les poblacions descendents continuen evolucionant de manera independent, es generen dues branques. La repetició d’aquest procés durant milers de milions d’anys produeix un arbre immens.
-
-Per això, una manera més adequada de representar la història de la vida és:
-
-**avantpassat comú → ramificacions → nous llinatges → noves ramificacions**
-
-Moltes branques s’han extingit. Les espècies actuals són només els extrems de les branques que han arribat fins al present.
-
-### 5.2. Què representa un cladograma?
-
-Un **cladograma** és un diagrama que representa una **hipòtesi de parentiu evolutiu** entre organismes o grups d’organismes.
-
-Els elements principals són:
-
-- **branques**: representen llinatges;
-- **nodes**: punts on un llinatge ancestral es divideix en dos o més llinatges descendents;
-- **extrems o terminals**: representen els grups que comparam;
-- **arrel**, si n’hi ha: indica la zona més antiga de l’arbre i permet interpretar la direcció general de la història representada.
-
-Un node representa l’**avantpassat comú més recent** dels llinatges que en descendeixen.
-
-Dos grups que comparteixen entre ells un avantpassat comú més recent que amb qualsevol altre grup de l’arbre són **grups germans**.
-
-Per exemple:
-
-```text
-        ┌── A
-    ┌───┤
-    │   └── B
-────┤
-    │   ┌── C
-    └───┤
-        └── D
-```
-
-A i B són grups germans. C i D també ho són. El node que uneix A i B és més recent que el node que uneix A amb C o D.
-
-La pregunta correcta per comparar parentius no és:
-
-> «Quins dos noms estan més a prop al dibuix?»
-
-sinó:
-
-> **«Quins dos grups comparteixen l’avantpassat comú més recent?»**
+Anomenam **grups germans** els llinatges que comparteixen un avantpassat comú immediat i exclusiu.
 
 ![Figura 9 · Com llegim un cladograma](figures/ud03-guia-f09-com-llegim-cladograma.png)
 
-<!--
-FIGURA UD03-GUIA-F09
-Funció: figura de referència per interpretar qualsevol cladograma de la unitat.
+El parentiu depèn de l’ordre de les ramificacions, no de la proximitat visual dels terminals.
 
-Disseny:
-- cladograma senzill de 5–6 terminals;
-- identificar discretament:
-  arrel;
-  branca;
-  node;
-  avantpassat comú més recent;
-  grups germans;
-  un clade;
-- mostrar al costat una segona representació equivalent obtinguda girant una branca al voltant d'un node;
-- deixar clar que la rotació no modifica el parentiu;
-- evitar escales temporals o longituds de branca interpretables si no representen temps;
-- no utilitzar "més evolucionat", "superior" ni "inferior".
--->
+Els cladogrames són hipòtesis científiques que es poden revisar quan apareixen noves evidències.
 
-### 5.3. La forma del dibuix pot enganyar
+### 5.2. Clades i classificació evolutiva
 
-Els cladogrames es poden dibuixar de moltes maneres sense modificar la hipòtesi evolutiva que representen.
+Un **clade o grup monofilètic** està format per un avantpassat comú i tots els seus descendents.
 
-Podem **girar les branques al voltant d’un node** i el parentiu continuarà essent exactament el mateix.
-
-Per exemple:
-
-```text
-        ┌── A
-    ┌───┤
-    │   └── B
-────┤
-    │   ┌── C
-    └───┤
-        └── D
-```
-
-i
-
-```text
-        ┌── D
-    ┌───┤
-    │   └── C
-────┤
-    │   ┌── B
-    └───┤
-        └── A
-```
-
-poden representar les mateixes relacions.
-
-Això té diverses conseqüències importants.
-
-#### La proximitat visual no indica parentiu
-
-Dos noms poden quedar molt junts al paper i, tanmateix, no ser els grups més estretament emparentats.
-
-El que importa és **quins nodes comparteixen**.
-
-#### Estar «a dalt» o «a la dreta» no significa estar més evolucionat
-
-La posició gràfica dels terminals depèn de com hem decidit dibuixar l’arbre.
-
-Tots els organismes actuals han tengut exactament el mateix temps d’evolució des del seu avantpassat comú.
-
-#### Un grup actual no és necessàriament l’avantpassat d’un altre grup actual
-
-Si dues espècies actuals comparteixen un node, això significa que comparteixen un **avantpassat ancestral**, no que una de les dues sigui l’avantpassat de l’altra.
-
-Els humans, per exemple, no descendim dels ximpanzés actuals, ni els ximpanzés actuals descendeixen dels humans. Compartim avantpassats comuns.
-
-#### La longitud de les branques no sempre significa temps
-
-En alguns arbres filogenètics, la longitud de les branques pot representar temps o quantitat de canvi evolutiu. En un cladograma senzill, però, sovint **només importa l’ordre de les ramificacions**.
-
-Per tant, no hem d’interpretar una branca com a «més antiga», «més llarga» o «més evolucionada» si el diagrama no proporciona explícitament una escala.
-
-### 5.4. Què és un clade?
-
-Un **clade** és un grup format per:
-
-> **un avantpassat comú i tots els seus descendents**
-
-També s’anomena **grup monofilètic**.
-
-En un cladograma, si podem «tallar» una sola branca i obtenir tot el grup, probablement estam identificant un clade.
-
-Aquesta idea és central en les classificacions evolutives modernes, perquè intenten que els grups taxonòmics representin **branques completes de l’arbre de la vida**.
-
-No totes les agrupacions tradicionals compleixen aquesta condició.
-
-Podem distingir:
-
-- **grup monofilètic**: inclou un avantpassat i tots els seus descendents;
-- **grup parafilètic**: inclou un avantpassat però exclou una part dels seus descendents;
-- **grup polifilètic**: agrupa organismes de branques diferents sense incloure adequadament el seu avantpassat comú més recent.
-
-Un exemple clàssic és parlar dels «rèptils» excloent les aus. Les aus descendeixen d’un llinatge de dinosaures teròpodes i, per tant, si volem un grup que contingui tots els descendents d’aquell avantpassat, **les aus queden dins el llinatge dels rèptils en sentit filogenètic ampli**.
-
-Això pot resultar estrany si pensam només en l’aspecte extern dels organismes, però és una conseqüència directa d’intentar que la classificació representi la història evolutiva.
+No totes les agrupacions tradicionals representen clades. La figura 10 mostra les diferències entre els grups monofilètics, parafilètics i polifilètics.
 
 ![Figura 10 · Grups monofilètics, parafilètics i polifilètics](figures/ud03-guia-f10-tipus-agrupacions-filogenetiques.png)
 
-<!--
-FIGURA UD03-GUIA-F10
-Funció: distingir visualment agrupacions que reflecteixen o no una branca completa de l'arbre.
+Les classificacions evolutives modernes intenten representar branques completes de l’arbre de la vida.
 
-Disseny:
-- un únic cladograma senzill repetit tres vegades;
-- ressaltar en cada panell:
-  A) grup monofilètic;
-  B) grup parafilètic;
-  C) grup polifilètic;
-- definició visual, amb molt poc text;
-- evitar exemples taxonòmics que exigeixin coneixements previs;
-- el text del material ja pot aportar l'exemple dels rèptils/aus.
--->
+### 5.3. Evidències del parentiu evolutiu
 
-### 5.5. Quines característiques ens informen sobre el parentiu?
-
-Per reconstruir un arbre filogenètic comparam **caràcters**.
-
-Un caràcter és una característica que pot presentar diferents estats: per exemple, presència o absència d’una estructura, tipus d’esquelet, una determinada seqüència d’ADN o una variant d’una proteïna.
-
-Però **no totes les semblances tenen el mateix valor evolutiu**.
-
-#### Homologia: semblança per origen comú
-
-Dues estructures són **homòlogues** quan deriven d’una estructura present en un avantpassat comú, encara que actualment puguin tenir funcions diferents.
-
-El braç humà, l’ala d’un ratpenat, l’aleta anterior d’una balena i la pota anterior d’un cavall comparteixen el mateix patró bàsic d’ossos perquè deriven de l’extremitat anterior dels tetràpodes ancestrals.
-
-Les homologues constitueixen evidències de **parentiu evolutiu**.
-
-#### Convergència evolutiva: semblança apareguda independentment
-
-L’evolució pot produir característiques semblants en llinatges poc emparentats quan estan sotmesos a pressions selectives semblants.
-
-Això s’anomena **convergència evolutiva**.
-
-Per exemple, els taurons i els dofins tenen un cos hidrodinàmic semblant, però aquesta forma no indica que siguin parents pròxims: un és un peix cartilaginós i l’altre és un mamífer.
-
-Per tant:
-
-> **compartir una característica no basta, per si sol, per demostrar un parentiu proper.**
-
-Hem de determinar si la semblança és probablement homòloga i analitzar-la juntament amb moltes altres evidències.
+Per reconstruir les relacions de parentiu comparam les característiques dels organismes. Però no totes les semblances indiquen un parentiu proper: hem de distingir entre **homologia i convergència evolutiva** (figura 11).
 
 ![Figura 11 · Homologia i convergència](figures/ud03-guia-f11-homologia-convergencia.png)
 
-<!--
-FIGURA UD03-GUIA-F11
-Funció: explicar per què una semblança observable pot ser informativa o enganyosa per reconstruir parentius.
+També podem distingir entre caràcters ancestrals, presents en avantpassats més antics, i caràcters derivats, apareguts posteriorment en un llinatge.
 
-Disseny:
-- panell A: extremitats anteriors de diversos tetràpodes amb el mateix patró ossi bàsic;
-- panell B: silueta hidrodinàmica de tauró i dofí;
-- etiquetes mínimes:
-  "origen comú → homologia"
-  "origen independent → convergència"
-- rigor anatòmic suficient per veure correspondències;
-- evitar dir simplement "òrgans anàlegs" sense mostrar el procés evolutiu.
--->
+Per exemple, els pèls són un caràcter derivat compartit pels mamífers que permet identificar aquest grup dins els vertebrats.
 
-### 5.6. Caràcters ancestrals i caràcters derivats
+Les comparacions anatòmiques, els fòssils i les seqüències d’ADN, ARN i proteïnes aporten evidències complementàries per reconstruir el parentiu.
 
-No basta saber que diversos organismes comparteixen una característica. També interessa saber **quan va aparèixer dins l’arbre**.
+### 5.4. Taxonomia i nomenclatura
 
-Un **caràcter ancestral** és una característica que ja era present en un avantpassat més antic del grup que estudiam.
+La **taxonomia** s’ocupa de descriure, identificar, anomenar i classificar els organismes.
 
-Un **caràcter derivat** és una modificació que aparegué posteriorment en una determinada branca.
+Tradicionalment s’utilitzen diferents categories taxonòmiques:
 
-Quan diversos organismes comparteixen un **caràcter derivat heretat d’un avantpassat comú**, aquesta característica pot ajudar a identificar un clade. Aquesta semblança compartida derivada s’anomena **sinapomorfia**.
+**Domini → regne → fílum o divisió → classe → ordre → família → gènere → espècie.**
 
-Per exemple, els pèls són una característica derivada compartida pels mamífers actuals i heretada del seu avantpassat comú.
+L’espècie és la unitat bàsica de classificació. En molts organismes amb reproducció sexual, podem definir-la com un conjunt de poblacions capaces de reproduir-se entre elles i reproductivament aïllades d’altres poblacions.
 
-En canvi, la presència de columna vertebral no ens serveix per demostrar que dos mamífers siguin especialment pròxims entre ells, perquè és una característica molt més antiga compartida amb molts altres vertebrats.
+Aquest criteri no és aplicable a tots els organismes, de manera que existeixen altres conceptes d’espècie.
 
-Per això, en una anàlisi filogenètica:
+La **nomenclatura binomial** identifica cada espècie mitjançant dos termes: el nom del gènere i l’epítet específic.
 
-> **no comptam simplement quantes semblances hi ha; intentam determinar quines semblances informen realment sobre ramificacions concretes.**
+Per exemple: *Homo sapiens*.
 
-### 5.7. Com sabem quin estat és ancestral?
+El gènere s’escriu amb majúscula inicial, l’epítet específic amb minúscula i tots dos en cursiva.
 
-Per interpretar els caràcters sovint comparam el grup que volem estudiar amb un **grup extern** (*outgroup*).
+### 5.5. Els grans llinatges de la vida
 
-El grup extern està relacionat amb els organismes estudiats, però va divergir abans que els llinatges que volem comparar entre ells.
+Una classificació àmpliament utilitzada distingeix tres dominis: **Bacteria, Archaea i Eukarya**.
 
-Si tots els membres del grup extern presenten un estat del caràcter i només una part del grup estudiat en presenta un altre, això pot ajudar-nos a inferir quin estat és probablement ancestral i quin és derivat.
+Els bacteris i els arqueus presenten una organització cel·lular procariota, però constitueixen llinatges evolutius diferents.
 
-Aquesta inferència no és infal·lible. Els caràcters poden perdre’s, aparèixer repetidament o canviar més d’una vegada. Per això els arbres moderns no es construeixen a partir d’una sola característica.
-
-### 5.8. Les molècules també conserven història evolutiva
-
-Durant molt de temps, les classificacions es varen basar principalment en característiques observables:
-
-- forma del cos;
-- anatomia;
-- desenvolupament;
-- estructures cel·lulars;
-- comportament.
-
-Aquestes dades continuen essent molt importants.
-
-Però avui podem comparar també **seqüències d’ADN, ARN i proteïnes**.
-
-Si dues espècies comparteixen un avantpassat comú, les seves seqüències deriven de seqüències ancestrals comunes. Amb el temps, les mutacions introdueixen diferències.
-
-En general, dues seqüències molt semblants poden indicar un parentiu relativament proper, però aquesta idea s’ha d’utilitzar amb precaució:
-
-- les diferents regions del genoma evolucionen a velocitats diferents;
-- una mateixa posició pot canviar més d’una vegada;
-- els gens individuals poden tenir històries que no coincideixen exactament amb la història de les espècies;
-- en microorganismes, la transferència horitzontal de gens pot complicar el patró.
-
-Per això, les filogènies modernes solen combinar **moltes dades moleculars** i, quan és possible, també evidències morfològiques, paleontològiques i biogeogràfiques.
-
-### 5.9. Un arbre filogenètic és una hipòtesi científica
-
-Un cladograma no és una fotografia directa del passat.
-
-És una **hipòtesi** construïda a partir de dades.
-
-Podem tenir dues hipòtesis diferents que expliquin una part de les observacions. Quan apareixen noves dades, podem:
-
-- mantenir l’arbre anterior;
-- modificar la posició d’un llinatge;
-- descobrir que un grup tradicional no era monofilètic;
-- o obtenir una resolució millor d’una part de l’arbre que abans era incerta.
-
-Això no significa que la classificació sigui arbitrària. Significa que, com qualsevol explicació científica, **s’ha de revisar quan les evidències milloren**.
-
-Una classificació pot canviar encara que els organismes no hagin canviat: el que ha canviat és **la nostra reconstrucció de la seva història**.
-
-### 5.10. Classificar i reconstruir el parentiu no són exactament el mateix
-
-**Classificar** és ordenar la diversitat en grups i assignar-hi noms.
-
-**Reconstruir una filogènia** és formular una hipòtesi sobre les relacions de parentiu evolutiu.
-
-La taxonomia moderna intenta que totes dues tasques siguin coherents: si un grup rep un nom formal, idealment hauria de correspondre a un **clade**.
-
-Les classificacions utilitzen tradicionalment una jerarquia de categories:
-
-**domini → regne → fílum o divisió → classe → ordre → família → gènere → espècie**
-
-Aquestes categories ens permeten ordenar i comunicar la informació, però no hem d’imaginar-les com graons naturals equivalents. Una «família» d’un grup no representa necessàriament la mateixa quantitat de diversitat o antiguitat que una família d’un altre.
-
-El que té significat evolutiu directe és sobretot **la posició dels grups dins l’arbre i els avantpassats comuns que comparteixen**.
-
-### 5.11. Espècies i noms científics
-
-L’**espècie** és la unitat bàsica que utilitzam habitualment per descriure la biodiversitat, però definir què és una espècie no sempre és senzill.
-
-Per a molts organismes amb reproducció sexual, és útil el **concepte biològic d’espècie**: poblacions que poden reproduir-se entre elles i que es troben reproductivament aïllades d’altres poblacions.
-
-Aquest criteri, però, no funciona bé en tots els casos:
-
-- organismes amb reproducció asexual;
-- fòssils;
-- poblacions geogràficament separades;
-- grups on hi ha hibridació.
-
-Per això existeixen diversos conceptes d’espècie i els taxònoms utilitzen diferents tipus d’evidència segons el grup estudiat.
-
-Per comunicar-nos sense ambigüitats utilitzam la **nomenclatura binomial**. Cada espècie rep un nom format per:
-
-**Gènere + epítet específic**
-
-per exemple:
-
-*Homo sapiens*
-
-El nom del gènere comença amb majúscula; l’epítet específic, amb minúscula; i tots dos s’escriuen habitualment en cursiva.
-
-El nom científic no explica per si mateix tota la filogènia, però proporciona una manera internacional i relativament estable d’identificar una espècie.
-
-### 5.12. Els grans llinatges de la vida
-
-La classificació actual reconeix tres grans denominacions de **domini**:
-
-- **Bacteria**
-- **Archaea**
-- **Eukarya**
-
-Bacteris i arqueus tenen cèl·lules procariotes, però constitueixen llinatges profundament diferents.
-
-| Gran grup | Característiques generals |
-|---|---|
-| **Bacteria** | Procariotes; gran diversitat metabòlica; paret amb peptidoglicà en molts grups |
-| **Archaea** | Procariotes; membranes i maquinària molecular característiques; gran diversitat metabòlica |
-| **Eukarya** | Cèl·lules amb nucli i sistema intern de membranes; inclou organismes unicel·lulars i pluricel·lulars |
-
-No hem d’identificar els arqueus simplement amb «organismes extremòfils». Alguns viuen en ambients extrems, però també són abundants en oceans, sòls i microbiotes.
-
-Dins els eucariotes trobam diversos grans llinatges. Entre els més coneguts hi ha:
-
-#### Animals
-
-Organismes pluricel·lulars heteròtrofs, generalment amb nutrició per ingestió, sense paret cel·lular i amb diferenciació de teixits.
-
-#### Fongs
-
-Eucariotes heteròtrofs que obtenen nutrients principalment per absorció. Presenten paret cel·lular amb quitina en els grups característics. Molts són pluricel·lulars, però també hi ha formes unicel·lulars com els llevats.
-
-#### Plantes
-
-En sentit habitual escolar, organismes eucariotes pluricel·lulars fotosintètics, amb parets cel·lulars de cel·lulosa i cloroplasts. Les plantes terrestres formen part d’un llinatge més ampli que inclou algues verdes.
-
-#### Altres llinatges eucariotes
-
-Existeix una enorme diversitat d’eucariotes principalment unicel·lulars o de pluricel·lularitat simple: amebes, ciliats, diatomees i molts grups d’algues, entre d’altres.
-
-Històricament molts d’aquests organismes s’agruparen dins el regne **Protista**. Aquesta categoria és útil de vegades com a etiqueta descriptiva, però **no representa un únic clade**: agrupa llinatges eucariotes que no formen entre ells una única branca exclusiva de l’arbre.
-
-Per això, una classificació moderna no s’ha d’entendre com una llista fixa de «cinc regnes» que s’hagi de memoritzar, sinó com un intent de representar una filogènia que continua refinant-se.
+Les evidències moleculars indiquen que els eucariotes varen sorgir d’un llinatge arqueà ancestral, amb la contribució de bacteris mitjançant processos endosimbiòtics.
 
 ![Figura 12 · Grans llinatges de l’arbre de la vida](figures/ud03-guia-f12-grans-llinatges-arbre-vida.png)
 
-<!--
-FIGURA UD03-GUIA-F12
-Funció: situar els principals grups taxonòmics dins una història evolutiva, no construir una enciclopèdia de regnes.
+Dins els eucariotes distingim diversos grans grups:
 
-Disseny:
-- arbre molt simplificat des de LUCA;
-- mostrar Bacteria i Archaea com grans llinatges procariotes;
-- situar Eukarya relacionat estretament amb Archaea, evitant dibuixar tres branques profundes com si la seva relació fos necessàriament una trifurcació simètrica;
-- dins Eukarya, mostrar només:
-  diversos llinatges eucariotes unicel·lulars;
-  plantes/algues verdes;
-  fongs;
-  animals;
-- remarcar visualment que "Protista" no és una única branca;
-- incloure només 1–2 característiques fonamentals per gran grup;
-- indicar discretament "esquema simplificat";
-- no presentar la figura com una filogènia resolta amb detall.
--->
+| Grup | Característiques principals |
+|---|---|
+| **Animals** | Pluricel·lulars, heteròtrofs i sense paret cel·lular. |
+| **Plantes terrestres** | Pluricel·lulars, generalment fotosintètiques i amb paret cel·lular de cel·lulosa. |
+| **Fongs** | Heteròtrofs per absorció, generalment amb paret cel·lular de quitina. |
+| **Altres llinatges eucariotes** | Gran diversitat d’organismes, com amebes, ciliats, diatomees i diferents grups d’algues. |
 
-### 5.13. Tres dominis com a classificació i un arbre més complex com a història
+El terme **protists** s’utilitza tradicionalment per designar molts d’aquests eucariotes, però no correspon a un únic clade.
 
-Aquí convé distingir **categoria taxonòmica** i **hipòtesi filogenètica**.
+### 5.6. Principals grups de plantes
 
-La denominació de tres dominis —Bacteria, Archaea i Eukarya— continua essent molt utilitzada per classificar els organismes.
+L’evolució de les plantes terrestres està relacionada amb l’aparició d’innovacions que han permès ocupar diferents ambients.
 
-Tanmateix, les dades moleculars actuals indiquen que la història profunda de la vida no queda ben representada com tres branques equivalents que parteixen simultàniament de LUCA.
+Les taules dels apartats 5.6 i 5.7 són recursos de referència per identificar organismes, comparar-ne les característiques i relacionar-les amb les seves formes de vida, no llistes exhaustives per memoritzar.
 
-Moltes anàlisis situen l’origen dels eucariotes **dins o molt estretament associat a la diversificació dels arqueus**. Això és coherent amb el que ja sabem sobre l’origen endosimbiòtic dels mitocondris: la cèl·lula eucariota conté una història en què participaren llinatges diferents.
+| Grup | Característiques distintives | Exemples |
+|---|---|---|
+| **Briòfits** | Sense teixits vasculars veritables; es reprodueixen per espores. | Molses i hepàtiques. |
+| **Plantes vasculars sense llavor** | Amb teixits conductors; es reprodueixen per espores. | Falgueres. |
+| **Gimnospermes** | Produeixen llavors no tancades dins un fruit. | Pins i xiprers. |
+| **Angiospermes** | Produeixen flors i llavors protegides dins fruits. | Oliveres, ametlers i gramínies. |
 
-Per al nivell d’aquesta unitat no necessitam resoldre la topologia detallada de les branques més profundes. La idea important és una altra:
+Aquestes innovacions varen ampliar les possibilitats de transport de substàncies, sosteniment i reproducció en el medi terrestre.
 
-> **les categories que utilitzam per classificar són eines; l’arbre evolutiu és una hipòtesi sobre la història, i aquesta hipòtesi es pot refinar quan apareixen dades noves.**
+Els grups actuals no representen etapes successives d’una escala evolutiva, sinó llinatges que comparteixen una història comuna.
 
-### 5.14. L’arbre de la vida no és una escala
+### 5.7. Principals grups d’animals
 
-Arribats a aquest punt podem corregir definitivament una imatge molt arrelada: la idea d’una escala de progrés que va des de microorganismes «primitius» fins a organismes «superiors».
+Els animals presenten una gran diversitat d’organitzacions corporals.
 
-Un arbre filogenètic no té una branca final privilegiada.
+#### Principals grups d’invertebrats
 
-Els bacteris actuals no són «fòssils vius» que hagin deixat d’evolucionar. Els arqueus no són etapes intermèdies cap als eucariotes. Els humans no ocupam el cim de l’arbre.
+El terme invertebrats agrupa els animals sense columna vertebral, però no representa un únic clade.
 
-Cada llinatge actual és el resultat d’una història evolutiva pròpia i ha continuat evolucionant fins al present.
+| Grup | Característiques distintives | Exemples |
+|---|---|---|
+| **Porífers** | Cos amb porus; alimentació per filtració. | Esponges. |
+| **Cnidaris** | Cèl·lules urticants i organització corporal generalment radial. | Meduses i coralls. |
+| **Platihelmints** | Cos generalment aplanat i no segmentat. | Planàries i tènies. |
+| **Nematodes** | Cos cilíndric i no segmentat. | Cucs intestinals. |
+| **Anèl·lids** | Cos segmentat. | Cucs de terra. |
+| **Mol·luscs** | Cos tou, amb mantell i sovint conquilla. | Caragols, musclos i pops. |
+| **Artròpodes** | Exoesquelet i apèndixs articulats. | Insectes, aràcnids i crustacis. |
+| **Equinoderms** | Animals marins amb esquelet intern calcari. | Estrelles i eriçons de mar. |
 
-Podem parlar de característiques **ancestrals** o **derivades**, de llinatges que es varen separar abans o després dins un arbre concret, o de major o menor complexitat per a una característica determinada.
+#### Principals grups de vertebrats
 
-Però expressions com:
+Els vertebrats constitueixen un llinatge animal caracteritzat per la presència d’un crani i, en la majoria dels casos, una columna vertebral.
 
-- «més evolucionat»;
-- «menys evolucionat»;
-- «organisme superior»;
-- «grup que s’ha quedat enrere»
+| Grup | Característiques distintives | Exemples |
+|---|---|---|
+| **Peixos cartilaginosos** | Esquelet principalment cartilaginós. | Taurons i rajades. |
+| **Peixos ossis** | Esquelet principalment ossi. | Sardines i anfossos. |
+| **Amfibis** | Pell generalment permeable; reproducció sovint vinculada a l’aigua. | Granotes i salamandres. |
+| **Rèptils no aviaris** | Pell amb escates epidèrmiques; desenvolupament embrionari amniòtic. | Sargantanes i tortugues. |
+| **Aus** | Presència de plomes. | Gavines i falcons. |
+| **Mamífers** | Presència de pèls i glàndules mamàries. | Eriçons i ratpenats. |
 
-no descriuen adequadament el parentiu evolutiu.
-
-### 5.15. De l’arbre a la biodiversitat actual
-
-Reconstruir parentius no serveix només per ordenar noms.
-
-L’arbre de la vida ens permet entendre que la biodiversitat actual és el resultat combinat de:
-
-- **ramificació de llinatges**;
-- aparició de noves característiques;
-- persistència de llinatges antics;
-- convergència evolutiva;
-- extincions;
-- diversificacions;
-- i milions d’anys d’història independent.
-
-Això també modifica la manera d’interpretar la biodiversitat.
-
-Dues regions poden tenir el mateix nombre d’espècies però conservar **històries evolutives molt diferents**. Una espècie que és l’única representant actual d’un llinatge antic aporta una part de la història de la vida que no queda reflectida simplement comptant espècies.
-
-Per tant, passar de la classificació a la biodiversitat significa deixar de veure les espècies només com una llista i començar a veure-les com **branques d’una història comuna**.
-
-Aquesta serà la connexió amb el bloc següent.
-
----
-
-> **Idees clau del bloc 5**
->
-> - La història de la vida és **ramificada**: els organismes actuals comparteixen avantpassats comuns.
-> - Un **cladograma** representa una hipòtesi de parentiu; els nodes indiquen avantpassats comuns i el parentiu es determina comparant nodes, no la proximitat visual.
-> - Girar branques al voltant d’un node no modifica les relacions representades i la posició gràfica no indica que un grup sigui «més evolucionat».
-> - Un **clade o grup monofilètic** conté un avantpassat comú i tots els seus descendents.
-> - Les **homologies** poden informar sobre origen comú; la **convergència evolutiva** pot produir semblances que no indiquen parentiu proper.
-> - Els caràcters derivats compartits poden ajudar a identificar branques de l’arbre, però les filogènies es construeixen integrant moltes evidències.
-> - Les dades d’**ADN, ARN i proteïnes** han transformat la reconstrucció de les relacions evolutives i poden obligar a revisar classificacions antigues.
-> - Classificar i reconstruir una filogènia no són exactament el mateix; la taxonomia moderna intenta que els grups representin **llinatges evolutius reals**.
-> - Bacteria, Archaea i Eukarya són grans categories de classificació, però la història profunda dels eucariotes està estretament relacionada amb els arqueus i és més complexa que una simple trifurcació.
-> - Animals, fongs i plantes són grans llinatges eucariotes, mentre que «protists» no constitueixen un únic clade.
-> - L’arbre de la vida no té un cim: tots els llinatges actuals han continuat evolucionant fins al present.
-> - La biodiversitat actual és també **diversitat d’històries evolutives**, no només una quantitat d’espècies.
+Aquestes agrupacions són útils per descriure la diversitat animal. Tanmateix, una classificació filogenètica ha de tenir en compte que les aus formen part del llinatge dels rèptils i que els tetràpodes deriven d’un llinatge de vertebrats ossis.
 
 ---
 
