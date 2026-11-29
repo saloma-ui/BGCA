@@ -156,7 +156,7 @@ Les figures noves s'afegeixen automàticament al registre i inicialment queden p
 
 El sistema registra les figures noves, però no n'infereix l'autoria ni la llicència.
 
-**Fitxers actuals:** 105 · **Incorporacions:** 6 · **Pendents de verificar:** 6.
+**Fitxers actuals:** 106 · **Incorporacions:** 7 · **Pendents de verificar:** 7.
 
 | Fitxer | Tipus | Origen | Autor | Llicència | Escala / observacions | Estat |
 |:--|:--|:--|:--|:--|:--|:--|
@@ -166,4 +166,5 @@ El sistema registra les figures noves, però no n'infereix l'autoria ni la llic�
 | [fig04_quatre_paisatges.webp](https://github.com/saloma-ui/BGCA/blob/main/docs/activitats/ud2/a04_ud02/figures/fig04_quatre_paisatges.webp) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [fig05_perfil_sols.webp](https://github.com/saloma-ui/BGCA/blob/main/docs/activitats/ud2/a04_ud02/figures/fig05_perfil_sols.webp) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [fig06_conca_mediterrania.webp](https://github.com/saloma-ui/BGCA/blob/main/docs/activitats/ud2/a04_ud02/figures/fig06_conca_mediterrania.webp) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [Evidències de l’oxigenació terrestre.png](https://github.com/saloma-ui/BGCA/blob/main/docs/material/ud3/figures/Evide%CC%80ncies%20de%20l%E2%80%99oxigenacio%CC%81%20terrestre.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 <!-- FIGURES_AUTO_FI -->
