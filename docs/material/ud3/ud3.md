@@ -171,321 +171,100 @@ LUCA no va ser necessàriament el primer ésser viu. Representa una població an
 
 ## 3. Una biosfera que transforma el planeta
 
-Quan varen aparèixer els primers sistemes vius, la Terra ja tenia oceans, atmosfera i una geologia activa. Però la relació entre la vida i el planeta no ha estat unidireccional. Els organismes no només han hagut d’adaptar-se a unes condicions ambientals determinades: **la seva activitat també ha modificat aquestes condicions**.
+Els éssers vius no només s’adapten a les condicions ambientals, sinó que també les transformen. Un dels exemples més importants d’aquesta interacció és l’oxigenació de l’atmosfera terrestre.
 
-Un dels exemples més importants és l’oxigen. Avui representa prop del 21 % de l’atmosfera i resulta imprescindible per a la respiració aeròbia de molts organismes. A la Terra primerenca, però, l’**oxigen molecular lliure (O₂)** era molt escàs.
+### 3.1. Evidències de vida antiga
 
-La seva acumulació va ser el resultat d’una llarga interacció entre **innovacions biològiques, processos geoquímics i temps geològic**.
+Els primers organismes eren microscòpics i tenien poques possibilitats de fossilitzar-se.
 
-### 3.1. Com sabem que hi havia vida a la Terra antiga?
+Per reconstruir la vida més antiga combinam diferents tipus d’evidències: microfòssils, estromatòlits i senyals geoquímiques (figura 4).
 
-Com més enrere anam en el temps, més difícil és trobar restes directes dels organismes. Les roques més antigues han estat sovint deformades, metamorfosades, erosionades o destruïdes. A més, els primers organismes eren microscòpics i no tenien esquelets ni altres parts dures que fossilitzassin fàcilment.
-
-Per això, per estudiar la vida més antiga s’han de combinar diferents tipus d’evidències.
-
-#### Microfòssils
-
-Algunes roques molt antigues contenen estructures microscòpiques que poden correspondre a restes de cèl·lules. Per interpretar-les com a **microfòssils**, però, no basta que tenguin una forma semblant a una cèl·lula: s’ha de comprovar també la composició, el context geològic i si processos abiòtics podrien haver originat estructures semblants.
-
-#### Estromatòlits
-
-Els **estromatòlits** són estructures laminades que es poden formar quan comunitats microbianes modifiquen i retenen sediments o afavoreixen la precipitació de minerals.
-
-Actualment encara se’n formen en alguns ambients, cosa que ajuda a interpretar estructures semblants conservades en roques antigues.
-
-Tot i així, una forma laminada per si sola no és una prova absoluta d’activitat biològica. La interpretació és més sòlida quan la morfologia, l’estructura interna, la composició i el context geològic són coherents entre si.
-
-#### Senyals geoquímiques
-
-La vida també pot deixar rastres sense conservar cap organisme.
-
-Alguns processos biològics utilitzen preferentment uns isòtops respecte d’altres. Per exemple, molts processos metabòlics discriminen lleugerament entre els isòtops del carboni. Una proporció isotòpica determinada conservada en materials antics pot ser, per tant, **compatible amb activitat biològica**.
-
-Però una senyal geoquímica tampoc parla tota sola: s’ha de demostrar que no existeix una explicació abiòtica igualment plausible.
-
-> **Idea important**
->
-> No disposam d’un únic «fòssil més antic» que resolgui per si sol quan va aparèixer la vida. Les afirmacions sobre la vida més antiga depenen de **conjunts d’evidències amb graus diferents d’incertesa**.
+Alguns processos abiòtics poden generar senyals semblants. Per això, la interpretació és més robusta quan coincideixen diverses evidències independents.
 
 ![Figura 4 · Evidències de vida antiga](figures/ud03-guia-f04-evidencies-vida-antiga.png)
 
-<!--
-FIGURA UD03-GUIA-F04
-Funció: mostrar que la vida antiga es reconstrueix combinant evidències diferents.
+### 3.2. De la vida anaeròbia a la fotosíntesi oxigènica
 
-Disseny:
-- tres panells simples:
-  A) microfòssil en secció;
-  B) estromatòlit laminat;
-  C) senyal geoquímica/isotòpica;
-- cada panell ha d'indicar només "què observam", no la conclusió completa;
-- una fletxa o esquema final: evidències independents → interpretació més robusta;
-- evitar assignar una única data a "l'origen de la vida";
-- aspecte de làmina científica, no d'infografia carregada.
--->
+L’atmosfera de la Terra primitiva contenia molt poc oxigen molecular lliure (O₂). Els primers organismes obtenien energia mitjançant **metabolismes anaerobis**, que no necessiten oxigen.
 
-### 3.2. Una biosfera sense oxigen lliure abundant
+Alguns microorganismes varen desenvolupar formes de fotosíntesi que utilitzaven l’energia de la llum sense alliberar oxigen: la fotosíntesi anoxigènica.
 
-Els primers ecosistemes varen existir en una Terra molt diferent de l’actual.
+Posteriorment va aparèixer la **fotosíntesi oxigènica**, que permet fabricar matèria orgànica utilitzant energia lluminosa i allibera oxigen.
 
-L’atmosfera i els oceans superficials contenien molt poc **O₂ lliure**. Això significa que els primers organismes no podien dependre de la respiració aeròbia tal com la coneixem avui.
-
-Havien d’obtenir energia mitjançant **metabolismes anaerobis**, és a dir, processos que no necessiten oxigen molecular.
-
-No aprofundirem encara en la diversitat metabòlica dels microorganismes, que estudiarem més endavant. Aquí ens interessa una idea general:
-
-> **la vida va existir durant molt de temps abans que l’atmosfera contingués quantitats importants d’oxigen.**
-
-Alguns microorganismes varen desenvolupar formes de **fotosíntesi anoxigènica**, que utilitzen la llum com a font d’energia però no produeixen O₂.
-
-Més endavant va aparèixer una innovació que acabaria tenint conseqüències planetàries: la **fotosíntesi oxigènica**.
-
-### 3.3. La fotosíntesi oxigènica: una innovació que canvia l’entorn
-
-La fotosíntesi oxigènica utilitza energia lluminosa per fabricar matèria orgànica a partir de substàncies inorgàniques i allibera **oxigen molecular**.
-
-De manera simplificada, el balanç global es pot representar així:
+El seu balanç global simplificat és:
 
 \[
 6\,CO_2 + 6\,H_2O \xrightarrow{\text{llum}} C_6H_{12}O_6 + 6\,O_2
 \]
 
-Aquesta expressió resumeix el balanç global, però no representa totes les reaccions intermèdies de la fotosíntesi.
+L’oxigen alliberat procedeix de l’aigua.
 
-Un detall important és que **l’O₂ alliberat procedeix de l’aigua**, no del CO₂.
+Els cianobacteris són organismes procariotes capaços de realitzar aquest tipus de fotosíntesi. La seva aparició va tenir conseqüències profundes sobre la química del planeta.
 
-Els **cianobacteris** són organismes procariotes actuals capaços de fer fotosíntesi oxigènica. Les evidències indiquen que aquest tipus de metabolisme ja existia molt abans que l’oxigen començàs a acumular-se de manera important a l’atmosfera.
+### 3.3. Producció i acumulació d’oxigen
 
-Això genera una aparent contradicció:
+La producció d’oxigen no implica necessàriament que aquest s’acumuli a l’atmosfera.
 
-> **si ja es produïa oxigen, per què l’atmosfera va continuar tenint-ne tan poc durant molt de temps?**
+Inicialment, bona part de l’oxigen produït per la fotosíntesi reaccionava amb el ferro dissolt als oceans i altres substàncies susceptibles d’oxidar-se. Aquests processos de consum s’anomenen **embornals d’oxigen**.
 
-La resposta obliga a diferenciar entre **producció** i **acumulació**.
-
-### 3.4. Produir oxigen no significa acumular-lo
-
-Imaginem un recipient al qual entra aigua però que té diversos desguassos oberts. Encara que hi entri aigua contínuament, el nivell no augmentarà mentre la sortida sigui igual o superior a l’entrada.
-
-Amb l’oxigen de la Terra primerenca passava una cosa semblant.
-
-La fotosíntesi oxigènica podia produir O₂, però aquest reaccionava ràpidament amb materials que es trobaven en estat reduït. Aquests processos actuaven com a **embornals d’oxigen**.
-
-Entre els principals consumidors d’O₂ hi havia:
-
-- **ferro dissolt als oceans** en estat reduït;
-- minerals i roques de l’escorça susceptibles d’oxidar-se;
-- gasos volcànics i altres compostos reduïts;
-- matèria orgànica que podia ser oxidada.
-
-Per tant, durant molt de temps:
-
-**producció biològica d’O₂ → consum geoquímic → poca acumulació a l’atmosfera**
-
-Un exemple especialment important és el ferro.
-
-Als oceans antics hi havia abundant **ferro ferrós (Fe²⁺)** dissolt. Quan l’oxigen reaccionava amb aquest ferro, es formaven compostos de ferro oxidat molt menys solubles, que podien precipitar i acumular-se als sediments.
-
-Això va contribuir a formar moltes **formacions de ferro bandejat**, roques sedimentàries caracteritzades per capes riques en minerals de ferro.
-
-Només quan la producció d’oxigen va arribar a superar de manera sostinguda la capacitat dels principals embornals, l’O₂ va poder començar a **acumular-se de forma persistent** als oceans superficials i a l’atmosfera.
+Quan la producció d’oxigen va superar de manera sostinguda el seu consum, l’O₂ es va poder començar a acumular.
 
 ![Figura 5 · Producció i acumulació d’oxigen no són el mateix](figures/ud03-guia-f05-produccio-acumulacio-oxigen.png)
 
-<!--
-FIGURA UD03-GUIA-F05
-Funció: explicar el mecanisme necessari per resoldre activitats que diferencien producció d'O2 i acumulació atmosfèrica.
+### 3.4. Evidències de l’oxigenació atmosfèrica
 
-Disseny:
-- dos moments o situacions:
-  A) producció d'O2 + embornals grans → O2 consumit → atmosfera pobra en O2;
-  B) producció sostinguda + capacitat dels embornals reduïda → acumulació d'O2;
-- mostrar de manera clara el ferro oceànic Fe2+ → ferro oxidat que precipita;
-- no representar els embornals com si desapareguessin completament;
-- poc text i fletxes clares.
--->
+Els canvis en la composició de l’atmosfera antiga es poden reconstruir a partir de les evidències conservades a les roques.
 
-### 3.5. Com detectam l’oxigenació d’un planeta antic?
+Entre els principals indicadors hi ha les formacions de ferro bandejat, el senyal isotòpic del sofre (S-MIF) i els sediments continentals oxidats (figura 6).
 
-No podem prendre una mostra directa de l’atmosfera de fa 2.400 milions d’anys. L’oxigenació s’ha reconstruït a partir de **canvis conservats en les roques**.
+El S-MIF és un senyal isotòpic característic de condicions atmosfèriques molt pobres en oxigen. La seva desaparició generalitzada del registre geològic constitueix una evidència indirecta de l’oxigenació atmosfèrica.
 
-Cap indicador és perfecte per si sol. El patró general s’obté combinant diversos registres.
-
-#### Formacions de ferro bandejat
-
-Les **formacions de ferro bandejat** mostren que grans quantitats de ferro dissolt varen ser oxidades i precipitades als oceans antics.
-
-Aquest registre és coherent amb la producció d’oxidants, entre els quals l’oxigen produït biològicament va tenir un paper fonamental.
-
-Però una formació de ferro bandejat no és un «mesurador directe» de la concentració atmosfèrica d’O₂. Reflecteix processos oceànics i geoquímics que s’han d’interpretar dins el seu context.
-
-#### Isòtops del sofre
-
-El sofre té diversos **isòtops estables**, sobretot ³²S, ³³S, ³⁴S i ³⁶S. En aquest procés els isòtops **no es desintegren ni es transformen els uns en els altres**. El que pot canviar és la proporció amb què els diferents isòtops queden incorporats als productes d’una reacció química.
-
-En molts processos naturals aquesta distribució depèn lleugerament de la massa: les molècules que contenen isòtops més lleugers o més pesants no reaccionen exactament igual. Com que l’efecte depèn de la diferència de massa, si coneixem el comportament de ³⁴S respecte de ³²S podem predir aproximadament quin comportament hauria de tenir ³³S. Això s’anomena **fraccionament dependent de la massa**.
-
-En moltes roques de l’Arqueà, però, les proporcions de ³³S, ³⁴S i ³⁶S **no segueixen aquestes relacions esperades**. Aquest patró s’anomena **fraccionament independent de la massa del sofre** (S-MIF).
-
-Com es podia generar? Els volcans alliberaven compostos de sofre, com el **SO₂**, a l’atmosfera. Quan l’atmosfera contenia molt poc O₂ també hi havia molt poc **ozó (O₃)**, de manera que una radiació ultraviolada que avui queda fortament filtrada podia participar en reaccions fotoquímiques del SO₂.
-
-La idea clau és que **les molècules de SO₂ que contenen els diferents isòtops del sofre no participen exactament igual en determinades reaccions fotoquímiques**. Les petites diferències entre ³²S, ³³S, ³⁴S i ³⁶S fan que les molècules que els contenen puguin absorbir determinades longituds d’ona o reaccionar amb probabilitats lleugerament diferents.
-
-Com a conseqüència, alguns productes de les reaccions poden quedar relativament enriquits en uns isòtops i altres productes, en uns altres. El que és excepcional és que aquesta distribució **no segueix la relació que esperaríem només a partir de les diferències de massa**. Això és precisament el que caracteritza el S-MIF.
-
-Per tant, el procés es pot resumir així:
-
-**SO₂ amb diferents isòtops del sofre → interacció lleugerament diferent amb la radiació UV → participació desigual en les reaccions fotoquímiques → productes amb proporcions isotòpiques diferents**
-
-Els diferents productes del sofre podien arribar a la superfície i quedar incorporats als sediments. Així, aquella signatura atmosfèrica quedava preservada a les roques.
-
-Quan l’O₂ va començar a acumular-se de manera persistent, també va canviar la química de l’atmosfera: es va poder formar més ozó, que filtra radiació ultraviolada, i les espècies de sofre varen circular en condicions més oxidants. En aquestes noves condicions, el senyal S-MIF va deixar de generar-se o de conservar-se de la mateixa manera.
-
-Per això, la presència de S-MIF en moltes roques antigues és compatible amb una atmosfera **extremadament pobra en oxigen**, mentre que la seva desaparició generalitzada del registre al voltant del Gran Esdeveniment Oxidatiu indica un canvi profund del sistema atmosfèric.
-
-> **Important**
->
-> El S-MIF no ens dona directament un percentatge d’O₂ atmosfèric. És un **indicador indirecte de les condicions químiques de l’atmosfera** en què es varen formar i preservar aquells compostos de sofre.
-
-#### Sediments continentals oxidats
-
-Quan l’oxigen atmosfèric va augmentar, també es va intensificar l’oxidació de minerals exposats als continents.
-
-A partir de determinats moments del registre es fan més habituals sediments continentals de tonalitats vermelloses produïdes per **òxids de ferro**, compatibles amb una atmosfera més oxidant.
-
-Per tant, la inferència no depèn d’una sola roca:
-
-**canvis mineralògics + senyals isotòpiques + sediments oxidats → evidència d’una oxigenació global**
+Cap d’aquests indicadors permet determinar directament la concentració d’oxigen. La interpretació és més robusta quan coincideixen diverses evidències independents.
 
 ![Figura 6 · Evidències d’un planeta que s’oxigena](figures/ud03-guia-f06-evidencies-oxigenacio.png)
 
-<!--
-FIGURA UD03-GUIA-F06
-Funció: material de consulta per relacionar evidències geològiques amb la inferència d'oxigenació.
+### 3.5. El Gran Esdeveniment Oxidatiu
 
-Disseny:
-- tres evidències en paral·lel:
-  formacions de ferro bandejat;
-  canvi en el senyal isotòpic del sofre;
-  sediments continentals oxidats;
-- per al panell del sofre, representar de manera molt simple:
-  atmosfera amb molt poc O2/O3 → UV + SO2 volcànic;
-  les molècules que contenen 32S, 33S, 34S i 36S participen de manera lleugerament diferent en determinades reaccions fotoquímiques;
-  → productes amb proporcions isotòpiques diferents (S-MIF) → preservació als sediments;
-  després, augment persistent d'O2 → canvi de la química atmosfèrica → desaparició generalitzada del senyal;
-- NO representar cap isòtop com si es transformàs o decaigués en un altre;
-- estructura general: registre observable → inferència possible;
-- deixar clar visualment que cap indicador és una mesura directa de la concentració d'O2;
-- evitar gràfiques amb valors inventats.
--->
+Anomenam **Gran Esdeveniment Oxidatiu (GOE)** la transició durant la qual l’oxigen va començar a acumular-se de manera persistent a l’atmosfera, aproximadament entre fa 2.400 i 2.100 milions d’anys.
 
-### 3.6. El Gran Esdeveniment Oxidatiu
+No va ser un canvi instantani ni es varen assolir immediatament les concentracions actuals d’oxigen.
 
-Anomenam **Gran Esdeveniment Oxidatiu** —o GOE, de l’anglès *Great Oxidation Event*— el gran canvi del sistema Terra durant el qual l’oxigen molecular va començar a mantenir-se de manera persistent a l’atmosfera, aproximadament entre **2,4 i 2,1 Ga**.
+L’oxigenació va tenir conseqüències importants:
 
-El nom pot induir a imaginar un canvi instantani. No va ser així.
+- Va modificar els ambients on vivien els organismes anaerobis, per a molts dels quals l’oxigen era tòxic.
+- Va ampliar les possibilitats de la respiració aeròbia, que permet obtenir més energia utilitzable que moltes vies anaeròbies.
+- Va afavorir la formació d’ozó atmosfèric, que absorbeix part de la radiació ultraviolada.
 
-No hi va haver un dia en què una atmosfera sense oxigen es convertís sobtadament en una atmosfera semblant a l’actual. Va ser una **transició prolongada i complexa**, amb oscil·lacions i amb concentracions d’O₂ molt inferiors a les modernes durant bona part del Proterozoic.
+La biosfera havia transformat el planeta i, al mateix temps, aquesta transformació va modificar les possibilitats evolutives dels organismes.
 
-El GOE és especialment important perquè mostra una interacció en dues direccions:
+### 3.6. L’origen de la cèl·lula eucariota
 
-**biosfera → modifica la química del planeta**
+Les cèl·lules eucariotes es caracteritzen per la presència d’un nucli i una organització interna compartimentada, amb orgànuls delimitats per membranes.
 
-però també:
+La **teoria endosimbiòtica** explica l’origen d’alguns d’aquests orgànuls:
 
-**canvi químic del planeta → modifica les condicions de vida de la biosfera**
+- **Mitocondris:** procedeixen de bacteris incorporats a una cèl·lula ancestral que varen establir-hi una associació permanent.
+- **Cloroplasts:** procedeixen de cianobacteris incorporats posteriorment a cèl·lules eucariotes.
 
-L’oxigen era un producte metabòlic per als organismes que el generaven, però per a molts organismes anaerobis constituïa una substància reactiva i potencialment tòxica. L’augment de l’O₂ va transformar, per tant, els ambients disponibles i les pressions de selecció.
+Diverses evidències donen suport a aquesta teoria:
 
-### 3.7. Oxigen i noves possibilitats metabòliques
+- Presència d’ADN propi.
+- Ribosomes de tipus bacterià.
+- Divisió a partir d’orgànuls preexistents.
+- Presència d’una doble membrana.
+- Semblances moleculars amb determinats grups de bacteris.
 
-L’oxigen també va obrir una possibilitat energètica molt important: la **respiració aeròbia**.
+Aquestes evidències permeten reconstruir una transició evolutiva en què organismes inicialment independents varen acabar formant part d’una mateixa cèl·lula.
 
-En termes generals, oxidar completament molècules orgàniques utilitzant O₂ com a acceptor final d’electrons permet obtenir molta més energia utilitzable per unitat de matèria orgànica que moltes vies anaeròbies.
+### 3.7. L’aparició de la pluricel·lularitat
 
-Això no significa que els organismes aerobis siguin «superiors» als anaerobis. Els metabolismes anaerobis continuen essent eficients i essencials en nombrosos ambients actuals.
+La pluricel·lularitat implica l’associació estable de cèl·lules. En els organismes pluricel·lulars complexos, les cèl·lules es comuniquen, coordinen la seva activitat i poden especialitzar-se en funcions diferents.
 
-El que va canviar és que, allà on hi havia oxigen disponible, es va obrir un **nou conjunt de possibilitats metabòliques i ecològiques**.
+La pluricel·lularitat ha evolucionat independentment en diversos llinatges, com els animals, les plantes i els fongs.
 
-A mesura que l’O₂ atmosfèric augmentava, una part es transformava en **ozó (O₃)** a les capes altes de l’atmosfera. L’ozó absorbeix una part important de la radiació ultraviolada, de manera que el canvi en la composició atmosfèrica també va modificar les condicions de radiació a la superfície.
+La disponibilitat d’oxigen va afavorir determinades possibilitats metabòliques, però no explica per si sola l’origen de la pluricel·lularitat. Aquesta transició va dependre de múltiples factors biològics i ambientals.
 
-### 3.8. La cèl·lula eucariota: una nova forma d’organització
-
-Durant una gran part de la història de la vida només varen existir organismes procariotes. Més endavant aparegueren les **cèl·lules eucariotes**, caracteritzades per una organització interna més compartimentada, amb nucli i diversos orgànuls delimitats per membranes.
-
-Una de les transicions fonamentals en l’origen dels eucariotes s’explica mitjançant la **teoria endosimbiòtica**.
-
-Segons aquesta teoria, alguns orgànuls eucariotes varen originar-se a partir de bacteris que varen passar a viure dins una altra cèl·lula i establiren una associació permanent.
-
-#### Origen dels mitocondris
-
-Els avantpassats dels **mitocondris** varen ser bacteris capaços de respiració aeròbia. La seva incorporació estable a una cèl·lula hoste va donar lloc a una associació en què l’antic bacteri acabà convertint-se en orgànul.
-
-Tots els grans llinatges eucariotes coneguts deriven d’avantpassats que ja havien adquirit mitocondris, encara que alguns organismes actuals els tenguin molt modificats.
-
-#### Origen dels cloroplasts
-
-Més tard, en un llinatge eucariota, una cèl·lula va incorporar un **cianobacteri fotosintètic**. D’aquesta endosimbiosi s’originaren els cloroplasts dels llinatges fotosintètics primaris.
-
-Diverses evidències donen suport a l’origen bacterià de mitocondris i cloroplasts:
-
-- contenen **ADN propi**;
-- es divideixen a partir d’orgànuls preexistents;
-- tenen ribosomes de tipus bacterià;
-- presenten membranes coherents amb un origen endosimbiòtic;
-- les comparacions moleculars els relacionen amb grups bacterians concrets.
-
-La teoria endosimbiòtica és, per tant, molt més que una semblança visual entre orgànuls i bacteris: és una explicació sustentada per **evidències estructurals, bioquímiques i moleculars independents**.
-
-### 3.9. Pluricel·lularitat: cooperar i especialitzar-se
-
-Una altra gran transició de la història de la vida va ser l’aparició de la **pluricel·lularitat**.
-
-Ser pluricel·lular no consisteix simplement a tenir moltes cèl·lules juntes. En els organismes pluricel·lulars complexos les cèl·lules:
-
-- romanen associades;
-- es comuniquen;
-- coordinen l’activitat;
-- poden especialitzar-se en funcions diferents;
-- depenen, en major o menor grau, del conjunt de l’organisme.
-
-La pluricel·lularitat **no va aparèixer una sola vegada**. Ha evolucionat independentment en diferents llinatges, entre els quals animals, plantes, fongs i diversos grups d’algues.
-
-Això és una idea evolutiva important: una característica semblant pot aparèixer en llinatges diferents a partir de processos independents.
-
-La disponibilitat d’oxigen probablement va ampliar les possibilitats energètiques per a alguns organismes grans i complexos, però seria massa simple afirmar:
-
-**més O₂ → pluricel·lularitat**
-
-Entre el Gran Esdeveniment Oxidatiu i la diversificació dels grans organismes pluricel·lulars transcorregueren enormes intervals de temps. L’origen i expansió de la pluricel·lularitat depenen de **molts factors biològics i ambientals**, no d’una sola causa.
-
-### 3.10. Les grans transicions no formen una escala lineal
-
-Podem resumir alguns dels grans canvis treballats fins ara:
-
-**vida cel·lular → fotosíntesi oxigènica → oxigenació planetària → eucariotes → pluricel·lularitat**
-
-Aquesta seqüència és útil per ordenar esdeveniments, però pot resultar enganyosa si la interpretam com una escala en què cada novetat substitueix l’anterior.
-
-Els procariotes no varen desaparèixer quan aparegueren els eucariotes. Els organismes unicel·lulars no varen ser substituïts pels pluricel·lulars. Els metabolismes anaerobis no varen deixar d’existir quan augmentà l’oxigen.
-
-Totes aquestes formes de vida **continuen coexistint avui**.
-
-A més, les transicions no són independents del planeta que les envolta. Cada innovació apareix dins una biosfera que ja existeix i pot modificar les condicions per als llinatges posteriors.
-
-
----
-
-> **Idees clau del bloc 3**
->
-> - La vida més antiga es reconstrueix combinant **fòssils, estructures sedimentàries i senyals geoquímiques**; cap evidència aïllada proporciona tota la història.
-> - Durant una gran part de la història terrestre hi va haver vida amb molt poc **O₂ lliure** a l’atmosfera.
-> - La **fotosíntesi oxigènica** va començar a produir O₂ molt abans que aquest s’acumulàs de manera important.
-> - **Producció i acumulació no són el mateix**: inicialment l’oxigen reaccionava amb ferro i altres materials reduïts que actuaven com a embornals.
-> - El **Gran Esdeveniment Oxidatiu** va ser una transició prolongada del sistema Terra, no un canvi instantani ni l’arribada immediata als nivells actuals d’oxigen.
-> - L’augment de l’O₂ va modificar els ecosistemes i va obrir noves possibilitats metabòliques, però no explica tot sol les transicions biològiques posteriors.
-> - Els **mitocondris i cloroplasts** tenen origen endosimbiòtic i aquesta explicació està sustentada per diverses línies d’evidència.
-> - La **pluricel·lularitat va evolucionar diverses vegades** i no va substituir la vida unicel·lular.
-> - La història de la biosfera és una història de **coexistència, ramificació i interacció amb el planeta**, no una escala lineal de progrés.
+Els organismes procariotes, els eucariotes unicel·lulars i els pluricel·lulars continuen coexistint actualment.
 
 ---
 
