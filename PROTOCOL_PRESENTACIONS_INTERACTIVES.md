@@ -1,6 +1,6 @@
 # Protocol de presentacions interactives BGCA
 
-**Versió:** 1.0 · 30/11/2026  
+**Versió:** 1.1 · 30/11/2026  
 **Àmbit:** Biologia, Geologia i Ciències Ambientals · 1r de Batxillerat  
 **Estat:** convenció operativa del projecte, basada en el prototip UD03 validat a l'aula de proves. La plantilla de demostració encara requereix validació visual al navegador.
 
@@ -40,7 +40,7 @@ Per a lectures i investigacions, diferenciar el problema científic, l'explicaci
 | Evidència visual | vida-slide vida-visual; vida-escena | Gràfic, mapa, esquema o taula com a imatge |
 | Repte individual | vida-slide vida-final vida-investigacio; vida-repte | Investigació o problema |
 
-La plantilla mostra aquests vuit usos. La diapositiva d'evidència de la demostració conté una il·lustració narrativa provisional: en una activitat real cal substituir-la per una evidència pertinent. El catàleg de temes (vida-cataleg i vida-temes) té suport CSS heretat, però no és el format preferent per presentar investigacions individuals.
+La plantilla mostra aquests vuit usos i un novè exemple de revelació progressiva. La diapositiva d'evidència de la demostració conté una il·lustració narrativa provisional: en una activitat real cal substituir-la per una evidència pertinent. El catàleg de temes (vida-cataleg i vida-temes) té suport CSS heretat, però no és el format preferent per presentar investigacions individuals.
 
 Es poden duplicar, eliminar i reordenar blocs. No hi ha un nombre obligatori de diapositives ni una seqüència única.
 
@@ -98,8 +98,7 @@ Si canvia la profunditat o l'estructura d'URL del web, cal revisar les rutes. El
 - Cada diapositiva és una secció amb classe vida-slide, més les classes que pertoquin. La primera no té hidden; les altres sí.
 - Conservar el bloc de controls de la plantilla: data-vida="prev", "next", "count", "full" i contenidor vida-dots. El motor necessita tots aquests elements.
 - El motor inicialitza els contenidors que duen data-bgca-presentacio, genera els punts de navegació i calcula el recompte. Actualitzar també el recompte inicial del codi per coherència abans de la inicialització.
-- No duplicar ni reprogramar el CSS o el JavaScript dins cada index.md. Les adaptacions generals s'han de provar de manera aïllada abans d'incorporar-les al motor comú.
-- No emprar JavaScript ni CSS de producció per experimentar amb funcionalitats noves.
+- No duplicar ni reprogramar el CSS o el JavaScript dins cada index.md. Aplicar els dos nivells d'intervenció de l'apartat 10.
 
 ## 6. Funcions disponibles i límits
 
@@ -107,7 +106,9 @@ Implementades en el motor actual: avançament manual, anterior/següent, límits
 
 La pantalla completa depèn de les capacitats i permisos del navegador. No s'ha de prometre compatibilitat universal. El gest tàctil s'ha de provar en dispositiu real. Si el motor no s'inicialitza, les diapositives amb hidden no es mostraran; no existeix encara una alternativa completa sense JavaScript.
 
-Pendents, no implementades en aquesta versió: revelació progressiva, notes del professor, ampliació específica de figures i enllaç directe a una diapositiva concreta. No presentar-les com a funcions disponibles fins que s'hagin desenvolupat i validat.
+Revelació progressiva implementada en el motor v1.1, amb proves de lògica automatitzades; validació visual i funcional al navegador pendent. Afegir data-reveal amb enters positius als elements que s'han de revelar. Els elements amb el mateix número apareixen junts; els números no consecutius són admesos. Afegir la classe vida-reveal-hidden al contingut inicialment ocult per evitar que aparegui abans de la inicialització. Es reserva l'espai dels elements ocults. Següent revela el grup següent; quan tots són visibles, avança de diapositiva. Anterior desfà el darrer grup; des del pas inicial torna a la diapositiva anterior amb tots els grups visibles. L'accés directe, Home i End obren la diapositiva en estat inicial. Les diapositives sense data-reveal conserven la navegació habitual. El comptador indica el pas quan correspon. No emprar atributs data-reveal amb valors no vàlids ni niar elements amb passos diferents.
+
+Pendents, no implementades en aquesta versió: notes del professor, ampliació específica de figures i enllaç directe a una diapositiva concreta. No presentar-les com a funcions disponibles fins que s'hagin desenvolupat i validat.
 
 ## 7. Flux de creació i publicació
 
@@ -153,7 +154,7 @@ No publicar còpies íntegres d'articles protegits en un repositori públic sens
 
 Les presentacions de producció comparteixen CSS i JavaScript. Per tant, editar directament aquests fitxers afecta potencialment totes les presentacions que els carreguen, inclosa la còpia de proves UD03. Una carpeta de proves per si sola no aïlla els canvis al motor.
 
-Per a noves funcions o canvis visuals generals:
+Les ampliacions petites, opcionals i retrocompatibles es poden aplicar directament a la branca principal després de registrar la versió estable i executar comprovacions prèvies; després cal verificar el desplegament i poder revertir el canvi. Els canvis estructurals o redissenys generals requereixen l'entorn aïllat següent:
 
 1. Crear una branca de proves o una còpia amb fitxers CSS i JS experimentals separats; no canviar les referències de producció.
 2. Conservar els originals i registrar la revisió de partida.
@@ -167,6 +168,6 @@ La còpia introduccio_proves es conserva com a referència comparativa. No és u
 
 La introducció UD03, amb 18 diapositives, és el prototip operatiu: sis il·lustracions amb afirmació i pregunta, lectura, debat, presentació del projecte, vuit investigacions individuals i metodologia.
 
-La còpia de migració fou validada pel professor en aspecte, visualització de les 18 diapositives, botons, fletxes, accés directe, pantalla completa i enllaços externs. La migració posterior va conservar el contingut i les figures. La plantilla de vuit diapositives s'ha verificat al repositori; la seva comprovació al navegador resta pendent de registre.
+La còpia de migració fou validada pel professor en aspecte, visualització de les 18 diapositives, botons, fletxes, accés directe, pantalla completa i enllaços externs. La migració posterior va conservar el contingut i les figures. La plantilla de nou diapositives inclou la demostració de revelació progressiva; la seva comprovació al navegador resta pendent de registre. La versió 1.1 conserva els fitxers UD03 i ha superat simulacions automatitzades de navegació convencional i progressiva. La validació real al navegador continua pendent.
 
 Aquest protocol fixa les convencions actuals i serà revisable quan es detectin necessitats didàctiques o tècniques noves.
