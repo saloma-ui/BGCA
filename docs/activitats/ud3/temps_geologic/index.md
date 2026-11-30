@@ -18,7 +18,7 @@ hide:
   </div>
   <div class="bgca-visor-stage" tabindex="0" aria-label="Àrea d'exploració: usa les fletxes per desplaçar-te i més o menys per ampliar">
     <img src="figures/Hist%C3%B2ria%20de%20la%20Terra%20%281%29.svg" alt="Diagrama circular del temps geològic amb fites geològiques i biològiques" draggable="false">
-    <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="oceans" data-bounds="0.594,0.120,0.141,0.035" aria-label="Informació: formació dels primers oceans" title="Formació dels primers oceans"></button>
+    <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="oceans" data-bounds="0.593,0.121,0.144,0.032" aria-label="Informació: formació dels primers oceans" title="Formació dels primers oceans"></button>
   </div>
   <aside class="bgca-visor-info" aria-label="Informació sobre l’esdeveniment" hidden>
     <button type="button" data-visor-close aria-label="Tancar la informació" title="Tancar">×</button>
@@ -33,9 +33,9 @@ hide:
   </aside>
 </div>
 
-<link rel="stylesheet" href="../../../visor_svg.css">
+<link rel="stylesheet" href="../../../visor_svg.css?v=2">
 
-<script src="../../../visor_svg.js"></script>
+<script src="../../../visor_svg.js?v=2"></script>
 
 [Obre el vectorial original](figures/Hist%C3%B2ria%20de%20la%20Terra%20%281%29.svg)
 
