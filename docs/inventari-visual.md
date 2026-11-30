@@ -156,7 +156,7 @@ Les figures noves s'afegeixen automàticament al registre i inicialment queden p
 
 El sistema registra les figures noves, però no n'infereix l'autoria ni la llicència.
 
-**Fitxers actuals:** 113 · **Incorporacions:** 14 · **Pendents de verificar:** 14.
+**Fitxers actuals:** 119 · **Incorporacions:** 20 · **Pendents de verificar:** 20.
 
 | Fitxer | Tipus | Origen | Autor | Llicència | Escala / observacions | Estat |
 |:--|:--|:--|:--|:--|:--|:--|
@@ -172,6 +172,12 @@ El sistema registra les figures noves, però no n'infereix l'autoria ni la llic�
 | [04.webp](https://github.com/saloma-ui/BGCA/blob/main/docs/activitats/ud3/introduccio/04.webp) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [05.webp](https://github.com/saloma-ui/BGCA/blob/main/docs/activitats/ud3/introduccio/05.webp) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [06.webp](https://github.com/saloma-ui/BGCA/blob/main/docs/activitats/ud3/introduccio/06.webp) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [01.webp](https://github.com/saloma-ui/BGCA/blob/main/docs/activitats/ud3/introduccio/figures/01.webp) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [02.webp](https://github.com/saloma-ui/BGCA/blob/main/docs/activitats/ud3/introduccio/figures/02.webp) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [03.webp](https://github.com/saloma-ui/BGCA/blob/main/docs/activitats/ud3/introduccio/figures/03.webp) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [04.webp](https://github.com/saloma-ui/BGCA/blob/main/docs/activitats/ud3/introduccio/figures/04.webp) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [05.webp](https://github.com/saloma-ui/BGCA/blob/main/docs/activitats/ud3/introduccio/figures/05.webp) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [06.webp](https://github.com/saloma-ui/BGCA/blob/main/docs/activitats/ud3/introduccio/figures/06.webp) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [Biodiversitat de les Illes Balears.png](https://github.com/saloma-ui/BGCA/blob/main/docs/material/ud3/figures/Biodiversitat%20de%20les%20Illes%20Balears.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [Evidències de l’oxigenació terrestre.png](https://github.com/saloma-ui/BGCA/blob/main/docs/material/ud3/figures/Evide%CC%80ncies%20de%20l%E2%80%99oxigenacio%CC%81%20terrestre.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 <!-- FIGURES_AUTO_FI -->
