@@ -32,6 +32,7 @@ hide:
     <button type="button" class="bgca-visor-hotspot bgca-visor-hotspot-left" data-visor-hotspot="ediacara" data-bounds="0.004,0.158,0.131,0.059" aria-label="Informació: la biota d’Ediacara" title="La biota d’Ediacara"></button>
     <button type="button" class="bgca-visor-video" data-visor-video="ediacara-video" data-visor-side="left" data-bounds="0.004,0.158,0.131,0.059" aria-label="Vídeo complementari de la biota d’Ediacara" title="Veure el vídeo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 2.5 14 8 5 13.5Z"/></svg></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="cambria" data-bounds="0.187,0.213,0.132,0.060" aria-label="Informació: l’explosió cambriana" title="L’explosió cambriana"></button>
+    <button type="button" class="bgca-visor-video" data-visor-video="cambria-video" data-bounds="0.187,0.213,0.132,0.060" aria-label="Vídeo complementari de l’explosió cambriana" title="Veure el vídeo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 2.5 14 8 5 13.5Z"/></svg></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="oceans" data-bounds="0.593,0.121,0.144,0.032" aria-label="Informació: formació dels primers oceans" title="Formació dels primers oceans"></button>
   </div>
   <aside class="bgca-visor-info" aria-label="Informació sobre l’esdeveniment" hidden>
@@ -286,6 +287,12 @@ hide:
       <p>Entre les explicacions proposades hi ha els canvis ambientals i l’aparició de noves interaccions ecològiques amb altres animals.</p>
       <p><strong>La història evolutiva no és una successió lineal de formes cada vegada més complexes. Molts llinatges es diversifiquen i posteriorment desapareixen sense deixar descendents actuals coneguts.</strong></p>
       <p><strong>Fonts científiques:</strong> <a href="https://doi.org/10.1126/science.aat7228" target="_blank" rel="noopener noreferrer">Bobrovskiy et al. (2018) · Science</a> · <a href="https://doi.org/10.1073/pnas.2207475119" target="_blank" rel="noopener noreferrer">Evans et al. (2022) · PNAS</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11559618/" target="_blank" rel="noopener noreferrer">Ediacaran origin and Ediacaran–Cambrian diversification of Metazoa (2024)</a> · <a href="https://doi.org/10.1017/pab.2024.21" target="_blank" rel="noopener noreferrer">Mitchell i Pates (2025) · Paleobiology</a>.</p>
+    </div>
+    <div data-visor-entry="cambria-video" data-youtube-id="vsKfEU2-8Sc" hidden>
+      <p class="visor-date">CAMBRIÀ · VÍDEO COMPLEMENTARI</p>
+      <h2>Vídeo sobre l’explosió cambriana</h2>
+      <div class="bgca-visor-video-frame"></div>
+      <p><small>La reproducció depèn de la disponibilitat del vídeo i dels permisos d’incrustació de YouTube.</small></p>
     </div>
     <div data-visor-entry="cambria" hidden>
       <p class="visor-date">CAMBRIÀ INFERIOR · APROXIMADAMENT 539–520 Ma</p>
