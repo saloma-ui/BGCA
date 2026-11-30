@@ -26,6 +26,7 @@ hide:
     <button type="button" class="bgca-visor-hotspot bgca-visor-hotspot-left" data-visor-hotspot="dresser" data-bounds="0.865,0.500,0.132,0.063" aria-label="Informació: estromatòlits de Dresser" title="Estromatòlits de la formació de Dresser"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="fotosintesi" data-bounds="0.721,0.828,0.102,0.061" aria-label="Informació: l’origen de la fotosíntesi oxigènica" title="L’origen de la fotosíntesi oxigènica"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="goe" data-bounds="0.581,0.872,0.134,0.032" aria-label="Informació: el gran esdeveniment d’oxidació" title="El gran esdeveniment d’oxidació"></button>
+    <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="huronia" data-bounds="0.458,0.735,0.146,0.040" aria-label="Informació: les glaciacions huronianes" title="Les glaciacions huronianes"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="oceans" data-bounds="0.593,0.121,0.144,0.032" aria-label="Informació: formació dels primers oceans" title="Formació dels primers oceans"></button>
   </div>
   <aside class="bgca-visor-info" aria-label="Informació sobre l’esdeveniment" hidden>
@@ -146,6 +147,25 @@ hide:
       <p><strong>Què encara no sabem?</strong> L’oxigenació no va ser sobtada ni contínua. Alguns estudis suggereixen que els nivells d’oxigen varen experimentar fluctuacions durant uns 200 milions d’anys abans d’estabilitzar-se de manera persistent.</p>
       <p><strong>La Gran Oxidació no marca l’aparició de l’oxigen biològic, sinó l’inici de la seva acumulació significativa a l’atmosfera.</strong></p>
       <p><strong>Fonts científiques:</strong> <a href="https://www.nature.com/articles/s41586-021-03393-7" target="_blank" rel="noopener noreferrer">Nature (2021) · A 200-million-year delay in permanent atmospheric oxygenation</a> · <a href="https://www.nature.com/articles/s41467-023-35820-w" target="_blank" rel="noopener noreferrer">Nature Communications (2023) · El registre isotòpic del sofre</a> · <a href="https://www.nature.com/articles/s41467-026-76597-y" target="_blank" rel="noopener noreferrer">Nature Communications (2026) · El paper dels nutrients en l’oxigenació</a>.</p>
+    </div>
+    <div data-visor-entry="huronia" hidden>
+      <p class="visor-date">PALEOPROTEROZOIC · 2.400–2.100 Ma (INTERVAL ORIENTATIU)</p>
+      <h2>Les glaciacions huronianes</h2>
+      <p><strong>Què va passar?</strong> La Terra va experimentar diversos episodis de refredament intens durant els quals les glaceres es varen estendre per grans regions del planeta. Aquests episodis varen coincidir, a grans trets, amb la Gran Oxidació.</p>
+      <p><strong>Un possible mecanisme causal</strong></p>
+      <svg class="bgca-visor-luca-tree" viewBox="0 0 320 345" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Possible mecanisme causal del refredament associat a l’oxigenació i retroalimentació positiva gel-albedo">
+<rect x="15" y="8" width="290" height="39" rx="5" fill="#dce5db" stroke="#9eafa5"/><text x="160" y="32" text-anchor="middle" font-size="12" font-weight="500" fill="#233c39">Augment de l’oxigen atmosfèric</text><path d="M160 48 v15 l-4 -5 m4 5 l4 -5" fill="none" stroke="#52756b" stroke-width="1.5"/>
+<rect x="15" y="65" width="290" height="39" rx="5" fill="#e7e8d8" stroke="#9eafa5"/><text x="160" y="89" text-anchor="middle" font-size="12" font-weight="500" fill="#233c39">Disminució del metà (CH₄)</text><path d="M160 105 v15 l-4 -5 m4 5 l4 -5" fill="none" stroke="#52756b" stroke-width="1.5"/>
+<rect x="15" y="122" width="290" height="39" rx="5" fill="#e7e8d8" stroke="#9eafa5"/><text x="160" y="146" text-anchor="middle" font-size="12" font-weight="500" fill="#233c39">Reducció de l’efecte d’hivernacle</text><path d="M160 162 v15 l-4 -5 m4 5 l4 -5" fill="none" stroke="#52756b" stroke-width="1.5"/>
+<rect x="15" y="179" width="290" height="39" rx="5" fill="#dce9ed" stroke="#9eafa5"/><text x="160" y="203" text-anchor="middle" font-size="12" font-weight="500" fill="#233c39">Descens de la temperatura</text><path d="M160 219 v15 l-4 -5 m4 5 l4 -5" fill="none" stroke="#52756b" stroke-width="1.5"/>
+<rect x="15" y="236" width="290" height="39" rx="5" fill="#c6dce2" stroke="#9eafa5"/><text x="160" y="260" text-anchor="middle" font-size="12" font-weight="500" fill="#233c39">Expansió de les superfícies de gel</text>
+<rect x="42" y="294" width="236" height="42" rx="5" fill="#edf3f5" stroke="#8caeb8"/><text x="160" y="310" text-anchor="middle" font-size="11" fill="#415e65">Augment de l’albedo</text><text x="160" y="324" text-anchor="middle" font-size="11" fill="#415e65">Menor absorció de radiació solar</text><path d="M160 276 V292 l-4 -5 m4 5 l4 -5" fill="none" stroke="#52756b" stroke-width="1.5"/><path d="M279 315 H315 V199 H307 l5 -4 m-5 4 l5 4" stroke="#367f91" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/></svg>
+      <p><small>Hipòtesi del refredament associat a l’oxigenació atmosfèrica, reforçat per la retroalimentació positiva entre el gel i l’albedo.</small></p>
+      <p><strong>Com ho sabem?</strong> Les roques sedimentàries del supergrup Huronian, al Canadà, conserven dipòsits interpretats com a sediments d’origen glacial. La seva posició estratigràfica permet identificar diversos episodis de glaciació separats per intervals més càlids.</p>
+      <p><strong>Per què és important?</strong> Aquestes glaciacions mostren com l’activitat biològica pot modificar la composició atmosfèrica i contribuir a desencadenar grans transformacions climàtiques.</p>
+      <p><strong>Què encara no sabem?</strong> Es desconeix l’extensió exacta dels gels i es debat si algun d’aquests episodis va arribar a cobrir pràcticament tot el planeta. Tampoc no està establert que la disminució del metà fos l’única causa del refredament.</p>
+      <p><strong>La biosfera no només s’adapta als canvis ambientals: també pot contribuir a provocar-los.</strong></p>
+      <p><strong>Fonts científiques:</strong> <a href="https://doi.org/10.1073/PNAS.0504878102" target="_blank" rel="noopener noreferrer">Kopp et al. (2005) · PNAS</a> · <a href="https://doi.org/10.1073/PNAS.1608824114" target="_blank" rel="noopener noreferrer">Gumsley et al. (2017) · PNAS</a> · <a href="https://www.nature.com/articles/s43247-026-03518-8" target="_blank" rel="noopener noreferrer">Communications Earth &amp; Environment (2026)</a>.</p>
     </div>
     <div data-visor-entry="oceans" hidden>
       <p class="visor-date">HADEÀ · 4.400–4.300 Ma (datació orientativa)</p>
