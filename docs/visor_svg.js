@@ -8,11 +8,12 @@ function init(root){
  const pointers=new Map();
  function clamp(){const W=stage.clientWidth,H=stage.clientHeight,iw=w*z,ih=h*z;
  x=iw<=W?(W-iw)/2:Math.min(0,Math.max(W-iw,x));y=ih<=H?(H-ih)/2:Math.min(0,Math.max(H-ih,y));}
- function render(){if(!w||!h)return;clamp();img.style.width=w+'px';img.style.height=h+'px';img.style.transform='translate('+x+'px,'+y+'px) scale('+z+')';label.textContent=Math.round(z/base*100)+' %';controls.in.disabled=z>=base*16;controls.out.disabled=z<=base;}
+ function render(){if(!w||!h)return;clamp();img.style.width=w+'px';img.style.height=h+'px';img.style.transform='translate('+x+'px,'+y+'px) scale('+z+')';label.textContent=Math.round(z/base*100)+' %';if(controls.in)controls.in.disabled=z>=base*16;if(controls.out)controls.out.disabled=z<=base;}
  function fit(){if(!img.naturalWidth||!img.naturalHeight||!stage.clientWidth||!stage.clientHeight)return;w=img.naturalWidth;h=img.naturalHeight;base=Math.min(stage.clientWidth/w,stage.clientHeight/h);z=base;x=0;y=0;render();}
  function zoom(f,px=stage.clientWidth/2,py=stage.clientHeight/2){if(!w)return;const next=Math.max(base,Math.min(base*16,z*f));x=px-(px-x)*next/z;y=py-(py-y)*next/z;z=next;render();}
- controls.in.onclick=()=>zoom(1.35);controls.out.onclick=()=>zoom(1/1.35);controls.fit.onclick=fit;
+ if(controls.in)controls.in.onclick=()=>zoom(1.35);if(controls.out)controls.out.onclick=()=>zoom(1/1.35);controls.fit.onclick=fit;
  controls.full.hidden=!root.requestFullscreen;controls.full.onclick=()=>{if(document.fullscreenElement===root)document.exitFullscreen().catch(()=>{});else root.requestFullscreen().catch(()=>{});};
+ document.addEventListener('fullscreenchange',()=>{const active=document.fullscreenElement===root;controls.full.setAttribute('aria-label',active?'Sortir de pantalla completa':'Pantalla completa');controls.full.title=active?'Sortir de pantalla completa':'Pantalla completa';});
  stage.addEventListener('wheel',e=>{e.preventDefault();const r=stage.getBoundingClientRect();zoom(Math.exp(-e.deltaY*.002),e.clientX-r.left,e.clientY-r.top);},{passive:false});
  stage.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button!==0)return;stage.setPointerCapture(e.pointerId);pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});});
  stage.addEventListener('pointermove',e=>{if(!pointers.has(e.pointerId))return;const old=pointers.get(e.pointerId),other=Array.from(pointers.entries()).find(([id])=>id!==e.pointerId)?.[1];pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});
