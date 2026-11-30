@@ -18,10 +18,21 @@ hide:
   </div>
   <div class="bgca-visor-stage" tabindex="0" aria-label="Àrea d'exploració: usa les fletxes per desplaçar-te i més o menys per ampliar">
     <img src="figures/Hist%C3%B2ria%20de%20la%20Terra%20%281%29.svg" alt="Diagrama circular del temps geològic amb fites geològiques i biològiques" draggable="false">
+    <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="theia" data-bounds="0.518,0.215,0.103,0.046" aria-label="Informació: l’origen de la Lluna" title="L’origen de la Lluna"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="oceans" data-bounds="0.593,0.121,0.144,0.032" aria-label="Informació: formació dels primers oceans" title="Formació dels primers oceans"></button>
   </div>
   <aside class="bgca-visor-info" aria-label="Informació sobre l’esdeveniment" hidden>
     <button type="button" data-visor-close aria-label="Tancar la informació" title="Tancar">×</button>
+    <div data-visor-entry="theia" hidden>
+      <p class="visor-date">HADEÀ · FA APROXIMADAMENT 4.500 Ma</p>
+      <h2>L’origen de la Lluna</h2>
+      <p><strong>Què va passar?</strong> Segons la hipòtesi del gran impacte, un cos planetari anomenat Theia hauria col·lidit amb la Terra primitiva. Part del material expulsat hauria donat lloc a la Lluna.</p>
+      <p><strong>En què es basa la hipòtesi?</strong> Les simulacions d’impactes planetaris permeten explicar diverses característiques del sistema Terra-Lluna, com la seva dinàmica i el petit nucli metàl·lic lunar.</p>
+      <p><strong>Quines evidències la qüestionen?</strong> Les roques terrestres i lunars presenten una semblança isotòpica extraordinària, difícil d’explicar amb el model clàssic.</p>
+      <p><strong>Què encara no sabem?</strong> Es debat si Theia tenia una composició semblant a la Terra, si els materials es varen mesclar intensament o si la Lluna es va formar mitjançant diversos impactes.</p>
+      <p><strong>La hipòtesi del gran impacte continua vigent, però el mecanisme concret de formació de la Lluna encara és objecte d’investigació.</strong></p>
+      <p><strong>Fonts científiques:</strong> <a href="https://doi.org/10.1073/PNAS.2321070121" target="_blank" rel="noopener noreferrer">PNAS (2024)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/41264717/" target="_blank" rel="noopener noreferrer">Science (2025)</a> · <a href="https://academic.oup.com/mnras/article/545/2/staf2084/8342140" target="_blank" rel="noopener noreferrer">MNRAS (2026)</a>.</p>
+    </div>
     <div data-visor-entry="oceans" hidden>
       <p class="visor-date">HADEÀ · 4.400–4.300 Ma (datació orientativa)</p>
       <h2>Formació dels primers oceans</h2>
