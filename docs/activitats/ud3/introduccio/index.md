@@ -65,7 +65,8 @@ hide:
     <p class="vida-frase">Una bola de neu anomenada Terra</p>
     <p>Javier Sampedro · <em>El País</em> · 21 de setembre de 2024</p>
     <p>Per què varen passar milers de milions d’anys entre l’aparició de la vida i la dels animals?</p>
-    <p>Llegeix el text en català facilitat a l’aula. Fixa’t en la pregunta que planteja l’autor, en l’explicació que proposa i en els dubtes que reconeix.</p>
+    <p>Llegeix el text en català. Fixa’t en la pregunta que planteja l’autor, en l’explicació que proposa i en els dubtes que reconeix.</p>
+    <p><a class="vida-pdf" href="https://drive.google.com/file/d/1ezf1lLZdZy_ed1jn_NunYnFkvhPx_IZ8/view?usp=sharing" target="_blank" rel="noopener noreferrer">Llegir el PDF en català ↗</a></p>
     <p><a href="https://elpais.com/opinion/2024-09-21/una-bola-de-nieve-llamada-tierra.html" target="_blank" rel="noopener noreferrer">Consulta l’article original en castellà ↗</a></p>
   </section>
   <section class="vida-slide vida-final vida-debat" hidden>
@@ -208,6 +209,8 @@ hide:
 .vida-presentacio .vida-investigacio > .vida-repte{font-size:clamp(20px,3.2cqw,48px)!important;line-height:1.35;padding:clamp(15px,2.5cqw,38px);border-left:5px solid #52756b;background:#dce5db;border-radius:0 5px 5px 0}
 .vida-dots{flex-wrap:wrap}
 @media(max-width:700px),(max-height:550px){.vida-presentacio .vida-investigacio .vida-frase{font-size:clamp(25px,5vw,38px)}.vida-presentacio .vida-investigacio > .vida-repte{font-size:20px!important}}
+.vida-presentacio .vida-lectura .vida-pdf{display:inline-block;padding:.4em .85em;background:#365e54;color:#fff;border-radius:5px;font-weight:650;text-decoration:none}
+.vida-presentacio .vida-lectura .vida-pdf:hover,.vida-presentacio .vida-lectura .vida-pdf:focus-visible{background:#25453d;text-decoration:underline}
 </style>
 
 <script>
@@ -236,7 +239,7 @@ hide:
 
 ## Lectura i debat
 
-La lectura es farà amb el text en català facilitat a l’aula. [Article original: *Una bola de nieve llamada Tierra*, Javier Sampedro, El País, 21/09/2024](https://elpais.com/opinion/2024-09-21/una-bola-de-nieve-llamada-tierra.html).
+[Llegir el PDF en català](https://drive.google.com/file/d/1ezf1lLZdZy_ed1jn_NunYnFkvhPx_IZ8/view?usp=sharing) (accés segons els permisos de Google Drive). [Article original: *Una bola de nieve llamada Tierra*, Javier Sampedro, El País, 21/09/2024](https://elpais.com/opinion/2024-09-21/una-bola-de-nieve-llamada-tierra.html).
 
 Les preguntes de debat es troben dins la presentació, després de les sis il·lustracions. No cal entregar respostes escrites: les comentarem conjuntament.
 
