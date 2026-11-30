@@ -20,6 +20,7 @@ hide:
     <img src="figures/Hist%C3%B2ria%20de%20la%20Terra%20%281%29.svg" alt="Diagrama circular del temps geològic amb fites geològiques i biològiques" draggable="false">
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="theia" data-bounds="0.518,0.215,0.103,0.046" aria-label="Informació: l’origen de la Lluna" title="L’origen de la Lluna"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="bombardeig" data-bounds="0.663,0.294,0.136,0.032" aria-label="Informació: el gran bombardeig tardà" title="El gran bombardeig tardà"></button>
+    <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="escorca" data-bounds="0.779,0.215,0.128,0.047" aria-label="Informació: formació de l’escorça terrestre" title="Formació de l’escorça terrestre"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="oceans" data-bounds="0.593,0.121,0.144,0.032" aria-label="Informació: formació dels primers oceans" title="Formació dels primers oceans"></button>
   </div>
   <aside class="bgca-visor-info" aria-label="Informació sobre l’esdeveniment" hidden>
@@ -43,6 +44,16 @@ hide:
       <p><strong>Què encara no sabem?</strong> Es debat si realment hi va haver un augment sobtat dels impactes o si la seva freqüència va disminuir progressivament. Algunes mostres lunars podrien correspondre a un mateix gran impacte i, per tant, no ser representatives de tot el període.</p>
       <p><strong>L’existència de nombrosos impactes és un fet ben documentat. La seva distribució temporal continua essent objecte d’investigació.</strong></p>
       <p><strong>Fonts científiques:</strong> <a href="https://science.nasa.gov/moon/lunar-craters/what-is-the-late-heavy-bombardment/" target="_blank" rel="noopener noreferrer">NASA · Late Heavy Bombardment</a> · <a href="https://doi.org/10.1029/2025JE009137" target="_blank" rel="noopener noreferrer">Journal of Geophysical Research (2025)</a>.</p>
+    </div>
+    <div data-visor-entry="escorca" hidden>
+      <p class="visor-date">TRANSICIÓ HADEÀ–ARQUEÀ · FA APROXIMADAMENT 4.000 Ma</p>
+      <h2>Formació de l’escorça terrestre</h2>
+      <p><strong>Què va passar?</strong> A mesura que la Terra primitiva es refredava, la solidificació dels materials fosos va originar les primeres escorces. Aquestes varen experimentar successius processos de destrucció, fusió i reconstrucció.</p>
+      <p><strong>Com ho sabem?</strong> Els zircons de Jack Hills (Austràlia), amb edats de fins a 4.400 Ma, testimonien l’existència de materials de l’escorça molt antics. Els gneis d’Acasta (Canadà), d’uns 4.030 Ma, constitueixen un dels registres rocosos més antics conservats.</p>
+      <p><strong>Per què és important?</strong> La formació de superfícies sòlides i la seva interacció amb l’aigua varen generar nous ambients geoquímics que podrien haver afavorit l’origen de la vida.</p>
+      <p><strong>Què encara no sabem?</strong> Desconeixem l’extensió i la composició exactes de les primeres escorces, així com el moment en què es varen establir els mecanismes de la tectònica de plaques actual.</p>
+      <p><strong>L’edat de les roques més antigues conservades no equival a l’edat de formació de la primera escorça terrestre.</strong></p>
+      <p><strong>Fonts científiques:</strong> <a href="https://www.nature.com/articles/35051550" target="_blank" rel="noopener noreferrer">Nature (2001) · Els zircons de Jack Hills</a> · <a href="https://www.nature.com/articles/ngeo2170" target="_blank" rel="noopener noreferrer">Nature Geoscience (2014) · L’origen de les roques d’Acasta</a> · <a href="https://www.nature.com/articles/ngeo2786" target="_blank" rel="noopener noreferrer">Nature Geoscience (2016) · La naturalesa de l’escorça hadeana</a>.</p>
     </div>
     <div data-visor-entry="oceans" hidden>
       <p class="visor-date">HADEÀ · 4.400–4.300 Ma (datació orientativa)</p>
