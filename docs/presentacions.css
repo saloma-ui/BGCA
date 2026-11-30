@@ -1,0 +1,64 @@
+.vida-presentacio {max-width:1100px;margin:1rem auto;outline-offset:5px}
+.vida-slide[hidden]{display:none!important}
+.vida-slide{margin:0;text-align:center}
+.vida-slide img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#f3efe7;border-radius:4px;margin:auto}
+.vida-frase{font-size:clamp(1.05rem,2.5vw,1.65rem);line-height:1.35;font-weight:600;margin:.65em auto!important;max-width:36em}
+.vida-escena{position:relative;isolation:isolate;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:4px;background:#f3efe7;margin:auto}
+.vida-escena img{width:100%;height:100%;object-fit:contain;aspect-ratio:auto;border-radius:0}
+.vida-superposicio{position:absolute;left:3%;right:3%;bottom:4%;padding:clamp(.55rem,1.7vw,1.3rem) clamp(.8rem,2.2vw,1.8rem);background:rgba(20,34,32,.83);color:#fff;border-radius:5px;text-align:left}
+.vida-superposicio .vida-frase{font-size:clamp(1.05rem,2.6vw,1.9rem);line-height:1.25;margin:0 0 .35em!important;max-width:none;color:inherit}
+.vida-pregunta{font-size:clamp(.9rem,1.95vw,1.35rem);line-height:1.35;margin:0!important;color:#f4ead1}
+.vida-presentacio:fullscreen .vida-escena{width:min(100%,calc(76vh * 16 / 9));max-height:76vh}
+.vida-presentacio:fullscreen .vida-escena img{width:100%;height:100%;max-height:none}
+.vida-presentacio:fullscreen .vida-superposicio .vida-frase{font-size:clamp(1.2rem,3vw,2.4rem)}
+.vida-presentacio:fullscreen .vida-pregunta{font-size:clamp(1rem,2.3vw,1.75rem)}
+@media(max-width:600px){.vida-escena{aspect-ratio:auto}.vida-escena img{height:auto;aspect-ratio:16/9}.vida-superposicio{position:relative;left:auto;right:auto;bottom:auto;background:#293c38;border-radius:0}.vida-presentacio:fullscreen .vida-escena{max-height:none;width:100%}.vida-presentacio:fullscreen .vida-escena img{height:auto;max-height:55vh}}
+.vida-controls{display:flex;align-items:center;justify-content:center;gap:1rem;flex-wrap:wrap;margin-top:.7rem}
+.vida-controls button{padding:.5em .85em;border:1px solid var(--md-default-fg-color--light);border-radius:5px;cursor:pointer;color:var(--md-default-fg-color);background:transparent}
+.vida-controls button:disabled{opacity:.35;cursor:default}
+.vida-dots{display:flex;justify-content:center;gap:5px;margin-top:.55rem}
+.vida-dots button{width:26px;height:26px;display:grid;place-items:center;cursor:pointer}
+.vida-dots button::after{content:"";display:block;width:8px;height:8px;border-radius:50%;background:var(--md-default-fg-color--lighter)}
+.vida-dots button[aria-current="true"]::after{background:var(--md-primary-fg-color);width:11px;height:11px}
+.vida-final{min-height:260px;aspect-ratio:16/9;display:flex;flex-direction:column;justify-content:center;padding:1.5rem;background:#f3efe7;color:#273b39;border-radius:4px}
+.vida-cataleg{aspect-ratio:auto;min-height:360px}
+.vida-temes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;text-align:left}
+.vida-temes>div{border-top:1px solid #b7c1b9;padding:.65rem .3rem}
+.vida-temes small{display:block;color:#50665f}
+.vida-temes strong{display:block;font-size:clamp(1rem,1.8vw,1.3rem)}
+.vida-temes p{margin:.35em 0!important;font-size:clamp(.9rem,1.5vw,1.1rem)}
+@media(max-width:600px){.vida-temes{grid-template-columns:1fr}.vida-cataleg{padding:1rem}}
+.vida-etiqueta{font-size:.85rem;letter-spacing:.04em;color:#50665f;font-weight:600}
+.vida-debat ol{text-align:left;max-width:37em;margin:.5em auto!important;padding-left:1.6em}
+.vida-debat li{margin:.5em 0;font-size:clamp(.95rem,1.7vw,1.2rem)}
+.vida-lectura a{color:#245c67;text-decoration:underline}
+.vida-presentacio:fullscreen{max-width:none;width:100%;height:100%;margin:0;padding:1rem;box-sizing:border-box;background:var(--md-default-bg-color);overflow:auto;display:flex;flex-direction:column;justify-content:center}
+.vida-presentacio:fullscreen .vida-slide img{max-height:68vh;width:auto;max-width:100%}
+.vida-presentacio:fullscreen .vida-final{aspect-ratio:auto;min-height:60vh}
+
+/* Diapositives de text: composició editorial per a projecció. */
+.vida-presentacio .vida-final{box-sizing:border-box;position:relative;isolation:isolate;overflow:visible;width:100%;min-height:0;aspect-ratio:16/9;display:flex;flex-direction:column;justify-content:center;align-items:stretch;text-align:left;padding:clamp(24px,4.5vw,70px);background:#f3f0e8;color:#233c39;border-radius:8px;border-top:7px solid #52756b;gap:clamp(10px,1.4vw,24px);container-type:inline-size}
+.vida-presentacio .vida-final > p,.vida-presentacio .vida-final > ol{margin:0!important;max-width:none}
+.vida-presentacio .vida-final .vida-etiqueta{font-size:clamp(13px,1.55cqw,23px);font-weight:650;letter-spacing:.09em;text-transform:uppercase;color:#526d64}
+.vida-presentacio .vida-final .vida-frase{font-size:clamp(27px,4.2cqw,64px);font-weight:700;line-height:1.12;letter-spacing:-.025em;margin:0!important;color:#203d37}
+.vida-presentacio .vida-final > p:not(.vida-frase):not(.vida-etiqueta){font-size:clamp(17px,2.4cqw,37px);line-height:1.4}
+.vida-presentacio .vida-final > p:has(>strong){padding:clamp(12px,1.6cqw,25px) clamp(15px,2cqw,30px);background:#dce5db;border-left:5px solid #52756b;border-radius:0 5px 5px 0;color:#203d37}
+.vida-presentacio .vida-debat ol{list-style:none;counter-reset:vida-q;padding:0;margin:0!important;display:grid;gap:clamp(8px,1cqw,16px);width:100%}
+.vida-presentacio .vida-debat li{counter-increment:vida-q;position:relative;display:grid;grid-template-columns:2.2em minmax(0,1fr);align-items:baseline;gap:.45em;font-size:clamp(17px,2.45cqw,38px);line-height:1.3;margin:0!important;padding:0}
+.vida-presentacio .vida-debat li::before{content:counter(vida-q,decimal-leading-zero);font-weight:650;color:#52756b;font-size:.78em;letter-spacing:.03em}
+.vida-presentacio .vida-cataleg .vida-temes{gap:clamp(12px,2cqw,30px)}
+.vida-presentacio .vida-temes>div{padding:clamp(9px,1.2cqw,18px) 0;border-top:2px solid #9baea3;display:grid;align-content:start;gap:.3em}
+.vida-presentacio .vida-temes small{font-size:clamp(12px,1.5cqw,22px);font-weight:700;color:#52756b}
+.vida-presentacio .vida-temes strong{font-size:clamp(18px,2.45cqw,36px);line-height:1.15}
+.vida-presentacio .vida-temes p{font-size:clamp(15px,1.95cqw,29px);line-height:1.3;margin:0!important}
+.vida-presentacio:fullscreen .vida-final{width:min(100%,calc(84vh * 16 / 9));aspect-ratio:16/9;min-height:0;margin:0 auto;flex-shrink:0;padding:clamp(24px,4vw,70px)}
+.vida-presentacio:fullscreen .vida-controls{margin-top:12px}
+.vida-presentacio .vida-controls button{min-height:36px}
+@media(max-width:700px),(max-height:550px){.vida-presentacio .vida-final,.vida-presentacio:fullscreen .vida-final{aspect-ratio:auto;min-height:0;padding:22px;gap:12px}.vida-presentacio .vida-final .vida-frase{font-size:clamp(24px,5vw,36px)}.vida-presentacio .vida-final > p:not(.vida-frase):not(.vida-etiqueta),.vida-presentacio .vida-debat li{font-size:17px}.vida-presentacio .vida-temes strong{font-size:18px}.vida-presentacio .vida-temes p{font-size:15px}}
+.vida-presentacio .vida-investigacio{gap:clamp(18px,3cqw,48px)}
+.vida-presentacio .vida-investigacio .vida-frase{max-width:19em;font-size:clamp(30px,5cqw,76px)}
+.vida-presentacio .vida-investigacio > .vida-repte{font-size:clamp(20px,3.2cqw,48px)!important;line-height:1.35;padding:clamp(15px,2.5cqw,38px);border-left:5px solid #52756b;background:#dce5db;border-radius:0 5px 5px 0}
+.vida-dots{flex-wrap:wrap}
+@media(max-width:700px),(max-height:550px){.vida-presentacio .vida-investigacio .vida-frase{font-size:clamp(25px,5vw,38px)}.vida-presentacio .vida-investigacio > .vida-repte{font-size:20px!important}}
+.vida-presentacio .vida-lectura .vida-pdf{display:inline-block;padding:.4em .85em;background:#365e54;color:#fff;border-radius:5px;font-weight:650;text-decoration:none}
+.vida-presentacio .vida-lectura .vida-pdf:hover,.vida-presentacio .vida-lectura .vida-pdf:focus-visible{background:#25453d;text-decoration:underline}
