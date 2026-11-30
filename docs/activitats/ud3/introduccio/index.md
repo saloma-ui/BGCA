@@ -30,6 +30,25 @@ hide:
     <img src="figures/06.webp" alt="Amfibi en un paisatge de la Serra de Tramuntana" onerror="this.onerror=null;this.src='../../../material/ud3/figures/ud03-guia-f13-nivells-biodiversitat.png';">
     <p class="vida-frase">La biodiversitat actual és el resultat d’aquesta història.</p>
   </section>
+  <section class="vida-slide vida-final vida-lectura" hidden>
+    <p class="vida-etiqueta">Lectura individual · 10–15 minuts</p>
+    <p class="vida-frase">Una bola de neu anomenada Terra</p>
+    <p>Javier Sampedro · <em>El País</em> · 21 de setembre de 2024</p>
+    <p>Per què varen passar milers de milions d’anys entre l’aparició de la vida i la dels animals?</p>
+    <p>Llegeix el text en català facilitat a l’aula. Fixa’t en la pregunta que planteja l’autor, en l’explicació que proposa i en els dubtes que reconeix.</p>
+    <p><a href="https://elpais.com/opinion/2024-09-21/una-bola-de-nieve-llamada-tierra.html" target="_blank" rel="noopener noreferrer">Consulta l’article original en castellà ↗</a></p>
+  </section>
+  <section class="vida-slide vida-final vida-debat" hidden>
+    <p class="vida-etiqueta">Conversa científica · 15–20 minuts</p>
+    <p class="vida-frase">En parlam</p>
+    <ol>
+      <li>Quin és el gran interrogant que planteja l’autor?</li>
+      <li>Quina explicació proposa?</li>
+      <li>Quines afirmacions presenta amb certesa i quines amb incertesa?</li>
+      <li>Quina pregunta t’agradaria poder respondre després d’estudiar aquesta unitat?</li>
+    </ol>
+    <p><strong>Quina relació hi ha entre les transformacions del planeta i l’evolució de la vida?</strong></p>
+  </section>
   <section class="vida-slide vida-final" hidden>
     <p class="vida-frase">Vuit investigadors, una història compartida</p>
     <p>Cadascun de vosaltres investigarà un episodi diferent de la història de la vida.</p>
@@ -38,7 +57,7 @@ hide:
   </section>
   <div class="vida-controls">
     <button type="button" data-vida="prev" aria-label="Diapositiva anterior">‹ Anterior</button>
-    <span data-vida="count" aria-live="polite">1 / 7</span>
+    <span data-vida="count" aria-live="polite">1 / 9</span>
     <button type="button" data-vida="next" aria-label="Diapositiva següent">Següent ›</button>
     <button type="button" data-vida="full" aria-label="Pantalla completa">⛶</button>
   </div>
@@ -59,6 +78,10 @@ hide:
 .vida-dots button::after{content:"";display:block;width:8px;height:8px;border-radius:50%;background:var(--md-default-fg-color--lighter)}
 .vida-dots button[aria-current="true"]::after{background:var(--md-primary-fg-color);width:11px;height:11px}
 .vida-final{min-height:260px;aspect-ratio:16/9;display:flex;flex-direction:column;justify-content:center;padding:1.5rem;background:#f3efe7;color:#273b39;border-radius:4px}
+.vida-etiqueta{font-size:.85rem;letter-spacing:.04em;color:#50665f;font-weight:600}
+.vida-debat ol{text-align:left;max-width:37em;margin:.5em auto!important;padding-left:1.6em}
+.vida-debat li{margin:.5em 0;font-size:clamp(.95rem,1.7vw,1.2rem)}
+.vida-lectura a{color:#245c67;text-decoration:underline}
 .vida-presentacio:fullscreen{max-width:none;width:100%;height:100%;margin:0;padding:1rem;box-sizing:border-box;background:var(--md-default-bg-color);overflow:auto;display:flex;flex-direction:column;justify-content:center}
 .vida-presentacio:fullscreen .vida-slide img{max-height:68vh;width:auto;max-width:100%}
 .vida-presentacio:fullscreen .vida-final{aspect-ratio:auto;min-height:60vh}
@@ -87,5 +110,11 @@ hide:
   if(typeof document$!=='undefined')document$.subscribe(initVida);
 })();
 </script>
+
+## Lectura i debat
+
+La lectura es farà amb el text en català facilitat a l’aula. [Article original: *Una bola de nieve llamada Tierra*, Javier Sampedro, El País, 21/09/2024](https://elpais.com/opinion/2024-09-21/una-bola-de-nieve-llamada-tierra.html).
+
+Les preguntes de debat es troben dins la presentació, després de les sis il·lustracions. No cal entregar respostes escrites: les comentarem conjuntament.
 
 <small>Il·lustracions narratives generades amb IA; no són reconstruccions paleontològiques documentals ni un cladograma científic.</small>
