@@ -1,0 +1,10 @@
+.bgca-visor{border:1px solid #aebbb4;border-radius:8px;overflow:hidden;background:var(--md-default-bg-color);display:flex;flex-direction:column}
+.bgca-visor-toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.45rem;padding:.65rem}
+.bgca-visor-toolbar button{border:1px solid #aebbb4;border-radius:5px;padding:.4em .8em;min-height:40px;cursor:pointer;color:var(--md-default-fg-color)}
+.bgca-visor-toolbar button:disabled{opacity:.45;cursor:default}
+.bgca-visor-stage{position:relative;overflow:hidden;height:clamp(320px,70vh,850px);background:#fff;touch-action:none;cursor:grab;outline-offset:-3px}
+.bgca-visor-stage:active{cursor:grabbing}
+.bgca-visor-stage img{position:absolute;left:0;top:0;max-width:none!important;max-height:none!important;margin:0!important;transform-origin:0 0;user-select:none;pointer-events:none}
+.bgca-visor:fullscreen{width:100%;height:100%;border:0;border-radius:0}
+.bgca-visor:fullscreen .bgca-visor-stage{height:auto;flex:1;min-height:0}
+.bgca-visor-help{margin:.4rem .8rem;font-size:.8rem}
