@@ -29,8 +29,8 @@ hide:
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="huronia" data-bounds="0.529,0.967,0.096,0.031" aria-label="Informació: les glaciacions huronianes" title="Les glaciacions huronianes"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="eucariotes" data-bounds="0.377,0.892,0.113,0.032" aria-label="Informació: l’origen dels eucariotes" title="L’origen de les cèl·lules eucariotes"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="snowball" data-bounds="0.222,0.330,0.094,0.060" aria-label="Informació: les glaciacions sturtiana i marinoana" title="La Terra bola de neu"></button>
-    <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="ediacara" data-bounds="0.004,0.158,0.131,0.059" aria-label="Informació: la biota d’Ediacara" title="La biota d’Ediacara"></button>
-    <button type="button" class="bgca-visor-video" data-visor-video="ediacara-video" data-bounds="0.004,0.158,0.131,0.059" aria-label="Vídeo complementari de la biota d’Ediacara" title="Veure el vídeo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 2.5 14 8 5 13.5Z"/></svg></button>
+    <button type="button" class="bgca-visor-hotspot bgca-visor-hotspot-left" data-visor-hotspot="ediacara" data-bounds="0.004,0.158,0.131,0.059" aria-label="Informació: la biota d’Ediacara" title="La biota d’Ediacara"></button>
+    <button type="button" class="bgca-visor-video" data-visor-video="ediacara-video" data-visor-side="left" data-bounds="0.004,0.158,0.131,0.059" aria-label="Vídeo complementari de la biota d’Ediacara" title="Veure el vídeo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 2.5 14 8 5 13.5Z"/></svg></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="oceans" data-bounds="0.593,0.121,0.144,0.032" aria-label="Informació: formació dels primers oceans" title="Formació dels primers oceans"></button>
   </div>
   <aside class="bgca-visor-info" aria-label="Informació sobre l’esdeveniment" hidden>
@@ -299,7 +299,7 @@ hide:
 
 <link rel="stylesheet" href="../../../visor_svg.css?v=4">
 
-<script src="../../../visor_svg.js?v=3"></script>
+<script src="../../../visor_svg.js?v=4"></script>
 
 [Obre el vectorial original](figures/Hist%C3%B2ria%20de%20la%20Terra%20%281%29.svg)
 
