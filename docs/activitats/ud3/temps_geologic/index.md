@@ -24,6 +24,7 @@ hide:
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="luca" data-bounds="0.775,0.358,0.137,0.047" aria-label="Informació: LUCA" title="LUCA: l’avantpassat comú universal"></button>
     <button type="button" class="bgca-visor-video" data-visor-video="luca-video" data-bounds="0.775,0.358,0.137,0.047" aria-label="Vídeo complementari de LUCA" title="Veure el vídeo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 2.5 14 8 5 13.5Z"/></svg></button>
     <button type="button" class="bgca-visor-hotspot bgca-visor-hotspot-left" data-visor-hotspot="dresser" data-bounds="0.865,0.500,0.132,0.063" aria-label="Informació: estromatòlits de Dresser" title="Estromatòlits de la formació de Dresser"></button>
+    <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="fotosintesi" data-bounds="0.721,0.828,0.102,0.061" aria-label="Informació: l’origen de la fotosíntesi oxigènica" title="L’origen de la fotosíntesi oxigènica"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="oceans" data-bounds="0.593,0.121,0.144,0.032" aria-label="Informació: formació dels primers oceans" title="Formació dels primers oceans"></button>
   </div>
   <aside class="bgca-visor-info" aria-label="Informació sobre l’esdeveniment" hidden>
@@ -96,6 +97,31 @@ hide:
       <p><strong>Què encara no sabem?</strong> No coneixem amb certesa la identitat dels microorganismes que els varen formar ni tots els seus mecanismes metabòlics. La presència d’estromatòlits no demostra necessàriament l’existència de fotosíntesi oxigènica.</p>
       <p><strong>L’antiguitat de les primeres evidències de vida conservades no equival a l’antiguitat de l’origen de la vida.</strong></p>
       <p><strong>Fonts científiques:</strong> <a href="https://www.nature.com/articles/ncomms15263" target="_blank" rel="noopener noreferrer">Djokic et al. (2017) · Nature Communications</a> · <a href="https://doi.org/10.1111/gbi.12610" target="_blank" rel="noopener noreferrer">Baumgartner et al. (2024) · Geobiology</a>.</p>
+    </div>
+    <div data-visor-entry="fotosintesi" hidden>
+      <p class="visor-date">ARQUEÀ · ANTERIOR A LA GRAN OXIDACIÓ · DATACIÓ INCERTA</p>
+      <h2>L’origen de la fotosíntesi oxigènica</h2>
+      <p><strong>Què va passar?</strong> Alguns microorganismes varen desenvolupar la capacitat d’utilitzar l’energia de la llum i l’aigua per sintetitzar matèria orgànica a partir de CO₂, alliberant oxigen com a producte del procés.</p>
+      <svg class="bgca-visor-luca-tree" viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Esquema de la fotosíntesi oxigènica: llum, diòxid de carboni i aigua entren en el procés de síntesi de matèria orgànica, amb alliberament d’oxigen">
+        <circle cx="160" cy="23" r="13" fill="#e6bb55"/>
+        <g stroke="#d3a342" stroke-width="2"><line x1="177.00" y1="23.00" x2="182.00" y2="23.00"/><line x1="172.02" y1="35.02" x2="175.56" y2="38.56"/><line x1="160.00" y1="40.00" x2="160.00" y2="45.00"/><line x1="147.98" y1="35.02" x2="144.44" y2="38.56"/><line x1="143.00" y1="23.00" x2="138.00" y2="23.00"/><line x1="147.98" y1="10.98" x2="144.44" y2="7.44"/><line x1="160.00" y1="6.00" x2="160.00" y2="1.00"/><line x1="172.02" y1="10.98" x2="175.56" y2="7.44"/></g>
+        <path d="M160 48 V61 l-5 -6 m5 6 l5 -6" fill="none" stroke="#b48b30" stroke-width="1.8"/>
+        <rect x="96" y="67" width="128" height="55" rx="27" fill="#c6dfcc" stroke="#52756b" stroke-width="2"/>
+        <g fill="none" stroke="#52756b" stroke-width="2.5"><path d="M115 81 Q160 73 205 81"/><path d="M115 90 Q160 82 205 90"/><path d="M115 99 Q160 91 205 99"/><path d="M115 108 Q160 100 205 108"/></g>
+        <g fill="#233c39" font-size="13" text-anchor="middle">
+          <text x="43" y="76">CO₂</text><text x="43" y="119">H₂O</text><text x="278" y="100">O₂</text>
+          <text x="160" y="143" font-weight="bold">Microorganisme</text><text x="160" y="159">fotosintètic</text>
+        </g>
+        <g stroke="#52756b" stroke-width="1.8" fill="none">
+          <path d="M64 72 L94 84 l-8 -8 m8 8 l-11 0"/><path d="M64 115 L94 105 l-10 -1 m10 1 l-7 8"/><path d="M226 94 H255 l-7 -5 m7 5 l-7 5"/>
+        </g>
+      </svg>
+      <p><small>Esquema simplificat de la fotosíntesi oxigènica.</small></p>
+      <p><strong>Com ho sabem?</strong> Les signatures geoquímiques de roques antigues indiquen que hi havia oxigen en alguns ambients abans que s’acumulàs a l’atmosfera. La comparació dels genomes dels microorganismes actuals també permet inferir un origen arqueà d’aquest metabolisme.</p>
+      <p><strong>Per què és important?</strong> L’activitat d’aquests microorganismes va transformar progressivament la química dels oceans i de l’atmosfera, modificant les condicions ambientals i les possibilitats evolutives de la vida.</p>
+      <p><strong>Què encara no sabem?</strong> No coneixem el moment exacte en què va aparèixer aquest metabolisme. Algunes investigacions suggereixen que ja existia fa 3.000 Ma o abans.</p>
+      <p><strong>L’aparició de la fotosíntesi oxigènica no va implicar una oxigenació immediata de l’atmosfera. Inicialment, gran part de l’oxigen reaccionava amb substàncies reduïdes, com el ferro dissolt als oceans.</strong></p>
+      <p><strong>Fonts científiques:</strong> <a href="https://doi.org/10.1098/rspb.2021.0675" target="_blank" rel="noopener noreferrer">Proceedings of the Royal Society B (2021) · L’origen arqueà de la fotosíntesi oxigènica</a> · <a href="https://doi.org/10.1038/s41586-025-09009-8" target="_blank" rel="noopener noreferrer">Nature (2025) · Datació de l’evolució de la fotosíntesi oxigènica</a>.</p>
     </div>
     <div data-visor-entry="oceans" hidden>
       <p class="visor-date">HADEÀ · 4.400–4.300 Ma (datació orientativa)</p>
