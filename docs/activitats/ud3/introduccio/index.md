@@ -6,29 +6,59 @@ hide:
 # Introducció · La història de la vida a la Terra
 
 <div class="vida-presentacio" id="vida-presentacio" tabindex="0" role="region" aria-label="Presentació de la història de la vida">
-  <section class="vida-slide">
-    <img src="figures/01.webp" alt="Paisatge de la Terra primitiva" onerror="this.onerror=null;this.src='../../../material/ud3/figures/ud03-guia-f02-problemes-origen-vida.png';">
-    <p class="vida-frase">Hi va haver un temps en què la Terra no tenia vida.</p>
+  <section class="vida-slide vida-visual">
+    <div class="vida-escena">
+      <img src="figures/01.webp" alt="Paisatge de la Terra primitiva" onerror="this.onerror=null;this.src='../../../material/ud3/figures/ud03-guia-f02-problemes-origen-vida.png';">
+      <div class="vida-superposicio">
+        <p class="vida-frase">Hi va haver un temps en què la Terra no tenia vida.</p>
+        <p class="vida-pregunta">Què hauria de passar perquè un planeta sense vida arribi a tenir-ne?</p>
+      </div>
+    </div>
   </section>
-  <section class="vida-slide" hidden>
-    <img src="figures/02.webp" alt="Il·lustració d’un món microbià" onerror="this.onerror=null;this.src='../../../material/ud3/figures/ud03-guia-f04-evidencies-vida-antiga.png';">
-    <p class="vida-frase">Durant gran part de la història, la vida va ser microbiana.</p>
+  <section class="vida-slide vida-visual" hidden>
+    <div class="vida-escena">
+      <img src="figures/02.webp" alt="Il·lustració d’un món microbià" onerror="this.onerror=null;this.src='../../../material/ud3/figures/ud03-guia-f04-evidencies-vida-antiga.png';">
+      <div class="vida-superposicio">
+        <p class="vida-frase">Durant gran part de la història, la vida va ser microbiana.</p>
+        <p class="vida-pregunta">Per què la vida va romandre tant de temps formada només per organismes microscòpics?</p>
+      </div>
+    </div>
   </section>
-  <section class="vida-slide" hidden>
-    <img src="figures/03.webp" alt="Diversitat d’organismes marins del Cambrià" onerror="this.onerror=null;this.src='../../../material/ud3/figures/ud03-guia-f08-diversificacions-extincions-registre-vida.png';">
-    <p class="vida-frase">La vida ha experimentat grans transformacions.</p>
+  <section class="vida-slide vida-visual" hidden>
+    <div class="vida-escena">
+      <img src="figures/03.webp" alt="Diversitat d’organismes marins del Cambrià" onerror="this.onerror=null;this.src='../../../material/ud3/figures/ud03-guia-f08-diversificacions-extincions-registre-vida.png';">
+      <div class="vida-superposicio">
+        <p class="vida-frase">La vida ha experimentat grans transformacions.</p>
+        <p class="vida-pregunta">Quins canvis poden fer possible l’aparició de formes de vida noves?</p>
+      </div>
+    </div>
   </section>
-  <section class="vida-slide" hidden>
-    <img src="figures/04.webp" alt="Paisatge evocador d’una gran crisi biològica" onerror="this.onerror=null;this.src='../../../material/ud3/figures/ud03-guia-f08-diversificacions-extincions-registre-vida.png';">
-    <p class="vida-frase">La història de la vida també és una història de desaparicions.</p>
+  <section class="vida-slide vida-visual" hidden>
+    <div class="vida-escena">
+      <img src="figures/04.webp" alt="Paisatge evocador d’una gran crisi biològica" onerror="this.onerror=null;this.src='../../../material/ud3/figures/ud03-guia-f08-diversificacions-extincions-registre-vida.png';">
+      <div class="vida-superposicio">
+        <p class="vida-frase">La història de la vida també és una història de desaparicions.</p>
+        <p class="vida-pregunta">Com pot una gran crisi canviar el curs de l’evolució?</p>
+      </div>
+    </div>
   </section>
-  <section class="vida-slide" hidden>
-    <img src="figures/05.webp" alt="Representació artística de l’arbre de la vida" onerror="this.onerror=null;this.src='../../../material/ud3/figures/ud03-guia-f12-grans-llinatges-arbre-vida.png';">
-    <p class="vida-frase">Tots els éssers vius compartim una història evolutiva.</p>
+  <section class="vida-slide vida-visual" hidden>
+    <div class="vida-escena">
+      <img src="figures/05.webp" alt="Representació artística de l’arbre de la vida" onerror="this.onerror=null;this.src='../../../material/ud3/figures/ud03-guia-f12-grans-llinatges-arbre-vida.png';">
+      <div class="vida-superposicio">
+        <p class="vida-frase">Tots els éssers vius compartim una història evolutiva.</p>
+        <p class="vida-pregunta">Què vol dir exactament que dues espècies tenguin un avantpassat comú?</p>
+      </div>
+    </div>
   </section>
-  <section class="vida-slide" hidden>
-    <img src="figures/06.webp" alt="Amfibi en un paisatge de la Serra de Tramuntana" onerror="this.onerror=null;this.src='../../../material/ud3/figures/ud03-guia-f13-nivells-biodiversitat.png';">
-    <p class="vida-frase">La biodiversitat actual és el resultat d’aquesta història.</p>
+  <section class="vida-slide vida-visual" hidden>
+    <div class="vida-escena">
+      <img src="figures/06.webp" alt="Amfibi en un paisatge de la Serra de Tramuntana" onerror="this.onerror=null;this.src='../../../material/ud3/figures/ud03-guia-f13-nivells-biodiversitat.png';">
+      <div class="vida-superposicio">
+        <p class="vida-frase">La biodiversitat actual és el resultat d’aquesta història.</p>
+        <p class="vida-pregunta">Quins rastres d’aquesta història podem observar avui al nostre entorn?</p>
+      </div>
+    </div>
   </section>
   <section class="vida-slide vida-final vida-lectura" hidden>
     <p class="vida-etiqueta">Lectura individual · 10–15 minuts</p>
@@ -101,6 +131,16 @@ hide:
 .vida-slide{margin:0;text-align:center}
 .vida-slide img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#f3efe7;border-radius:4px;margin:auto}
 .vida-frase{font-size:clamp(1.05rem,2.5vw,1.65rem);line-height:1.35;font-weight:600;margin:.65em auto!important;max-width:36em}
+.vida-escena{position:relative;isolation:isolate;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:4px;background:#f3efe7;margin:auto}
+.vida-escena img{width:100%;height:100%;object-fit:contain;aspect-ratio:auto;border-radius:0}
+.vida-superposicio{position:absolute;left:3%;right:3%;bottom:4%;padding:clamp(.55rem,1.7vw,1.3rem) clamp(.8rem,2.2vw,1.8rem);background:rgba(20,34,32,.83);color:#fff;border-radius:5px;text-align:left}
+.vida-superposicio .vida-frase{font-size:clamp(1.05rem,2.6vw,1.9rem);line-height:1.25;margin:0 0 .35em!important;max-width:none;color:inherit}
+.vida-pregunta{font-size:clamp(.9rem,1.95vw,1.35rem);line-height:1.35;margin:0!important;color:#f4ead1}
+.vida-presentacio:fullscreen .vida-escena{width:min(100%,calc(76vh * 16 / 9));max-height:76vh}
+.vida-presentacio:fullscreen .vida-escena img{width:100%;height:100%;max-height:none}
+.vida-presentacio:fullscreen .vida-superposicio .vida-frase{font-size:clamp(1.2rem,3vw,2.4rem)}
+.vida-presentacio:fullscreen .vida-pregunta{font-size:clamp(1rem,2.3vw,1.75rem)}
+@media(max-width:600px){.vida-escena{aspect-ratio:auto}.vida-escena img{height:auto;aspect-ratio:16/9}.vida-superposicio{position:relative;left:auto;right:auto;bottom:auto;background:#293c38;border-radius:0}.vida-presentacio:fullscreen .vida-escena{max-height:none;width:100%}.vida-presentacio:fullscreen .vida-escena img{height:auto;max-height:55vh}}
 .vida-controls{display:flex;align-items:center;justify-content:center;gap:1rem;flex-wrap:wrap;margin-top:.7rem}
 .vida-controls button{padding:.5em .85em;border:1px solid var(--md-default-fg-color--light);border-radius:5px;cursor:pointer;color:var(--md-default-fg-color);background:transparent}
 .vida-controls button:disabled{opacity:.35;cursor:default}
