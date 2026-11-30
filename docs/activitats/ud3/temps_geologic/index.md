@@ -21,6 +21,8 @@ hide:
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="theia" data-bounds="0.518,0.215,0.103,0.046" aria-label="Informació: l’origen de la Lluna" title="L’origen de la Lluna"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="bombardeig" data-bounds="0.663,0.294,0.136,0.032" aria-label="Informació: el gran bombardeig tardà" title="El gran bombardeig tardà"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="escorca" data-bounds="0.779,0.215,0.128,0.047" aria-label="Informació: formació de l’escorça terrestre" title="Formació de l’escorça terrestre"></button>
+    <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="luca" data-bounds="0.775,0.358,0.137,0.047" aria-label="Informació: LUCA" title="LUCA: l’avantpassat comú universal"></button>
+    <button type="button" class="bgca-visor-video" data-visor-video="luca-video" data-bounds="0.775,0.358,0.137,0.047" aria-label="Vídeo complementari de LUCA" title="Veure el vídeo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 2.5 14 8 5 13.5Z"/></svg></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="oceans" data-bounds="0.593,0.121,0.144,0.032" aria-label="Informació: formació dels primers oceans" title="Formació dels primers oceans"></button>
   </div>
   <aside class="bgca-visor-info" aria-label="Informació sobre l’esdeveniment" hidden>
@@ -55,6 +57,31 @@ hide:
       <p><strong>L’edat de les roques més antigues conservades no equival a l’edat de formació de la primera escorça terrestre.</strong></p>
       <p><strong>Fonts científiques:</strong> <a href="https://www.nature.com/articles/35051550" target="_blank" rel="noopener noreferrer">Nature (2001) · Els zircons de Jack Hills</a> · <a href="https://www.nature.com/articles/ngeo2170" target="_blank" rel="noopener noreferrer">Nature Geoscience (2014) · L’origen de les roques d’Acasta</a> · <a href="https://www.nature.com/articles/ngeo2786" target="_blank" rel="noopener noreferrer">Nature Geoscience (2016) · La naturalesa de l’escorça hadeana</a>.</p>
     </div>
+    <div data-visor-entry="luca" hidden>
+      <p class="visor-date">HADEÀ–ARQUEÀ · DATACIÓ INCERTA</p>
+      <h2>LUCA: l’avantpassat comú universal</h2>
+      <p><strong>Què representa?</strong> LUCA representa el darrer avantpassat comú de tots els llinatges cel·lulars actuals. Probablement formava part d’una comunitat d’organismes primitius.</p>
+      <p><strong>Com ho sabem?</strong> Tots els éssers vius cel·lulars comparteixen característiques moleculars fonamentals, com els ribosomes, un codi genètic pràcticament universal i els mecanismes bàsics de síntesi de proteïnes. La comparació dels genomes permet reconstruir algunes característiques dels seus avantpassats comuns.</p>
+      <p><strong>Per què és important?</strong> LUCA representa el punt de convergència dels llinatges actuals quan reconstruïm retrospectivament l’arbre de la vida.</p>
+      <svg class="bgca-visor-luca-tree" viewBox="0 0 320 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Esquema de LUCA, amb llinatges bacterians i arqueans i els eucariotes emergint dins el llinatge arqueà; llinatges anteriors extingits">
+        <g fill="none" stroke="#52756b" stroke-width="2.5" stroke-linecap="round"><path d="M160 177 V112 M160 112 L65 60 V30 M160 112 L255 60 V30 M255 60 L210 30"/><path d="M160 155 L105 133 L83 95 M160 165 L210 143 L235 113" stroke="#9eaaa2" stroke-dasharray="4 4"/></g>
+        <circle cx="160" cy="112" r="6" fill="#365e54"/>
+        <g font-size="12" fill="#233c39"><text x="169" y="106" font-weight="bold">LUCA</text><text x="65" y="19" text-anchor="middle">Bacteris</text><text x="269" y="19" text-anchor="middle">Arqueus</text><text x="192" y="19" text-anchor="middle">Eucariotes</text></g>
+        <g stroke="#9eaaa2" stroke-width="2"><path d="M78 90 l10 10 m-10 0 l10 -10 M230 108 l10 10 m-10 0 l10 -10"/></g>
+        <g font-size="10" fill="#63736b" text-anchor="middle"><text x="45" y="122">Llinatges</text><text x="45" y="134">extingits</text></g>
+        <text x="160" y="195" font-size="12" text-anchor="middle" fill="#526d64">Etapes anteriors de l’evolució</text>
+      </svg>
+      <p><small>Esquema conceptual simplificat. No representa una escala temporal ni una filogènia detallada.</small></p>
+      <p><strong>Què encara no sabem?</strong> La seva antiguitat, el seu metabolisme i l’ambient on vivia són objecte d’investigació. Un estudi publicat el 2024 estima que LUCA podria haver viscut fa aproximadament 4.200 Ma, abans de la datació indicada al dibuix.</p>
+      <p><strong>LUCA no és el primer ésser viu. Abans de LUCA ja hi havia hagut evolució biològica.</strong></p>
+      <p><strong>Fonts científiques:</strong> <a href="https://doi.org/10.1038/s41559-024-02461-1" target="_blank" rel="noopener noreferrer">Moody et al. (2024) · Nature Ecology &amp; Evolution</a> · <a href="https://doi.org/10.1007/s00239-024-10187-8" target="_blank" rel="noopener noreferrer">Journal of Molecular Evolution (2024)</a>.</p>
+    </div>
+    <div data-visor-entry="luca-video" data-youtube-id="YBbJFBR-ELw" hidden>
+      <p class="visor-date">LUCA · VÍDEO COMPLEMENTARI</p>
+      <h2>Vídeo sobre LUCA</h2>
+      <div class="bgca-visor-video-frame"></div>
+      <p><small>La reproducció depèn de la disponibilitat del vídeo i dels permisos d’incrustació de YouTube.</small></p>
+    </div>
     <div data-visor-entry="oceans" hidden>
       <p class="visor-date">HADEÀ · 4.400–4.300 Ma (datació orientativa)</p>
       <h2>Formació dels primers oceans</h2>
@@ -66,9 +93,9 @@ hide:
   </aside>
 </div>
 
-<link rel="stylesheet" href="../../../visor_svg.css?v=2">
+<link rel="stylesheet" href="../../../visor_svg.css?v=3">
 
-<script src="../../../visor_svg.js?v=2"></script>
+<script src="../../../visor_svg.js?v=3"></script>
 
 [Obre el vectorial original](figures/Hist%C3%B2ria%20de%20la%20Terra%20%281%29.svg)
 
