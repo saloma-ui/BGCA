@@ -83,10 +83,19 @@ El motor calcula el nombre de diapositives automàticament.
     <p class="vida-frase">Les primeres empremtes de vida</p>
     <p class="vida-repte">Com podem saber que hi havia vida fa milers de milions d’anys?</p>
   </section>
+  <!-- 09 · Revelació progressiva: els elements del mateix número apareixen junts -->
+  <section class="vida-slide vida-final" hidden>
+    <p class="vida-etiqueta">Interpretació d’evidències · cas hipotètic</p>
+    <p class="vida-frase">Una coincidència és una causa?</p>
+    <p>En un registre fòssil observam una disminució brusca de la diversitat.</p>
+    <p data-reveal="1" class="vida-reveal-hidden">Quines explicacions podríem proposar?</p>
+    <p data-reveal="2" class="vida-reveal-hidden">Nova informació: al mateix interval hi ha evidències de vulcanisme.</p>
+    <p data-reveal="3" class="vida-reveal-hidden"><strong>Quines dades addicionals necessitaríem per defensar una relació causal?</strong></p>
+  </section>
   <!-- Controls compartits: conserva aquest bloc -->
   <div class="vida-controls">
     <button type="button" data-vida="prev" aria-label="Diapositiva anterior">‹ Anterior</button>
-    <span data-vida="count" aria-live="polite">1 / 8</span>
+    <span data-vida="count" aria-live="polite">1 / 9</span>
     <button type="button" data-vida="next" aria-label="Diapositiva següent">Següent ›</button>
     <button type="button" data-vida="full" aria-label="Pantalla completa">⛶</button>
   </div>
@@ -101,6 +110,6 @@ El motor calcula el nombre de diapositives automàticament.
 
 Copia el fitxer font a una carpeta nova dins una unitat, per exemple `docs/activitats/ud4/nom_presentacio/index.md`. Edita els continguts de les seccions, conserva els controls i els dos enllaços als fitxers compartits. Desa les figures pròpies a la subcarpeta `figures/` i usa rutes relatives.
 
-Les imatges i la lectura d'aquesta demostració provenen de la introducció UD03. La setena diapositiva mostra una figura narrativa, no un gràfic científic: substitueix-la per una evidència real quan pertoqui. La revelació progressiva, les notes de professor i l'ampliació de figures encara no formen part del motor compartit.
+Les imatges i la lectura d'aquesta demostració provenen de la introducció UD03. La setena diapositiva mostra una figura narrativa, no un gràfic científic: substitueix-la per una evidència real quan pertoqui. La novena diapositiva demostra la revelació progressiva amb un cas hipotètic. Empra data-reveal amb enters positius; els elements amb el mateix número apareixen junts. Les notes de professor i l'ampliació de figures encara no formen part del motor compartit.
 
 <small>Plantilla de demostració. No és una activitat nova de la UD03.</small>
