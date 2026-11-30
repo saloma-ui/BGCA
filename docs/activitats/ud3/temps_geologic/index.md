@@ -30,6 +30,7 @@ hide:
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="eucariotes" data-bounds="0.377,0.892,0.113,0.032" aria-label="Informació: l’origen dels eucariotes" title="L’origen de les cèl·lules eucariotes"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="snowball" data-bounds="0.222,0.330,0.094,0.060" aria-label="Informació: les glaciacions sturtiana i marinoana" title="La Terra bola de neu"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="ediacara" data-bounds="0.004,0.158,0.131,0.059" aria-label="Informació: la biota d’Ediacara" title="La biota d’Ediacara"></button>
+    <button type="button" class="bgca-visor-video" data-visor-video="ediacara-video" data-bounds="0.004,0.158,0.131,0.059" aria-label="Vídeo complementari de la biota d’Ediacara" title="Veure el vídeo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 2.5 14 8 5 13.5Z"/></svg></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="oceans" data-bounds="0.593,0.121,0.144,0.032" aria-label="Informació: formació dels primers oceans" title="Formació dels primers oceans"></button>
   </div>
   <aside class="bgca-visor-info" aria-label="Informació sobre l’esdeveniment" hidden>
@@ -256,6 +257,12 @@ hide:
       <p><strong>Què encara no sabem?</strong> Es debat si els oceans varen quedar completament coberts de gel o si varen persistir regions d’aigua oberta. Tampoc no coneixem amb certesa tots els factors que varen desencadenar les glaciacions ni els refugis on varen sobreviure els diferents organismes.</p>
       <p><strong>El sistema climàtic terrestre pot experimentar canvis molt intensos quan determinades retroalimentacions amplifiquen una pertorbació inicial.</strong></p>
       <p><strong>Fonts científiques:</strong> <a href="https://doi.org/10.1126/sciadv.1600983" target="_blank" rel="noopener noreferrer">Hoffman et al. (2017) · Snowball Earth climate dynamics and Cryogenian geology-geobiology</a> · <a href="https://scholar.google.com/scholar?q=Massive+Volcanism+May+Have+Foreshortened+the+Marinoan+Snowball+Earth" target="_blank" rel="noopener noreferrer">Geophysical Research Letters (2022) · Massive Volcanism May Have Foreshortened the Marinoan Snowball Earth</a> · <a href="https://scholar.google.com/scholar?q=Three-stage+formation+of+cap+carbonates+after+Marinoan+snowball+glaciation" target="_blank" rel="noopener noreferrer">Nature Communications (2024) · Three-stage formation of cap carbonates after Marinoan snowball glaciation</a>.</p>
+    </div>
+    <div data-visor-entry="ediacara-video" data-youtube-id="ZVHd3jusXFQ" hidden>
+      <p class="visor-date">EDIACARA · VÍDEO COMPLEMENTARI</p>
+      <h2>Vídeo sobre la biota d’Ediacara</h2>
+      <div class="bgca-visor-video-frame"></div>
+      <p><small>La reproducció depèn de la disponibilitat del vídeo i dels permisos d’incrustació de YouTube.</small></p>
     </div>
     <div data-visor-entry="ediacara" hidden>
       <p class="visor-date">EDIACARIÀ · APROXIMADAMENT 575–539 Ma</p>
