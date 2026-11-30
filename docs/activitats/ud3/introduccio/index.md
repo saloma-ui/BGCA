@@ -85,25 +85,45 @@ hide:
     <p>Entre tots intentarem reconstruir-la.</p>
     <p><strong>Com hem arribat des d’un planeta sense vida fins a la biodiversitat actual?</strong></p>
   </section>
-  <section class="vida-slide vida-final vida-cataleg" hidden>
-    <p class="vida-etiqueta">Tria la teva investigació · 1 de 2</p>
-    <p class="vida-frase">Vuit enigmes científics</p>
-    <div class="vida-temes">
-      <div><small>01</small><strong>Les primeres empremtes de vida</strong><p>Com podem saber que hi havia vida fa milers de milions d’anys?</p></div>
-      <div><small>02</small><strong>Quan l’oxigen va transformar la Terra</strong><p>Com varen contribuir els microorganismes a transformar les condicions del planeta?</p></div>
-      <div><small>03</small><strong>Una cèl·lula dins una altra</strong><p>Què ens revelen les semblances entre bacteris i alguns orgànuls sobre l’origen dels eucariotes?</p></div>
-      <div><small>04</small><strong>De viure tot sol a formar un organisme</strong><p>Quins avantatges i dificultats comporten la cooperació i l’especialització cel·lulars?</p></div>
-    </div>
+  <section class="vida-slide vida-final vida-investigacio" hidden>
+    <p class="vida-etiqueta">Vuit enigmes científics · Investigació 01 / 08</p>
+    <p class="vida-frase">Les primeres empremtes de vida</p>
+    <p class="vida-repte">Com podem saber que hi havia vida fa milers de milions d’anys?</p>
   </section>
-  <section class="vida-slide vida-final vida-cataleg" hidden>
-    <p class="vida-etiqueta">Tria la teva investigació · 2 de 2</p>
-    <p class="vida-frase">Vuit enigmes científics</p>
-    <div class="vida-temes">
-      <div><small>05</small><strong>L’explosió cambriana</strong><p>Quines evidències tenim de la gran diversificació animal i com la podem explicar?</p></div>
-      <div><small>06</small><strong>La colonització del medi terrestre</strong><p>Quins reptes varen afrontar els organismes en colonitzar el medi terrestre?</p></div>
-      <div><small>07</small><strong>La gran extinció del Permià</strong><p>Com podem reconstruir les possibles causes d’una extinció massiva?</p></div>
-      <div><small>08</small><strong>Després dels dinosaures</strong><p>Com pot una extinció modificar les possibilitats evolutives dels llinatges supervivents?</p></div>
-    </div>
+  <section class="vida-slide vida-final vida-investigacio" hidden>
+    <p class="vida-etiqueta">Vuit enigmes científics · Investigació 02 / 08</p>
+    <p class="vida-frase">Quan l’oxigen va transformar la Terra</p>
+    <p class="vida-repte">Com varen contribuir els microorganismes a transformar les condicions del planeta?</p>
+  </section>
+  <section class="vida-slide vida-final vida-investigacio" hidden>
+    <p class="vida-etiqueta">Vuit enigmes científics · Investigació 03 / 08</p>
+    <p class="vida-frase">Una cèl·lula dins una altra</p>
+    <p class="vida-repte">Què ens revelen les semblances entre bacteris i alguns orgànuls sobre l’origen dels eucariotes?</p>
+  </section>
+  <section class="vida-slide vida-final vida-investigacio" hidden>
+    <p class="vida-etiqueta">Vuit enigmes científics · Investigació 04 / 08</p>
+    <p class="vida-frase">De viure tot sol a formar un organisme</p>
+    <p class="vida-repte">Quins avantatges i dificultats comporten la cooperació i l’especialització cel·lulars?</p>
+  </section>
+  <section class="vida-slide vida-final vida-investigacio" hidden>
+    <p class="vida-etiqueta">Vuit enigmes científics · Investigació 05 / 08</p>
+    <p class="vida-frase">L’explosió cambriana</p>
+    <p class="vida-repte">Quines evidències tenim de la gran diversificació animal i com la podem explicar?</p>
+  </section>
+  <section class="vida-slide vida-final vida-investigacio" hidden>
+    <p class="vida-etiqueta">Vuit enigmes científics · Investigació 06 / 08</p>
+    <p class="vida-frase">La colonització del medi terrestre</p>
+    <p class="vida-repte">Quins reptes varen afrontar els organismes en colonitzar el medi terrestre?</p>
+  </section>
+  <section class="vida-slide vida-final vida-investigacio" hidden>
+    <p class="vida-etiqueta">Vuit enigmes científics · Investigació 07 / 08</p>
+    <p class="vida-frase">La gran extinció del Permià</p>
+    <p class="vida-repte">Com podem reconstruir les possibles causes d’una extinció massiva?</p>
+  </section>
+  <section class="vida-slide vida-final vida-investigacio" hidden>
+    <p class="vida-etiqueta">Vuit enigmes científics · Investigació 08 / 08</p>
+    <p class="vida-frase">Després dels dinosaures</p>
+    <p class="vida-repte">Com pot una extinció modificar les possibilitats evolutives dels llinatges supervivents?</p>
   </section>
   <section class="vida-slide vida-final vida-debat" hidden>
     <p class="vida-etiqueta">El nostre projecte</p>
@@ -118,7 +138,7 @@ hide:
   </section>
   <div class="vida-controls">
     <button type="button" data-vida="prev" aria-label="Diapositiva anterior">‹ Anterior</button>
-    <span data-vida="count" aria-live="polite">1 / 12</span>
+    <span data-vida="count" aria-live="polite">1 / 18</span>
     <button type="button" data-vida="next" aria-label="Diapositiva següent">Següent ›</button>
     <button type="button" data-vida="full" aria-label="Pantalla completa">⛶</button>
   </div>
@@ -183,6 +203,11 @@ hide:
 .vida-presentacio:fullscreen .vida-controls{margin-top:12px}
 .vida-presentacio .vida-controls button{min-height:36px}
 @media(max-width:700px),(max-height:550px){.vida-presentacio .vida-final,.vida-presentacio:fullscreen .vida-final{aspect-ratio:auto;min-height:0;padding:22px;gap:12px}.vida-presentacio .vida-final .vida-frase{font-size:clamp(24px,5vw,36px)}.vida-presentacio .vida-final > p:not(.vida-frase):not(.vida-etiqueta),.vida-presentacio .vida-debat li{font-size:17px}.vida-presentacio .vida-temes strong{font-size:18px}.vida-presentacio .vida-temes p{font-size:15px}}
+.vida-presentacio .vida-investigacio{gap:clamp(18px,3cqw,48px)}
+.vida-presentacio .vida-investigacio .vida-frase{max-width:19em;font-size:clamp(30px,5cqw,76px)}
+.vida-presentacio .vida-investigacio > .vida-repte{font-size:clamp(20px,3.2cqw,48px)!important;line-height:1.35;padding:clamp(15px,2.5cqw,38px);border-left:5px solid #52756b;background:#dce5db;border-radius:0 5px 5px 0}
+.vida-dots{flex-wrap:wrap}
+@media(max-width:700px),(max-height:550px){.vida-presentacio .vida-investigacio .vida-frase{font-size:clamp(25px,5vw,38px)}.vida-presentacio .vida-investigacio > .vida-repte{font-size:20px!important}}
 </style>
 
 <script>
