@@ -19,6 +19,7 @@ hide:
   <div class="bgca-visor-stage" tabindex="0" aria-label="Àrea d'exploració: usa les fletxes per desplaçar-te i més o menys per ampliar">
     <img src="figures/Hist%C3%B2ria%20de%20la%20Terra%20%281%29.svg" alt="Diagrama circular del temps geològic amb fites geològiques i biològiques" draggable="false">
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="theia" data-bounds="0.518,0.215,0.103,0.046" aria-label="Informació: l’origen de la Lluna" title="L’origen de la Lluna"></button>
+    <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="bombardeig" data-bounds="0.663,0.294,0.136,0.032" aria-label="Informació: el gran bombardeig tardà" title="El gran bombardeig tardà"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="oceans" data-bounds="0.593,0.121,0.144,0.032" aria-label="Informació: formació dels primers oceans" title="Formació dels primers oceans"></button>
   </div>
   <aside class="bgca-visor-info" aria-label="Informació sobre l’esdeveniment" hidden>
@@ -32,6 +33,16 @@ hide:
       <p><strong>Què encara no sabem?</strong> Es debat si Theia tenia una composició semblant a la Terra, si els materials es varen mesclar intensament o si la Lluna es va formar mitjançant diversos impactes.</p>
       <p><strong>La hipòtesi del gran impacte continua vigent, però el mecanisme concret de formació de la Lluna encara és objecte d’investigació.</strong></p>
       <p><strong>Fonts científiques:</strong> <a href="https://doi.org/10.1073/PNAS.2321070121" target="_blank" rel="noopener noreferrer">PNAS (2024)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/41264717/" target="_blank" rel="noopener noreferrer">Science (2025)</a> · <a href="https://academic.oup.com/mnras/article/545/2/staf2084/8342140" target="_blank" rel="noopener noreferrer">MNRAS (2026)</a>.</p>
+    </div>
+    <div data-visor-entry="bombardeig" hidden>
+      <p class="visor-date">HADEÀ–ARQUEÀ · 4.100–3.800 Ma (DATACIÓ ORIENTATIVA)</p>
+      <h2>El gran bombardeig tardà</h2>
+      <p><strong>Què va passar?</strong> Durant les primeres etapes del sistema solar, els planetes rocosos i els seus satèl·lits varen experimentar nombrosos impactes d’asteroides i altres cossos. La hipòtesi del gran bombardeig tardà proposa que hi va haver un episodi d’intensificació d’aquests impactes.</p>
+      <p><strong>Com ho sabem?</strong> La superfície lunar conserva nombrosos cràters i grans conques d’impacte. La datació radiomètrica de les roques recollides durant les missions Apollo va revelar una concentració d’edats al voltant dels 3.900 Ma.</p>
+      <p><strong>Per què és important?</strong> Els grans impactes varen modificar la superfície terrestre i les condicions ambientals en què es podria haver originat la vida.</p>
+      <p><strong>Què encara no sabem?</strong> Es debat si realment hi va haver un augment sobtat dels impactes o si la seva freqüència va disminuir progressivament. Algunes mostres lunars podrien correspondre a un mateix gran impacte i, per tant, no ser representatives de tot el període.</p>
+      <p><strong>L’existència de nombrosos impactes és un fet ben documentat. La seva distribució temporal continua essent objecte d’investigació.</strong></p>
+      <p><strong>Fonts científiques:</strong> <a href="https://science.nasa.gov/moon/lunar-craters/what-is-the-late-heavy-bombardment/" target="_blank" rel="noopener noreferrer">NASA · Late Heavy Bombardment</a> · <a href="https://doi.org/10.1029/2025JE009137" target="_blank" rel="noopener noreferrer">Journal of Geophysical Research (2025)</a>.</p>
     </div>
     <div data-visor-entry="oceans" hidden>
       <p class="visor-date">HADEÀ · 4.400–4.300 Ma (datació orientativa)</p>
