@@ -1,59 +1,91 @@
+---
+hide:
+  - toc
+---
+
 # Introducció · La història de la vida a la Terra
 
-La Terra no sempre ha estat com la coneixem. La vida hi va aparèixer en algun moment de la seva història i, des d'aleshores, tant els organismes com el planeta han experimentat grans transformacions.
+<div class="vida-presentacio" id="vida-presentacio" tabindex="0" role="region" aria-label="Presentació de la història de la vida">
+  <section class="vida-slide">
+    <img src="figures/01.webp" alt="Paisatge de la Terra primitiva" onerror="this.onerror=null;this.src='../../../material/ud3/figures/ud03-guia-f02-problemes-origen-vida.png';">
+    <p class="vida-frase">Hi va haver un temps en què la Terra no tenia vida.</p>
+  </section>
+  <section class="vida-slide" hidden>
+    <img src="figures/02.webp" alt="Il·lustració d’un món microbià" onerror="this.onerror=null;this.src='../../../material/ud3/figures/ud03-guia-f04-evidencies-vida-antiga.png';">
+    <p class="vida-frase">Durant gran part de la història, la vida va ser microbiana.</p>
+  </section>
+  <section class="vida-slide" hidden>
+    <img src="figures/03.webp" alt="Diversitat d’organismes marins del Cambrià" onerror="this.onerror=null;this.src='../../../material/ud3/figures/ud03-guia-f08-diversificacions-extincions-registre-vida.png';">
+    <p class="vida-frase">La vida ha experimentat grans transformacions.</p>
+  </section>
+  <section class="vida-slide" hidden>
+    <img src="figures/04.webp" alt="Paisatge evocador d’una gran crisi biològica" onerror="this.onerror=null;this.src='../../../material/ud3/figures/ud03-guia-f08-diversificacions-extincions-registre-vida.png';">
+    <p class="vida-frase">La història de la vida també és una història de desaparicions.</p>
+  </section>
+  <section class="vida-slide" hidden>
+    <img src="figures/05.webp" alt="Representació artística de l’arbre de la vida" onerror="this.onerror=null;this.src='../../../material/ud3/figures/ud03-guia-f12-grans-llinatges-arbre-vida.png';">
+    <p class="vida-frase">Tots els éssers vius compartim una història evolutiva.</p>
+  </section>
+  <section class="vida-slide" hidden>
+    <img src="figures/06.webp" alt="Amfibi en un paisatge de la Serra de Tramuntana" onerror="this.onerror=null;this.src='../../../material/ud3/figures/ud03-guia-f13-nivells-biodiversitat.png';">
+    <p class="vida-frase">La biodiversitat actual és el resultat d’aquesta història.</p>
+  </section>
+  <section class="vida-slide vida-final" hidden>
+    <p class="vida-frase">Vuit investigadors, una història compartida</p>
+    <p>Cadascun de vosaltres investigarà un episodi diferent de la història de la vida.</p>
+    <p>Entre tots intentarem reconstruir-la.</p>
+    <p><strong>Com hem arribat des d’un planeta sense vida fins a la biodiversitat actual?</strong></p>
+  </section>
+  <div class="vida-controls">
+    <button type="button" data-vida="prev" aria-label="Diapositiva anterior">‹ Anterior</button>
+    <span data-vida="count" aria-live="polite">1 / 7</span>
+    <button type="button" data-vida="next" aria-label="Diapositiva següent">Següent ›</button>
+    <button type="button" data-vida="full" aria-label="Pantalla completa">⛶</button>
+  </div>
+  <div class="vida-dots" aria-label="Tria una diapositiva"></div>
+</div>
 
-**Com hem arribat des d'un planeta sense vida fins a la biodiversitat actual?**
+<style>
+.vida-presentacio {max-width:1100px;margin:1rem auto;outline-offset:5px}
+.vida-slide[hidden]{display:none!important}
+.vida-slide{margin:0;text-align:center}
+.vida-slide img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#f3efe7;border-radius:4px;margin:auto}
+.vida-frase{font-size:clamp(1.05rem,2.5vw,1.65rem);line-height:1.35;font-weight:600;margin:.65em auto!important;max-width:36em}
+.vida-controls{display:flex;align-items:center;justify-content:center;gap:1rem;flex-wrap:wrap;margin-top:.7rem}
+.vida-controls button{padding:.5em .85em;border:1px solid var(--md-default-fg-color--light);border-radius:5px;cursor:pointer;color:var(--md-default-fg-color);background:transparent}
+.vida-controls button:disabled{opacity:.35;cursor:default}
+.vida-dots{display:flex;justify-content:center;gap:5px;margin-top:.55rem}
+.vida-dots button{width:26px;height:26px;display:grid;place-items:center;cursor:pointer}
+.vida-dots button::after{content:"";display:block;width:8px;height:8px;border-radius:50%;background:var(--md-default-fg-color--lighter)}
+.vida-dots button[aria-current="true"]::after{background:var(--md-primary-fg-color);width:11px;height:11px}
+.vida-final{min-height:260px;aspect-ratio:16/9;display:flex;flex-direction:column;justify-content:center;padding:1.5rem;background:#f3efe7;color:#273b39;border-radius:4px}
+.vida-presentacio:fullscreen{max-width:none;width:100%;height:100%;margin:0;padding:1rem;box-sizing:border-box;background:var(--md-default-bg-color);overflow:auto;display:flex;flex-direction:column;justify-content:center}
+.vida-presentacio:fullscreen .vida-slide img{max-height:68vh;width:auto;max-width:100%}
+.vida-presentacio:fullscreen .vida-final{aspect-ratio:auto;min-height:60vh}
+</style>
 
-## 1. Abans de la vida
+<script>
+(function(){
+  function initVida(){
+    const el=document.getElementById('vida-presentacio');
+    if(!el || el.dataset.ready)return;
+    el.dataset.ready='1';
+    const slides=Array.from(el.querySelectorAll('.vida-slide'));
+    const prev=el.querySelector('[data-vida=prev]'),next=el.querySelector('[data-vida=next]'),count=el.querySelector('[data-vida=count]'),full=el.querySelector('[data-vida=full]'),dots=el.querySelector('.vida-dots');
+    let i=0, startX=null;
+    const buttons=slides.map((_,n)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Diapositiva '+(n+1));b.addEventListener('click',()=>show(n));dots.appendChild(b);return b;});
+    function show(n){i=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,j)=>s.hidden=j!==i);buttons.forEach((b,j)=>b.setAttribute('aria-current',String(j===i)));count.textContent=(i+1)+' / '+slides.length;prev.disabled=i===0;next.disabled=i===slides.length-1;}
+    prev.addEventListener('click',()=>show(i-1));next.addEventListener('click',()=>show(i+1));
+    if(!el.requestFullscreen)full.hidden=true;
+    full.addEventListener('click',()=>{if(document.fullscreenElement){document.exitFullscreen();}else if(el.requestFullscreen){el.requestFullscreen().catch(()=>{});}});
+    el.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();show(i+(e.key==='ArrowRight'?1:-1));}else if(e.key==='Home'||e.key==='End'){e.preventDefault();show(e.key==='Home'?0:slides.length-1);}});
+    el.addEventListener('touchstart',e=>{startX=e.changedTouches[0].clientX;},{passive:true});
+    el.addEventListener('touchend',e=>{if(startX===null)return;const d=e.changedTouches[0].clientX-startX;if(Math.abs(d)>50)show(i+(d<0?1:-1));startX=null;},{passive:true});
+    show(0);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initVida);else initVida();
+  if(typeof document$!=='undefined')document$.subscribe(initVida);
+})();
+</script>
 
-Hi va haver un temps en què a la Terra no hi havia organismes. Però els elements químics que formen els éssers vius ja existien. En algun moment, varen aparèixer sistemes amb propietats que avui associam a la vida.
-
-![Què ha d’explicar un model sobre l’origen de la vida?](../../../material/ud3/figures/ud03-guia-f02-problemes-origen-vida.png)
-
-**Per pensar:** Què diferencia realment un ésser viu d'un sistema que no és viu?
-
-## 2. Un planeta microbià
-
-Durant una gran part de la història de la Terra, la vida va ser exclusivament microbiana. Aquells organismes no deixaren restes tan fàcils de reconèixer com els esquelets o les closques d'èpoques posteriors.
-
-![Evidències de vida antiga](../../../material/ud3/figures/ud03-guia-f04-evidencies-vida-antiga.png)
-
-**Per pensar:** Com podem saber que hi havia vida quan encara no existien animals ni plantes?
-
-## 3. La vida transforma el planeta
-
-L'activitat dels organismes pot modificar l'aigua, l'atmosfera i les roques. Un dels canvis més importants de la història terrestre va ser l'augment de l'oxigen disponible.
-
-![Producció i acumulació d’oxigen](../../../material/ud3/figures/ud03-guia-f05-produccio-acumulacio-oxigen.png)
-
-**Per pensar:** Pot la vida transformar el planeta fins al punt de modificar les seves pròpies possibilitats d'evolució?
-
-## 4. Una història de diversificacions i extincions
-
-La història de la vida no ha estat un augment continu de la diversitat. Hi ha hagut períodes de diversificació i grans crisis durant les quals han desaparegut molts llinatges.
-
-![Diversificacions i extincions en el registre de la vida](../../../material/ud3/figures/ud03-guia-f08-diversificacions-extincions-registre-vida.png)
-
-**Per pensar:** Després d'una gran extinció, què pot passar amb els organismes que han sobreviscut?
-
-## 5. Una història amb moltes branques
-
-Els éssers vius actuals compartim avantpassats comuns. La nostra història evolutiva no és una escala que va dels organismes més simples als més perfectes, sinó una història de llinatges que es ramifiquen.
-
-![Com llegim un cladograma](../../../material/ud3/figures/ud03-guia-f09-com-llegim-cladograma.png)
-
-**Per pensar:** Què ens pot dir un arbre evolutiu sobre la història compartida de dos organismes?
-
-## 6. La biodiversitat actual: una història encara oberta
-
-La biodiversitat actual és el resultat d'una història llarga de canvis, diversificacions i extincions. Aquesta història continua avui. A les Illes Balears, l'aïllament i les condicions ambientals han contribuït a configurar una biodiversitat particular.
-
-![Tres nivells de biodiversitat](../../../material/ud3/figures/ud03-guia-f13-nivells-biodiversitat.png)
-
-**Per pensar:** Dues illes amb el mateix nombre d'espècies tenen necessàriament la mateixa biodiversitat?
-
-## Vuit investigadors, una història compartida
-
-Al llarg d'aquesta unitat, cadascú investigarà un episodi diferent de la història de la vida. Treballarem amb textos de divulgació científica i evidències, i compartirem les conclusions amb la resta de la classe.
-
-Entre tots reconstruirem una part d'aquesta història. No es tracta només de saber què va passar, sinó d'entendre **com ho sabem, quins processos ho poden explicar i què encara ens queda per descobrir**.
+<small>Il·lustracions narratives generades amb IA; no són reconstruccions paleontològiques documentals ni un cladograma científic.</small>
