@@ -23,6 +23,7 @@ hide:
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="escorca" data-bounds="0.779,0.215,0.128,0.047" aria-label="Informació: formació de l’escorça terrestre" title="Formació de l’escorça terrestre"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="luca" data-bounds="0.775,0.358,0.137,0.047" aria-label="Informació: LUCA" title="LUCA: l’avantpassat comú universal"></button>
     <button type="button" class="bgca-visor-video" data-visor-video="luca-video" data-bounds="0.775,0.358,0.137,0.047" aria-label="Vídeo complementari de LUCA" title="Veure el vídeo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 2.5 14 8 5 13.5Z"/></svg></button>
+    <button type="button" class="bgca-visor-hotspot bgca-visor-hotspot-left" data-visor-hotspot="dresser" data-bounds="0.865,0.500,0.132,0.063" aria-label="Informació: estromatòlits de Dresser" title="Estromatòlits de la formació de Dresser"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="oceans" data-bounds="0.593,0.121,0.144,0.032" aria-label="Informació: formació dels primers oceans" title="Formació dels primers oceans"></button>
   </div>
   <aside class="bgca-visor-info" aria-label="Informació sobre l’esdeveniment" hidden>
@@ -82,6 +83,20 @@ hide:
       <div class="bgca-visor-video-frame"></div>
       <p><small>La reproducció depèn de la disponibilitat del vídeo i dels permisos d’incrustació de YouTube.</small></p>
     </div>
+    <div data-visor-entry="dresser" hidden>
+      <p class="visor-date">ARQUEÀ · FA APROXIMADAMENT 3.480 Ma</p>
+      <h2>Estromatòlits de la formació de Dresser</h2>
+      <figure class="bgca-visor-scientific-figure">
+        <a href="https://www.nature.com/articles/s41467-021-21323-z/figures/1" target="_blank" rel="noopener noreferrer"><img src="https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-021-21323-z/MediaObjects/41467_2021_21323_Fig1_HTML.png" alt="Mapa de localització i fotografies de camp dels estromatòlits associats a barita negra a la mina de Dresser, Austràlia occidental" loading="lazy" referrerpolicy="no-referrer"></a>
+        <figcaption>Localització (a) i fotografies de camp (b, c) d’estromatòlits associats a barita negra a la mina de Dresser. Mißbach et al. (2021), <a href="https://doi.org/10.1038/s41467-021-21323-z" target="_blank" rel="noopener noreferrer">Nature Communications 12, 1101, figura 1</a>. <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Figura original sense modificacions.</figcaption>
+      </figure>
+      <p><strong>Què són?</strong> Els estromatòlits són estructures laminades que es poden formar per l’activitat de comunitats microbianes, mitjançant la retenció de sediments o la precipitació de minerals.</p>
+      <p><strong>Com ho sabem?</strong> A la formació de Dresser, la morfologia de les estructures laminades, la presència de matèria orgànica i les evidències geoquímiques donen suport al seu origen biològic.</p>
+      <p><strong>Per què és important?</strong> Constitueixen una de les evidències més antigues i convincents de l’existència de comunitats microbianes a la Terra. Indiquen que fa gairebé 3.500 Ma la vida ja havia desenvolupat ecosistemes.</p>
+      <p><strong>Què encara no sabem?</strong> No coneixem amb certesa la identitat dels microorganismes que els varen formar ni tots els seus mecanismes metabòlics. La presència d’estromatòlits no demostra necessàriament l’existència de fotosíntesi oxigènica.</p>
+      <p><strong>L’antiguitat de les primeres evidències de vida conservades no equival a l’antiguitat de l’origen de la vida.</strong></p>
+      <p><strong>Fonts científiques:</strong> <a href="https://www.nature.com/articles/ncomms15263" target="_blank" rel="noopener noreferrer">Djokic et al. (2017) · Nature Communications</a> · <a href="https://doi.org/10.1111/gbi.12610" target="_blank" rel="noopener noreferrer">Baumgartner et al. (2024) · Geobiology</a>.</p>
+    </div>
     <div data-visor-entry="oceans" hidden>
       <p class="visor-date">HADEÀ · 4.400–4.300 Ma (datació orientativa)</p>
       <h2>Formació dels primers oceans</h2>
@@ -93,7 +108,7 @@ hide:
   </aside>
 </div>
 
-<link rel="stylesheet" href="../../../visor_svg.css?v=3">
+<link rel="stylesheet" href="../../../visor_svg.css?v=4">
 
 <script src="../../../visor_svg.js?v=3"></script>
 
