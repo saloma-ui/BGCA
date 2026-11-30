@@ -38,3 +38,9 @@
 .bgca-visor-video-frame{width:min(100%,285px,calc((100vh - 180px)*9/16));aspect-ratio:9/16;margin:.5rem auto;background:#111;border-radius:5px;overflow:hidden}
 .bgca-visor-video-frame iframe{display:block;width:100%;height:100%;border:0}
 .bgca-visor-luca-tree{display:block;width:100%;height:auto;margin:.5rem auto}
+
+/* Indicador alternatiu quan l'anotació toca el marge dret. */
+.bgca-visor-hotspot-left::after{left:0;transform:translate(calc(-100% - 4px),-50%)}
+.bgca-visor-info .bgca-visor-scientific-figure{margin:.5rem 0 1rem;max-width:100%}
+.bgca-visor-scientific-figure img{display:block;width:100%;height:auto;border-radius:4px}
+.bgca-visor-scientific-figure figcaption{font-size:.68rem;line-height:1.45;text-align:left;margin:.4rem 0;color:#526d64}
