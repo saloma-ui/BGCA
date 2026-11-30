@@ -76,7 +76,7 @@ hide:
       <p><strong>LUCA no és el primer ésser viu. Abans de LUCA ja hi havia hagut evolució biològica.</strong></p>
       <p><strong>Fonts científiques:</strong> <a href="https://doi.org/10.1038/s41559-024-02461-1" target="_blank" rel="noopener noreferrer">Moody et al. (2024) · Nature Ecology &amp; Evolution</a> · <a href="https://doi.org/10.1007/s00239-024-10187-8" target="_blank" rel="noopener noreferrer">Journal of Molecular Evolution (2024)</a>.</p>
     </div>
-    <div data-visor-entry="luca-video" data-youtube-id="YBbJFBR-ELw" hidden>
+    <div data-visor-entry="luca-video" data-youtube-id="vy-AO1rLBvQ" hidden>
       <p class="visor-date">LUCA · VÍDEO COMPLEMENTARI</p>
       <h2>Vídeo sobre LUCA</h2>
       <div class="bgca-visor-video-frame"></div>
