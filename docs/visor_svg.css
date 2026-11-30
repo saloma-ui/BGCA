@@ -30,3 +30,11 @@
 .bgca-visor-stage button.bgca-visor-hotspot{display:block;position:absolute;box-sizing:border-box;overflow:visible;border:1.5px solid #347b80!important;background:rgba(52,123,128,.09)!important;pointer-events:auto}
 .bgca-visor-stage button.bgca-visor-hotspot:hover,.bgca-visor-stage button.bgca-visor-hotspot:focus-visible{background:rgba(52,123,128,.18)!important;outline:2px solid #347b80}
 .bgca-visor-hotspot::after{content:"i";position:absolute;left:100%;top:50%;transform:translate(4px,-50%);width:20px;height:20px;display:grid;place-items:center;border-radius:50%;background:#347b80;color:white;font:700 14px/1 system-ui,sans-serif;box-shadow:0 0 0 2px white}
+
+/* Vídeo opcional, dins el mateix quadre informatiu. */
+.bgca-visor-stage .bgca-visor-video{position:absolute;z-index:3;display:grid;place-items:center;width:22px;height:22px;padding:0;border:0;border-radius:50%;background:#347b80;color:white;box-shadow:0 0 0 2px white;cursor:pointer;touch-action:manipulation}
+.bgca-visor-video:hover,.bgca-visor-video:focus-visible{background:#24575b;outline:2px solid #347b80;outline-offset:3px}
+.bgca-visor-video svg{width:13px;height:13px;fill:currentColor}
+.bgca-visor-video-frame{width:min(100%,285px,calc((100vh - 180px)*9/16));aspect-ratio:9/16;margin:.5rem auto;background:#111;border-radius:5px;overflow:hidden}
+.bgca-visor-video-frame iframe{display:block;width:100%;height:100%;border:0}
+.bgca-visor-luca-tree{display:block;width:100%;height:auto;margin:.5rem auto}
