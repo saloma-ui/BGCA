@@ -46,6 +46,8 @@ Els grans canvis de la història de la vida s’han produït al llarg de milers 
 **Ma** = milions d’anys.  
 **Ga** = milers de milions d’anys.
 
+El **Precambrià** comprèn la història de la Terra anterior al Fanerozoic, que comença fa aproximadament 539 Ma. Dins el Fanerozoic distingim tres eres: **Paleozoic** (539–252 Ma), **Mesozoic** (252–66 Ma) i **Cenozoic** (66 Ma–actualitat). L’Ediacarà és el darrer període del Precambrià.
+
 Aquestes dates són aproximades i serveixen per situar els esdeveniments, no per memoritzar-los.
 
 ![Figura 1 · Grans fites de la història de la vida dins la història de la Terra](figures/ud03-guia-f01-historia-vida-escala-temporal.png)
@@ -68,7 +70,7 @@ Els éssers vius estan formats pels mateixos elements químics que trobam a la r
 
 Els elements químics que formen part dels éssers vius s’anomenen **bioelements**. Els principals són el carboni (C), l’hidrogen (H), l’oxigen (O), el nitrogen (N), el fòsfor (P) i el sofre (S).
 
-Aquests elements formen les substàncies que constitueixen els organismes.
+Aquests elements formen les substàncies que constitueixen els organismes, entre les quals trobam les **biomolècules**, tant inorgàniques com orgàniques.
 
 | Component | Funcions principals |
 |---|---|
@@ -87,9 +89,10 @@ El carboni pot formar quatre enllaços covalents, fet que permet construir una g
 
 La matèria biològica s’organitza en diferents nivells:
 
-**Àtoms → molècules → estructures cel·lulars → cèl·lules → organismes.**
+**Àtoms → molècules → estructures cel·lulars → cèl·lules.**
 
-En molts organismes pluricel·lulars també trobam teixits, òrgans i sistemes.
+- En els organismes unicel·lulars, una sola cèl·lula constitueix l’organisme.
+- En molts organismes pluricel·lulars, les cèl·lules s’organitzen en teixits, òrgans i aparells o sistemes que formen l’organisme. No tots els pluricel·lulars presenten tots aquests nivells.
 
 La **cèl·lula** és la unitat estructural i funcional bàsica dels éssers vius. Presenta una membrana que delimita el medi intern, informació hereditària i un conjunt organitzat de reaccions químiques.
 
@@ -175,7 +178,7 @@ Els éssers vius no només s’adapten a les condicions ambientals, sinó que ta
 
 ### 3.1. Evidències de vida antiga
 
-Els primers organismes eren microscòpics i tenien poques possibilitats de fossilitzar-se.
+Probablement, els primers organismes eren microscòpics i tenien poques possibilitats de fossilitzar-se.
 
 Per reconstruir la vida més antiga combinam diferents tipus d’evidències: microfòssils, estromatòlits i senyals geoquímiques (figura 4).
 
@@ -185,11 +188,11 @@ Alguns processos abiòtics poden generar senyals semblants. Per això, la interp
 
 ### 3.2. De la vida anaeròbia a la fotosíntesi oxigènica
 
-L’atmosfera de la Terra primitiva contenia molt poc oxigen molecular lliure (O₂). Els primers organismes obtenien energia mitjançant **metabolismes anaerobis**, que no necessiten oxigen.
+L’atmosfera de la Terra primitiva contenia molt poc oxigen molecular lliure (O₂). Probablement, els primers organismes obtenien energia mitjançant **metabolismes anaerobis**, que no necessiten oxigen.
 
-Alguns microorganismes varen desenvolupar formes de fotosíntesi que utilitzaven l’energia de la llum sense alliberar oxigen: la fotosíntesi anoxigènica.
+Es considera que les primeres formes de fotosíntesi probablement eren anoxigèniques: utilitzaven l’energia de la llum sense alliberar oxigen. No coneixem amb certesa l’ordre exacte d’aparició dels primers metabolismes.
 
-Posteriorment va aparèixer la **fotosíntesi oxigènica**, que permet fabricar matèria orgànica utilitzant energia lluminosa i allibera oxigen.
+La **fotosíntesi oxigènica**, apareguda abans del Gran Esdeveniment Oxidatiu, permet fabricar matèria orgànica utilitzant energia lluminosa i allibera oxigen.
 
 El seu balanç global simplificat és:
 
@@ -282,6 +285,8 @@ La **selecció natural** actua quan existeix variació heretable i determinades 
 
 Com a conseqüència, aquestes variants poden augmentar la seva freqüència al llarg de les generacions (figura 7).
 
+Una **adaptació** és una característica heretable que ha evolucionat per selecció natural perquè afavoreix l’èxit reproductiu en unes condicions ambientals determinades. Una característica avantatjosa en un ambient pot no ser-ho en un altre.
+
 ![Figura 7 · De la variació al canvi evolutiu](figures/ud03-guia-f07-variacio-seleccio-poblacions.png)
 
 No tot canvi evolutiu és conseqüència de la selecció natural. Les freqüències de les variants genètiques també poden canviar per atzar, especialment en poblacions petites. Aquest procés s’anomena **deriva genètica**.
@@ -331,7 +336,7 @@ Durant el Mesozoic es varen diversificar els dinosaures, aparegueren els primers
 
 També es varen diversificar les angiospermes, plantes caracteritzades per les flors i els fruits.
 
-Després de l’extinció massiva del final del Cretaci, nombrosos grups supervivents, entre els quals els mamífers i les aus, varen experimentar importants diversificacions durant el Cenozoic.
+Durant el Cenozoic es varen diversificar nombrosos llinatges, entre els quals els mamífers i les aus.
 
 ### 4.4. Diversificacions i extincions
 
@@ -345,6 +350,8 @@ Distingim dos grans patrons:
 
 - **Extinció de fons:** desaparició d’espècies al ritme habitual entre les grans crisis.
 - **Extinció massiva:** pèrdua excepcionalment gran de biodiversitat global en un interval geològicament curt.
+
+Sovint s’utilitza com a referència la desaparició d’aproximadament el 75 % de les espècies en un interval geològicament curt, tot i que no constitueix un llindar universal.
 
 ### 4.5. Les cinc grans extincions massives
 
@@ -394,7 +401,7 @@ Un **cladograma** és un diagrama que representa una hipòtesi sobre les relacio
 
 Les branques representen llinatges, els nodes indiquen avantpassats comuns, els terminals representen els organismes o grups estudiats i l’arrel indica la base de l’arbre.
 
-Dos grups estan més estretament emparentats com més recent és l’avantpassat comú que comparteixen.
+Si comparam el parentiu d’un grup amb altres dos, està més estretament emparentat amb aquell amb el qual comparteix l’avantpassat comú més recent.
 
 Anomenam **grups germans** els llinatges que comparteixen un avantpassat comú immediat i exclusiu.
 
@@ -420,7 +427,7 @@ Per reconstruir les relacions de parentiu comparam les característiques dels or
 
 ![Figura 11 · Homologia i convergència](figures/ud03-guia-f11-homologia-convergencia.png)
 
-També podem distingir entre caràcters ancestrals, presents en avantpassats més antics, i caràcters derivats, apareguts posteriorment en un llinatge.
+També podem distingir entre caràcters ancestrals, presents en avantpassats més antics, i caràcters derivats, apareguts posteriorment en un llinatge. Els caràcters derivats compartits i heretats d’un avantpassat comú ajuden a identificar clades i a reconstruir les relacions de parentiu.
 
 Per exemple, els pèls són un caràcter derivat compartit pels mamífers que permet identificar aquest grup dins els vertebrats.
 
@@ -448,7 +455,7 @@ El gènere s’escriu amb majúscula inicial, l’epítet específic amb minúsc
 
 Una classificació àmpliament utilitzada distingeix tres dominis: **Bacteria, Archaea i Eukarya**.
 
-Els bacteris i els arqueus presenten una organització cel·lular procariota, però constitueixen llinatges evolutius diferents.
+Els bacteris i els arqueus presenten una organització cel·lular procariota, però constitueixen llinatges evolutius diferents. Molts bacteris tenen una paret cel·lular amb peptidoglicà; els arqueus no en tenen i presenten membranes i característiques moleculars pròpies.
 
 Les evidències moleculars indiquen que els eucariotes varen sorgir d’un llinatge arqueà ancestral, amb la contribució de bacteris mitjançant processos endosimbiòtics.
 
@@ -560,6 +567,8 @@ Una espècie endèmica no és necessàriament rara ni amenaçada. Una espècie i
 ### 6.3. La biodiversitat de les Illes Balears
 
 La biodiversitat balear és el resultat de la història geològica de l’arxipèlag, els episodis de connexió i aïllament, l’evolució de les poblacions insulars i l’activitat humana.
+
+Durant la crisi de salinitat del Messinià (fa aproximadament 5,9–5,3 Ma), el descens del nivell de la Mediterrània va facilitar l’arribada de fauna terrestre a les Balears. La reinundació posterior va restablir l’aïllament respecte del continent. Durant el Quaternari, els descensos del nivell de la mar varen permetre connexions temporals entre illes, com Mallorca i Menorca. El llinatge de *Myotragus* exemplifica aquesta història, però no tots els endemismes balears tenen el mateix origen. [Font de referència](https://www.sciencedirect.com/science/article/abs/pii/S1040618207001954).
 
 Les Balears presenten una gran varietat d’ambients: alzinars, pinars, torrents, penya-segats, sistemes dunars, zones humides i praderies marines.
 
