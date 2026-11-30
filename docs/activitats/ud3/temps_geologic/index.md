@@ -26,7 +26,7 @@ hide:
     <button type="button" class="bgca-visor-hotspot bgca-visor-hotspot-left" data-visor-hotspot="dresser" data-bounds="0.865,0.500,0.132,0.063" aria-label="Informació: estromatòlits de Dresser" title="Estromatòlits de la formació de Dresser"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="fotosintesi" data-bounds="0.721,0.828,0.102,0.061" aria-label="Informació: l’origen de la fotosíntesi oxigènica" title="L’origen de la fotosíntesi oxigènica"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="goe" data-bounds="0.581,0.872,0.134,0.032" aria-label="Informació: el gran esdeveniment d’oxidació" title="El gran esdeveniment d’oxidació"></button>
-    <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="huronia" data-bounds="0.458,0.735,0.146,0.040" aria-label="Informació: les glaciacions huronianes" title="Les glaciacions huronianes"></button>
+    <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="huronia" data-bounds="0.529,0.967,0.096,0.031" aria-label="Informació: les glaciacions huronianes" title="Les glaciacions huronianes"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="oceans" data-bounds="0.593,0.121,0.144,0.032" aria-label="Informació: formació dels primers oceans" title="Formació dels primers oceans"></button>
   </div>
   <aside class="bgca-visor-info" aria-label="Informació sobre l’esdeveniment" hidden>
