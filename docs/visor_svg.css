@@ -1,6 +1,13 @@
 .bgca-visor{border:1px solid #aebbb4;border-radius:8px;overflow:hidden;background:var(--md-default-bg-color);display:flex;flex-direction:column}
-.bgca-visor-toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.45rem;padding:.65rem}
-.bgca-visor-toolbar button{border:1px solid #aebbb4;border-radius:5px;padding:.4em .8em;min-height:40px;cursor:pointer;color:var(--md-default-fg-color)}
+.bgca-visor-toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:.35rem;padding:.3rem .6rem}
+.bgca-visor-toolbar button{border:0;border-radius:5px;padding:8px;min-width:40px;min-height:40px;display:grid;place-items:center;cursor:pointer;color:var(--md-default-fg-color);background:transparent}
+.bgca-visor-toolbar button[hidden]{display:none}
+.bgca-visor-toolbar button:hover{background:var(--md-default-fg-color--lightest)}
+.bgca-visor-toolbar button:focus-visible{outline:2px solid var(--md-primary-fg-color);outline-offset:-2px}
+.bgca-visor-toolbar button svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.bgca-visor-toolbar [data-visor-count]{font-size:.75rem;font-variant-numeric:tabular-nums;min-width:3.6em;text-align:right;margin-right:.35rem}
+.bgca-visor-toolbar .visor-exit,.bgca-visor:fullscreen .visor-enter{display:none}
+.bgca-visor:fullscreen .visor-exit{display:block}
 .bgca-visor-toolbar button:disabled{opacity:.45;cursor:default}
 .bgca-visor-stage{position:relative;overflow:hidden;height:clamp(320px,70vh,850px);background:#fff;touch-action:none;cursor:grab;outline-offset:-3px}
 .bgca-visor-stage:active{cursor:grabbing}
