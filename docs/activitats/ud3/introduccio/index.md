@@ -55,9 +55,40 @@ hide:
     <p>Entre tots intentarem reconstruir-la.</p>
     <p><strong>Com hem arribat des d’un planeta sense vida fins a la biodiversitat actual?</strong></p>
   </section>
+  <section class="vida-slide vida-final vida-cataleg" hidden>
+    <p class="vida-etiqueta">Tria la teva investigació · 1 de 2</p>
+    <p class="vida-frase">Vuit enigmes científics</p>
+    <div class="vida-temes">
+      <div><small>01</small><strong>Les primeres empremtes de vida</strong><p>Com podem saber que hi havia vida fa milers de milions d’anys?</p></div>
+      <div><small>02</small><strong>Quan l’oxigen va transformar la Terra</strong><p>Com varen contribuir els microorganismes a transformar les condicions del planeta?</p></div>
+      <div><small>03</small><strong>Una cèl·lula dins una altra</strong><p>Què ens revelen les semblances entre bacteris i alguns orgànuls sobre l’origen dels eucariotes?</p></div>
+      <div><small>04</small><strong>De viure tot sol a formar un organisme</strong><p>Quins avantatges i dificultats comporten la cooperació i l’especialització cel·lulars?</p></div>
+    </div>
+  </section>
+  <section class="vida-slide vida-final vida-cataleg" hidden>
+    <p class="vida-etiqueta">Tria la teva investigació · 2 de 2</p>
+    <p class="vida-frase">Vuit enigmes científics</p>
+    <div class="vida-temes">
+      <div><small>05</small><strong>L’explosió cambriana</strong><p>Quines evidències tenim de la gran diversificació animal i com la podem explicar?</p></div>
+      <div><small>06</small><strong>La colonització del medi terrestre</strong><p>Quins reptes varen afrontar els organismes en colonitzar el medi terrestre?</p></div>
+      <div><small>07</small><strong>La gran extinció del Permià</strong><p>Com podem reconstruir les possibles causes d’una extinció massiva?</p></div>
+      <div><small>08</small><strong>Després dels dinosaures</strong><p>Com pot una extinció modificar les possibilitats evolutives dels llinatges supervivents?</p></div>
+    </div>
+  </section>
+  <section class="vida-slide vida-final vida-debat" hidden>
+    <p class="vida-etiqueta">El nostre projecte</p>
+    <p class="vida-frase">Què haurem de fer?</p>
+    <ol>
+      <li>Llegir individualment un article divulgatiu preparat per a la investigació.</li>
+      <li>Identificar el problema científic, interpretar les evidències i elaborar una explicació.</li>
+      <li>Preparar una exposició breu (6–7 minuts) i respondre preguntes dels companys.</li>
+      <li>Construir entre tots una síntesi de la història de la vida.</li>
+    </ol>
+    <p><strong>Quins dos enigmes t’interessen més? Per què?</strong></p>
+  </section>
   <div class="vida-controls">
     <button type="button" data-vida="prev" aria-label="Diapositiva anterior">‹ Anterior</button>
-    <span data-vida="count" aria-live="polite">1 / 9</span>
+    <span data-vida="count" aria-live="polite">1 / 12</span>
     <button type="button" data-vida="next" aria-label="Diapositiva següent">Següent ›</button>
     <button type="button" data-vida="full" aria-label="Pantalla completa">⛶</button>
   </div>
@@ -78,6 +109,13 @@ hide:
 .vida-dots button::after{content:"";display:block;width:8px;height:8px;border-radius:50%;background:var(--md-default-fg-color--lighter)}
 .vida-dots button[aria-current="true"]::after{background:var(--md-primary-fg-color);width:11px;height:11px}
 .vida-final{min-height:260px;aspect-ratio:16/9;display:flex;flex-direction:column;justify-content:center;padding:1.5rem;background:#f3efe7;color:#273b39;border-radius:4px}
+.vida-cataleg{aspect-ratio:auto;min-height:360px}
+.vida-temes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;text-align:left}
+.vida-temes>div{border-top:1px solid #b7c1b9;padding:.65rem .3rem}
+.vida-temes small{display:block;color:#50665f}
+.vida-temes strong{display:block;font-size:clamp(1rem,1.8vw,1.3rem)}
+.vida-temes p{margin:.35em 0!important;font-size:clamp(.9rem,1.5vw,1.1rem)}
+@media(max-width:600px){.vida-temes{grid-template-columns:1fr}.vida-cataleg{padding:1rem}}
 .vida-etiqueta{font-size:.85rem;letter-spacing:.04em;color:#50665f;font-weight:600}
 .vida-debat ol{text-align:left;max-width:37em;margin:.5em auto!important;padding-left:1.6em}
 .vida-debat li{margin:.5em 0;font-size:clamp(.95rem,1.7vw,1.2rem)}
