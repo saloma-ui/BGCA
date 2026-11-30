@@ -163,6 +163,26 @@ hide:
 .vida-presentacio:fullscreen{max-width:none;width:100%;height:100%;margin:0;padding:1rem;box-sizing:border-box;background:var(--md-default-bg-color);overflow:auto;display:flex;flex-direction:column;justify-content:center}
 .vida-presentacio:fullscreen .vida-slide img{max-height:68vh;width:auto;max-width:100%}
 .vida-presentacio:fullscreen .vida-final{aspect-ratio:auto;min-height:60vh}
+
+/* Diapositives de text: composició editorial per a projecció. */
+.vida-presentacio .vida-final{box-sizing:border-box;position:relative;isolation:isolate;overflow:visible;width:100%;min-height:0;aspect-ratio:16/9;display:flex;flex-direction:column;justify-content:center;align-items:stretch;text-align:left;padding:clamp(24px,4.5vw,70px);background:#f3f0e8;color:#233c39;border-radius:8px;border-top:7px solid #52756b;gap:clamp(10px,1.4vw,24px);container-type:inline-size}
+.vida-presentacio .vida-final > p,.vida-presentacio .vida-final > ol{margin:0!important;max-width:none}
+.vida-presentacio .vida-final .vida-etiqueta{font-size:clamp(13px,1.55cqw,23px);font-weight:650;letter-spacing:.09em;text-transform:uppercase;color:#526d64}
+.vida-presentacio .vida-final .vida-frase{font-size:clamp(27px,4.2cqw,64px);font-weight:700;line-height:1.12;letter-spacing:-.025em;margin:0!important;color:#203d37}
+.vida-presentacio .vida-final > p:not(.vida-frase):not(.vida-etiqueta){font-size:clamp(17px,2.4cqw,37px);line-height:1.4}
+.vida-presentacio .vida-final > p:has(>strong){padding:clamp(12px,1.6cqw,25px) clamp(15px,2cqw,30px);background:#dce5db;border-left:5px solid #52756b;border-radius:0 5px 5px 0;color:#203d37}
+.vida-presentacio .vida-debat ol{list-style:none;counter-reset:vida-q;padding:0;margin:0!important;display:grid;gap:clamp(8px,1cqw,16px);width:100%}
+.vida-presentacio .vida-debat li{counter-increment:vida-q;position:relative;display:grid;grid-template-columns:2.2em minmax(0,1fr);align-items:baseline;gap:.45em;font-size:clamp(17px,2.45cqw,38px);line-height:1.3;margin:0!important;padding:0}
+.vida-presentacio .vida-debat li::before{content:counter(vida-q,decimal-leading-zero);font-weight:650;color:#52756b;font-size:.78em;letter-spacing:.03em}
+.vida-presentacio .vida-cataleg .vida-temes{gap:clamp(12px,2cqw,30px)}
+.vida-presentacio .vida-temes>div{padding:clamp(9px,1.2cqw,18px) 0;border-top:2px solid #9baea3;display:grid;align-content:start;gap:.3em}
+.vida-presentacio .vida-temes small{font-size:clamp(12px,1.5cqw,22px);font-weight:700;color:#52756b}
+.vida-presentacio .vida-temes strong{font-size:clamp(18px,2.45cqw,36px);line-height:1.15}
+.vida-presentacio .vida-temes p{font-size:clamp(15px,1.95cqw,29px);line-height:1.3;margin:0!important}
+.vida-presentacio:fullscreen .vida-final{width:min(100%,calc(84vh * 16 / 9));aspect-ratio:16/9;min-height:0;margin:0 auto;flex-shrink:0;padding:clamp(24px,4vw,70px)}
+.vida-presentacio:fullscreen .vida-controls{margin-top:12px}
+.vida-presentacio .vida-controls button{min-height:36px}
+@media(max-width:700px),(max-height:550px){.vida-presentacio .vida-final,.vida-presentacio:fullscreen .vida-final{aspect-ratio:auto;min-height:0;padding:22px;gap:12px}.vida-presentacio .vida-final .vida-frase{font-size:clamp(24px,5vw,36px)}.vida-presentacio .vida-final > p:not(.vida-frase):not(.vida-etiqueta),.vida-presentacio .vida-debat li{font-size:17px}.vida-presentacio .vida-temes strong{font-size:18px}.vida-presentacio .vida-temes p{font-size:15px}}
 </style>
 
 <script>
