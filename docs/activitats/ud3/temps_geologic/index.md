@@ -25,6 +25,7 @@ hide:
     <button type="button" class="bgca-visor-video" data-visor-video="luca-video" data-bounds="0.775,0.358,0.137,0.047" aria-label="Vídeo complementari de LUCA" title="Veure el vídeo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 2.5 14 8 5 13.5Z"/></svg></button>
     <button type="button" class="bgca-visor-hotspot bgca-visor-hotspot-left" data-visor-hotspot="dresser" data-bounds="0.865,0.500,0.132,0.063" aria-label="Informació: estromatòlits de Dresser" title="Estromatòlits de la formació de Dresser"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="fotosintesi" data-bounds="0.721,0.828,0.102,0.061" aria-label="Informació: l’origen de la fotosíntesi oxigènica" title="L’origen de la fotosíntesi oxigènica"></button>
+    <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="goe" data-bounds="0.581,0.872,0.134,0.032" aria-label="Informació: el gran esdeveniment d’oxidació" title="El gran esdeveniment d’oxidació"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="oceans" data-bounds="0.593,0.121,0.144,0.032" aria-label="Informació: formació dels primers oceans" title="Formació dels primers oceans"></button>
   </div>
   <aside class="bgca-visor-info" aria-label="Informació sobre l’esdeveniment" hidden>
@@ -122,6 +123,29 @@ hide:
       <p><strong>Què encara no sabem?</strong> No coneixem el moment exacte en què va aparèixer aquest metabolisme. Algunes investigacions suggereixen que ja existia fa 3.000 Ma o abans.</p>
       <p><strong>L’aparició de la fotosíntesi oxigènica no va implicar una oxigenació immediata de l’atmosfera. Inicialment, gran part de l’oxigen reaccionava amb substàncies reduïdes, com el ferro dissolt als oceans.</strong></p>
       <p><strong>Fonts científiques:</strong> <a href="https://doi.org/10.1098/rspb.2021.0675" target="_blank" rel="noopener noreferrer">Proceedings of the Royal Society B (2021) · L’origen arqueà de la fotosíntesi oxigènica</a> · <a href="https://doi.org/10.1038/s41586-025-09009-8" target="_blank" rel="noopener noreferrer">Nature (2025) · Datació de l’evolució de la fotosíntesi oxigènica</a>.</p>
+    </div>
+    <div data-visor-entry="goe" hidden>
+      <p class="visor-date">PALEOPROTEROZOIC · INICI FA APROXIMADAMENT 2.430 Ma</p>
+      <h2>El gran esdeveniment d’oxidació</h2>
+      <p><strong>Què va passar?</strong> L’oxigen produït pels microorganismes fotosintètics va començar a acumular-se a l’atmosfera quan la seva producció neta va superar el consum per reaccions químiques i processos biològics.</p>
+      <svg class="bgca-visor-luca-tree" viewBox="0 0 340 275" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abans de la Gran Oxidació, l’oxigen produït reacciona amb el ferro i altres substàncies; durant la Gran Oxidació s’acumula a l’atmosfera">
+<rect x="10" y="25" width="320" height="48" rx="4" fill="#e1e9e9"/><rect x="10" y="73" width="320" height="50" rx="2" fill="#c6dce2"/>
+<text x="20" y="41" font-size="10" fill="#415e65">Atmosfera</text><text x="20" y="90" font-size="10" fill="#415e65">Oceà</text>
+<ellipse cx="70" cy="105" rx="8" ry="4" fill="#52756b" transform="rotate(-20 70 105)"/><ellipse cx="90" cy="105" rx="8" ry="4" fill="#52756b" transform="rotate(-20 90 105)"/><ellipse cx="110" cy="105" rx="8" ry="4" fill="#52756b" transform="rotate(-20 110 105)"/>
+<circle cx="83" cy="93" r="3" fill="#fff" stroke="#367f91"/><circle cx="101" cy="93" r="3" fill="#fff" stroke="#367f91"/><circle cx="119" cy="93" r="3" fill="#fff" stroke="#367f91"/>
+<path d="M124 92 H170 l-6 -4 m6 4 l-6 4" stroke="#52756b" fill="none" stroke-width="1.5"/><text x="148" y="85" font-size="10" fill="#367f91" text-anchor="middle">O₂</text><rect x="176" y="80" width="142" height="37" rx="3" fill="#e7c7ae"/><text x="247" y="95" font-size="11" text-anchor="middle" fill="#79513c">Oxidació del ferro</text><text x="247" y="108" font-size="10" text-anchor="middle" fill="#79513c">i altres substàncies</text>
+<rect x="10" y="162" width="320" height="48" rx="4" fill="#e1e9e9"/><rect x="10" y="210" width="320" height="50" rx="2" fill="#c6dce2"/>
+<text x="20" y="178" font-size="10" fill="#415e65">Atmosfera</text><text x="20" y="227" font-size="10" fill="#415e65">Oceà</text>
+<ellipse cx="70" cy="242" rx="8" ry="4" fill="#52756b" transform="rotate(-20 70 242)"/><ellipse cx="90" cy="242" rx="8" ry="4" fill="#52756b" transform="rotate(-20 90 242)"/><ellipse cx="110" cy="242" rx="8" ry="4" fill="#52756b" transform="rotate(-20 110 242)"/>
+<circle cx="83" cy="230" r="3" fill="#fff" stroke="#367f91"/><circle cx="101" cy="230" r="3" fill="#fff" stroke="#367f91"/><circle cx="119" cy="230" r="3" fill="#fff" stroke="#367f91"/>
+<circle cx="110" cy="182" r="4" fill="#fff" stroke="#367f91"/><circle cx="140" cy="193" r="4" fill="#fff" stroke="#367f91"/><circle cx="170" cy="182" r="4" fill="#fff" stroke="#367f91"/><circle cx="200" cy="193" r="4" fill="#fff" stroke="#367f91"/><circle cx="230" cy="182" r="4" fill="#fff" stroke="#367f91"/><circle cx="260" cy="193" r="4" fill="#fff" stroke="#367f91"/><circle cx="290" cy="182" r="4" fill="#fff" stroke="#367f91"/><path d="M125 231 Q164 224 164 203 l-5 7 m5-7 l5 7" fill="none" stroke="#367f91" stroke-width="1.8"/><text x="254" y="243" font-size="10" text-anchor="middle" fill="#415e65">Acumulació neta d’O₂</text>
+<text x="10" y="16" font-size="12" font-weight="bold" fill="#233c39">1. Abans de la Gran Oxidació</text><text x="10" y="153" font-size="12" font-weight="bold" fill="#233c39">2. Durant la Gran Oxidació</text></svg>
+      <p><small>Esquema conceptual del balanç entre producció i consum d’oxigen. No representa concentracions reals.</small></p>
+      <p><strong>Com ho sabem?</strong> Les formacions de ferro bandat testimonien transformacions en la química dels oceans. Una evidència especialment important de l’oxigenació atmosfèrica és la desaparició progressiva de determinades signatures isotòpiques del sofre, característiques d’una atmosfera gairebé sense oxigen.</p>
+      <p><strong>Per què és important?</strong> L’augment de l’oxigen va modificar els cicles biogeoquímics, va alterar les condicions de vida dels organismes anaerobis i va afavorir l’expansió dels metabolismes aerobis.</p>
+      <p><strong>Què encara no sabem?</strong> L’oxigenació no va ser sobtada ni contínua. Alguns estudis suggereixen que els nivells d’oxigen varen experimentar fluctuacions durant uns 200 milions d’anys abans d’estabilitzar-se de manera persistent.</p>
+      <p><strong>La Gran Oxidació no marca l’aparició de l’oxigen biològic, sinó l’inici de la seva acumulació significativa a l’atmosfera.</strong></p>
+      <p><strong>Fonts científiques:</strong> <a href="https://www.nature.com/articles/s41586-021-03393-7" target="_blank" rel="noopener noreferrer">Nature (2021) · A 200-million-year delay in permanent atmospheric oxygenation</a> · <a href="https://www.nature.com/articles/s41467-023-35820-w" target="_blank" rel="noopener noreferrer">Nature Communications (2023) · El registre isotòpic del sofre</a> · <a href="https://www.nature.com/articles/s41467-026-76597-y" target="_blank" rel="noopener noreferrer">Nature Communications (2026) · El paper dels nutrients en l’oxigenació</a>.</p>
     </div>
     <div data-visor-entry="oceans" hidden>
       <p class="visor-date">HADEÀ · 4.400–4.300 Ma (datació orientativa)</p>
