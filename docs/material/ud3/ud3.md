@@ -221,7 +221,7 @@ El S-MIF és un senyal isotòpic característic de condicions atmosfèriques mol
 
 Cap d’aquests indicadors permet determinar directament la concentració d’oxigen. La interpretació és més robusta quan coincideixen diverses evidències independents.
 
-![Figura 6 · Evidències d’un planeta que s’oxigena](figures/ud03-guia-f06-evidencies-oxigenacio.png)
+![Figura 6 · Evidències d’un planeta que s’oxigena](figures/Evide%CC%80ncies%20de%20l%E2%80%99oxigenacio%CC%81%20terrestre.png)
 
 ### 3.5. El Gran Esdeveniment Oxidatiu
 
@@ -520,501 +520,129 @@ Aquestes agrupacions són útils per descriure la diversitat animal. Tanmateix, 
 
 ## 6. De l’arbre de la vida a la biodiversitat actual
 
-La biodiversitat que observam avui és el resultat provisional d’una història de **ramificacions, extincions, dispersions, aïllaments i canvis ambientals** que s’estén durant milers de milions d’anys.
+La biodiversitat actual és el resultat de milers de milions d’anys d’evolució, diversificació, extinció, colonització i aïllament dels llinatges.
 
-Per això, biodiversitat no significa simplement «moltes espècies».
+### 6.1. Què és la biodiversitat?
 
-Dues regions poden tenir exactament el mateix nombre d’espècies i, tanmateix, diferir molt en:
+La **biodiversitat** és la varietat de la vida i es manifesta principalment en tres nivells: diversitat genètica, diversitat d’espècies i diversitat d’ecosistemes (figura 13).
 
-- la variació genètica que contenen;
-- la proporció d’espècies endèmiques;
-- la diversitat d’ecosistemes;
-- les relacions de parentiu entre les espècies;
-- l’estat de conservació de les seves poblacions.
-
-Entendre la biodiversitat implica, per tant, combinar **quantitat, diferència i història evolutiva**.
-
-### 6.1. La biodiversitat existeix a diferents nivells
-
-Habitualment distingim tres grans nivells de biodiversitat:
-
-#### Diversitat genètica
-
-És la variació hereditària existent **dins una espècie**.
-
-Dues poblacions de la mateixa espècie poden presentar diferències genètiques perquè han estat separades, perquè viuen en ambients diferents o perquè la seva història demogràfica no ha estat la mateixa.
-
-Aquesta variació és important perquè constitueix part de la matèria primera sobre la qual pot actuar l’evolució.
-
-Una espècie pot continuar existint però haver perdut una part important de la seva diversitat genètica si les seves poblacions s’han reduït molt o han quedat fragmentades.
-
-Per això:
-
-> **conservar una espècie no consisteix només a evitar que desaparegui el darrer individu.**
-
-També importa mantenir poblacions viables i suficientment diverses.
-
-#### Diversitat d’espècies
-
-Fa referència a la varietat d’espècies presents en una zona.
-
-El component més senzill és la **riquesa específica**:
-
-> **nombre d’espècies diferents presents**
-
-Però dues comunitats amb la mateixa riquesa poden ser molt diferents.
-
-Imagina dues comunitats amb quatre espècies:
-
-- comunitat A: totes quatre tenen abundàncies semblants;
-- comunitat B: una espècie representa gairebé tots els individus i les altres tres són molt escasses.
-
-Tenen la mateixa riquesa específica, però la distribució dels individus entre les espècies és diferent.
-
-Aquesta distribució s’anomena sovint **equitativitat** o uniformitat.
-
-Per això, alguns índexs de diversitat combinen **riquesa i abundància relativa**, encara que en aquesta unitat no necessitam calcular-los.
-
-#### Diversitat d’ecosistemes
-
-També forma part de la biodiversitat la varietat d’**ambients, comunitats i processos ecològics** presents en un territori.
-
-Un arxipèlag que conté sistemes dunars, penya-segats litorals, alzinars, torrents, zones humides i ambients marins conserva més varietat ecològica que un territori de la mateixa superfície ocupat per un únic tipus d’hàbitat.
-
-Per tant, protegir una llista d’espècies sense conservar els ambients dels quals depenen no basta per mantenir la biodiversitat a llarg termini.
+La diversitat genètica fa referència a la variació hereditària: no totes les diferències visibles entre individus tenen un origen genètic.
 
 ![Figura 13 · Tres nivells de biodiversitat](figures/ud03-guia-f13-nivells-biodiversitat.png)
 
-<!--
-FIGURA UD03-GUIA-F13
-Funció: deixar clar que biodiversitat no és sinònim de nombre d'espècies.
+La **riquesa específica** és el nombre d’espècies diferents presents en una zona. Tanmateix, dues comunitats amb la mateixa riquesa poden presentar abundàncies relatives molt diferents.
 
-Disseny:
-- tres panells coordinats:
-  A) diversitat genètica: individus de la mateixa espècie amb variació;
-  B) diversitat d'espècies: comunitat amb diverses espècies;
-  C) diversitat d'ecosistemes: mosaic de diversos ambients;
-- molt poc text;
-- evitar representar diversitat genètica com simples diferències cosmètiques arbitràries;
-- pensada com a figura de referència per comparar territoris.
--->
+També podem considerar la **diversitat filogenètica**, que té en compte la història evolutiva representada pels diferents llinatges.
 
-### 6.2. Comptar espècies és útil, però no basta
+Per tant, comptar espècies és útil, però no basta per descriure tota la biodiversitat d’un territori.
 
-La **riquesa específica** és una mesura important perquè és fàcil d’entendre i permet comparar territoris.
+### 6.2. Insularitat i endemisme
 
-Però pot ocultar diferències rellevants.
+Una espècie és **endèmica** d’un territori quan la seva distribució natural queda restringida a aquest territori.
 
-Considerem dues illes amb **40 espècies** cadascuna.
+L’aïllament de les poblacions insulars pot afavorir-ne la divergència evolutiva i, eventualment, l’especiació.
 
-A primera vista podríem afirmar que tenen la mateixa biodiversitat. Però aquesta conclusió seria massa ràpida si:
-
-- una illa té moltes espècies endèmiques i l’altra, cap;
-- una conserva diversos ecosistemes i l’altra està molt homogeneïtzada;
-- una manté poblacions grans i genèticament diverses i l’altra només petites poblacions aïllades;
-- les espècies d’una representen branques evolutives molt diferents i les de l’altra pertanyen majoritàriament a llinatges molt pròxims.
-
-La pregunta «quina illa té més biodiversitat?» no sempre té, per tant, una resposta única si abans no especificam **quin component de la biodiversitat estam comparant**.
-
-Aquesta és una idea científica general:
-
-> **una variable complexa no es pot descriure completament amb un únic nombre.**
-
-### 6.3. La història evolutiva també forma part de la biodiversitat
-
-El bloc anterior ens permet afegir una quarta perspectiva: la **diversitat filogenètica**.
-
-No totes les espècies representen la mateixa quantitat d’història evolutiva independent.
-
-Imagina dos territoris amb quatre espècies cadascun.
-
-En el primer, les quatre espècies són molt pròximes entre elles i comparteixen un avantpassat comú recent.
-
-En el segon, les quatre espècies pertanyen a branques molt separades de l’arbre de la vida.
-
-Tots dos territoris tenen la mateixa riquesa específica, però el segon conserva una **major varietat de llinatges evolutius**.
-
-Aquesta idea pot ser especialment important quan una espècie és l’única representant actual d’un llinatge antic: la seva desaparició elimina una branca evolutiva que no pot ser substituïda simplement per una altra espècie.
-
-La diversitat filogenètica no substitueix la diversitat genètica, d’espècies o d’ecosistemes. És una manera complementària de preguntar:
-
-> **quanta història evolutiva està representada en una comunitat?**
-
-
-### 6.4. Què és un endemisme?
-
-Una espècie és **endèmica** d’un territori quan la seva distribució natural queda restringida a aquell territori.
-
-L’escala és important.
-
-Podem parlar d’una espècie endèmica:
-
-- d’una illa;
-- d’un arxipèlag;
-- d’una regió;
-- d’una serralada;
-- d’un continent.
-
-Per tant, «endèmic» no significa necessàriament «molt rar». Significa **geogràficament restringit**.
-
-Tampoc significa automàticament «amenaçat». Una espècie endèmica pot tenir poblacions abundants dins la seva àrea de distribució.
-
-Tanmateix, una distribució molt petita pot augmentar la vulnerabilitat davant determinades amenaces, perquè un canvi local pot afectar una gran part o fins i tot tota la població mundial de l’espècie.
-
-### 6.5. Per què les illes acumulen endemismes?
-
-Les illes són laboratoris naturals especialment útils per entendre l’evolució.
-
-Quan uns pocs individus colonitzen una illa, poden quedar **aïllats** de les poblacions d’origen.
-
-A partir d’aquí poden actuar diversos processos:
-
-- disminueix o desapareix el flux genètic amb la població continental;
-- la **deriva genètica** pot ser important, especialment si la població inicial és petita;
-- les condicions ambientals poden ser diferents;
-- la selecció natural pot afavorir variants diferents;
-- amb el temps poden aparèixer barreres reproductives.
-
-Si la divergència és suficient, es pot originar una nova espècie.
-
-Per tant, de manera simplificada:
-
-**colonització → aïllament → divergència → possible especiació**
-
-Però aquesta seqüència no és automàtica. No totes les poblacions insulars acaben convertint-se en espècies diferents.
-
-A més, les illes no són sistemes completament tancats: poden rebre noves colonitzacions i les poblacions poden extingir-se.
-
-La biodiversitat d’una illa és, per tant, el resultat d’un equilibri històric entre:
-
-- **colonització**;
-- **especiació**;
-- **extinció**.
-
-### 6.6. Distància, superfície i diversitat insular
-
-No totes les illes ofereixen les mateixes oportunitats.
-
-En termes generals:
-
-- una illa **més pròxima** a una font continental sol ser més fàcil de colonitzar;
-- una illa **més gran** sol contenir més hàbitats i pot mantenir poblacions més grans;
-- una illa molt **aïllada** pot rebre menys colonitzadors, però també pot afavorir una evolució independent durant intervals llargs.
-
-Això genera una aparent paradoxa interessant.
-
-L’aïllament pot:
-
-- reduir l’arribada de noves espècies;
-- però al mateix temps afavorir la **diferenciació i l’endemisme** dels llinatges que ja hi són.
-
-Per això no podem resumir la biodiversitat insular amb una regla com:
-
-> «com més aïllada és una illa, més biodiversitat té».
-
-La superfície, l’edat geològica, l’origen de l’illa, la diversitat d’hàbitats, la distància a altres terres i la història ambiental també importen.
+La biodiversitat insular és el resultat de processos de colonització, especiació i extinció, condicionats per factors com la superfície, la distància i la història geològica de les illes (figura 14).
 
 ![Figura 14 · Colonització, aïllament i endemisme en una illa](figures/ud03-guia-f14-insularitat-endemisme.png)
 
-<!--
-FIGURA UD03-GUIA-F14
-Funció: relacionar insularitat, evolució i endemisme sense convertir-ho en una explicació completa de biogeografia insular.
+Convé distingir els conceptes següents:
 
-Disseny:
-- continent + dues illes;
-- seqüència visual:
-  colonització d'un llinatge;
-  aïllament;
-  divergència;
-  possible espècie endèmica;
-- mostrar també que poden produir-se noves colonitzacions i extincions;
-- una indicació visual de distància i superfície, sense fórmules;
-- evitar una fletxa determinista "aïllament = nova espècie".
--->
-
-### 6.7. La biodiversitat de les Illes Balears: una història insular
-
-Les Illes Balears constitueixen un bon exemple per aplicar aquestes idees.
-
-La biodiversitat de l’arxipèlag és resultat de:
-
-- la seva **història geològica**;
-- els episodis de connexió i aïllament respecte d’altres terres;
-- la colonització per organismes capaços d’arribar a les illes;
-- la divergència posterior de poblacions aïllades;
-- les extincions;
-- i, més recentment, una intensa transformació humana del territori.
-
-L’arxipèlag no és biològicament uniforme.
-
-Cada illa i cada tipus d’hàbitat han tengut una història particular. Això ajuda a explicar que algunes espècies o subespècies presentin distribucions molt restringides.
-
-Els endemismes són especialment interessants perquè constitueixen evidències vives de processos de **colonització, aïllament i evolució independent**.
-
-Però no hem d’imaginar tota la biodiversitat balear com a endèmica. Una gran part de les espècies també és present en altres territoris mediterranis.
-
-Per tant, el valor biològic de les Balears combina:
-
-- espècies endèmiques;
-- poblacions insulars diferenciades;
-- espècies mediterrànies compartides amb altres regions;
-- una gran diversitat d’ambients terrestres, litorals i marins.
-
-### 6.8. Endemisme no és el mateix que espècie autòctona
-
-Aquests dos conceptes es confonen sovint.
-
-Una espècie **autòctona** és una espècie que forma part de la biota natural d’un territori sense haver-hi estat introduïda per l’activitat humana.
-
-Una espècie **endèmica** és autòctona i, a més, té una distribució natural restringida al territori considerat.
-
-Per tant:
-
-**tota espècie endèmica és autòctona, però no tota espècie autòctona és endèmica.**
-
-També podem distingir les espècies **introduïdes**, que han arribat a un territori per acció humana, intencionada o accidental.
-
-Una espècie introduïda no és necessàriament invasora.
-
-Parlam d’**espècie exòtica invasora** quan una espècie introduïda s’estableix, s’expandeix i provoca impactes ecològics, econòmics o socials significatius.
-
-Aquesta precisió és important: no hem d’atribuir automàticament un impacte negatiu a qualsevol organisme que no sigui autòcton.
-
-### 6.9. Quan consideram que una espècie està amenaçada?
-
-Una espècie no està amenaçada simplement perquè sigui poc coneguda, rara o endèmica.
-
-Per estimar el risc d’extinció s’analitzen dades com:
-
-- nombre d’individus;
-- tendència de les poblacions;
-- extensió de l’àrea de distribució;
-- grau de fragmentació;
-- nombre de poblacions;
-- intensitat i evolució de les amenaces.
-
-Un sistema internacional molt utilitzat és la **Llista Vermella de la UICN**.
-
-Entre les seves categories de risc hi ha:
-
-- **Vulnerable (VU)**;
-- **En perill (EN)**;
-- **En perill crític (CR)**.
-
-Aquestes categories no són opinions qualitatives. S’assignen aplicant **criteris quantitatius** sobre poblacions, distribució i risc d’extinció.
-
-També existeixen categories com:
-
-- **Preocupació menor (LC)**;
-- **Gairebé amenaçada (NT)**;
-- **Dades insuficients (DD)**.
-
-«Dades insuficients» no significa que l’espècie estigui fora de perill: significa que **no tenim prou informació per avaluar-ne adequadament el risc**.
-
-### 6.10. Per què disminueix la biodiversitat?
-
-Les causes de pèrdua de biodiversitat poden actuar simultàniament.
-
-Entre les més importants a escala global hi ha:
-
-- destrucció i transformació d’hàbitats;
-- fragmentació de poblacions;
-- sobreexplotació;
-- introducció d’espècies invasores;
-- contaminació;
-- canvi climàtic.
-
-En sistemes insulars alguns d’aquests processos poden tenir efectes especialment intensos perquè moltes espècies:
-
-- tenen distribucions petites;
-- mantenen poblacions relativament reduïdes;
-- han evolucionat durant molt de temps sense determinats depredadors, competidors o patògens.
-
-Això no implica que totes les espècies insulars siguin necessàriament fràgils. Significa que **una àrea de distribució petita pot concentrar el risc**.
-
-En aquesta unitat ens interessa comprendre aquesta relació amb la història evolutiva. Els mecanismes ecològics detallats i les estratègies de sostenibilitat es desenvoluparan més endavant.
-
-### 6.11. Conservar què?
-
-Dir que volem «conservar la biodiversitat» obliga a concretar què intentam mantenir.
-
-Podem voler conservar:
-
-- una espècie;
-- la diversitat genètica de les seves poblacions;
-- un clade particularment singular;
-- un hàbitat;
-- un conjunt d’interaccions ecològiques;
-- un mosaic d’ecosistemes;
-- processos evolutius que continuen actuant.
-
-Aquestes prioritats no sempre coincideixen perfectament.
-
-Per exemple, augmentar el nombre d’individus d’una espècie en captivitat no garanteix que mantenguem la seva diversitat genètica ni les relacions ecològiques que tenia en estat natural.
-
-Per això la conservació moderna intenta treballar a **diverses escales simultàniament**.
-
-Aquesta perspectiva connecta directament amb tota la unitat:
-
-> **conservar biodiversitat significa conservar també una part de la història evolutiva de la Terra i la possibilitat que aquesta història continuï.**
-
-### 6.12. No totes les fonts sobre biodiversitat tenen el mateix valor
-
-Quan cercam informació sobre una espècie podem trobar:
-
-- articles científics;
-- bases de dades d’administracions públiques;
-- inventaris de biodiversitat;
-- fitxes de la UICN;
-- museus i institucions científiques;
-- entitats de conservació;
-- premsa;
-- blogs;
-- xarxes socials;
-- continguts sense autoria identificable.
-
-Totes aquestes fonts poden contenir informació útil, però **no tenen la mateixa funció ni ofereixen el mateix nivell de garantia**.
-
-Per seleccionar una font convé preguntar:
-
-#### Qui n’és responsable?
-
-Hi ha una institució, equip científic o autor identificable?
-
-#### Quines dades aporta?
-
-La informació es basa en observacions, mostreigs, bibliografia o criteris explícits, o simplement formula afirmacions sense indicar-ne l’origen?
-
-#### Quan s’ha actualitzat?
-
-La distribució d’una espècie o el seu estat de conservació poden canviar. Una font antiga pot continuar essent útil per a aspectes estables, però no necessàriament per descriure la situació actual.
-
-#### És la font adequada per a la pregunta?
-
-Una pàgina divulgativa pot ser excel·lent per entendre què és una espècie, però si volem conèixer-ne la categoria oficial d’amenaça és preferible consultar una **font específica i actualitzada**.
-
-#### Podem contrastar la informació?
-
-Una dada és més robusta quan és coherent amb altres fonts independents de qualitat.
-
-> **Cercar informació científica no consisteix a trobar una pàgina que confirmi el que pensàvem. Consisteix a seleccionar evidències adequades per respondre una pregunta.**
-
-### 6.13. Com documentar una espècie de manera rigorosa
-
-Una fitxa breu sobre biodiversitat pot separar clarament **dades** i **interpretació**.
-
-Per exemple:
-
-| Pregunta | Informació a cercar |
+| Concepte | Significat |
 |---|---|
-| **Quina espècie és?** | Nom científic i grup taxonòmic |
-| **On viu?** | Distribució geogràfica i hàbitat |
-| **És endèmica?** | Àrea natural completa de distribució |
-| **Quina és la situació de les poblacions?** | Abundància, tendència o dades disponibles |
-| **Està amenaçada?** | Categoria i criteris de la font consultada |
-| **Quines pressions l’afecten?** | Amenaces documentades |
-| **D’on surt la informació?** | Font, autoria o institució i data |
+| **Autòctona** | Espècie present de manera natural en un territori. |
+| **Endèmica** | Espècie amb una distribució natural restringida a un territori. |
+| **Introduïda** | Espècie que ha arribat a un territori per acció humana. |
+| **Invasora** | Espècie introduïda que s’estableix, s’expandeix i causa impactes negatius. |
 
-És important no inferir més del que diu la font.
+Una espècie endèmica no és necessàriament rara ni amenaçada. Una espècie introduïda tampoc és necessàriament invasora.
 
-Per exemple:
+### 6.3. La biodiversitat de les Illes Balears
 
-- «només viu en una illa» **no permet concloure automàticament** que està en perill;
-- «és una espècie protegida» **no significa necessàriament** que sigui escassa;
-- «la població ha disminuït» necessita una escala temporal i una font;
-- «és important per a l’ecosistema» necessita explicar quina funció o evidència sustenta aquesta afirmació.
+La biodiversitat balear és el resultat de la història geològica de l’arxipèlag, els episodis de connexió i aïllament, l’evolució de les poblacions insulars i l’activitat humana.
 
-La mateixa distinció que hem utilitzat durant tota la unitat continua essent vàlida:
+Les Balears presenten una gran varietat d’ambients: alzinars, pinars, torrents, penya-segats, sistemes dunars, zones humides i praderies marines.
 
-**observació o dada → inferència → conclusió**
+La figura 16 presenta exemples representatius d’aquesta biodiversitat, no un inventari exhaustiu ni una guia d’identificació d’espècies.
 
-### 6.14. Una biodiversitat dinàmica
+![Figura 16 · Biodiversitat de les Illes Balears](figures/Biodiversitat%20de%20les%20Illes%20Balears.png)
 
-La biodiversitat actual no és un estat final.
+| Espècie | Característiques i interès |
+|---|---|
+| Ferreret (*Alytes muletensis*) | Amfibi endèmic de Mallorca, associat principalment als torrents de la Serra de Tramuntana. |
+| Sargantana balear (*Podarcis lilfordi*) | Endemisme present actualment en illes i illots de Mallorca, Menorca i Cabrera. |
+| Sargantana pitiüsa (*Podarcis pityusensis*) | Rèptil endèmic de les Pitiüses. |
+| Estepa joana (*Hypericum balearicum*) | Arbust endèmic de les Illes Balears. |
+| *Myotragus balearicus* | Mamífer endèmic extingit que presentava adaptacions a la vida insular. |
+| Baldritja balear (*Puffinus mauretanicus*) | Ocell marí que es reprodueix a les Balears i està greument amenaçat. |
+| Posidònia (*Posidonia oceanica*) | Planta marina endèmica de la Mediterrània que forma praderies de gran importància ecològica. |
+| Serp de ferradura (*Hemorrhois hippocrepis*) | Espècie introduïda i invasora a Eivissa, on depreda sobre la sargantana pitiüsa. |
 
-Les poblacions continuen canviant, els llinatges continuen evolucionant, es produeixen noves colonitzacions, apareixen barreres, es formen espècies i també hi ha extincions.
+Aquests exemples permeten aplicar els conceptes d’endemisme, aïllament, extinció i introducció d’espècies. Són recursos de consulta, no una llista exhaustiva per memoritzar.
 
-L’activitat humana modifica avui molts d’aquests processos amb una intensitat molt elevada, però la biodiversitat sempre ha estat **dinàmica**.
+### 6.4. Espècies amenaçades
 
-Això no significa que qualsevol pèrdua sigui irrellevant perquè «l’extinció és natural».
+El risc d’extinció d’una espècie s’avalua a partir de dades sobre la mida i la tendència de les poblacions, l’àrea de distribució i les amenaces que l’afecten.
 
-La velocitat, la magnitud i les causes importen.
+La **Llista Vermella de la UICN** és un sistema internacional d’avaluació del risc d’extinció.
 
-Una extinció elimina una combinació irrepetible d’informació genètica i història evolutiva, i pot modificar les comunitats de les quals formava part.
+| Categoria | Significat |
+|---|---|
+| LC | Preocupació menor. |
+| NT | Gairebé amenaçada. |
+| VU | Vulnerable. |
+| EN | En perill. |
+| CR | En perill crític. |
+| EW | Extinta en estat silvestre. |
+| EX | Extinta. |
+| DD | Dades insuficients. |
+| NE | No avaluada. |
 
-Per això, comprendre la biodiversitat actual exigeix mirar simultàniament:
+En sentit estricte, les categories VU, EN i CR corresponen a espècies amenaçades.
 
-- **cap al passat**, per reconstruir com s’ha originat;
-- **al present**, per descriure com està distribuïda;
-- **cap al futur**, per entendre què pot passar si canvien les condicions.
+Les categories poden canviar quan varia la situació de les poblacions o millora la informació disponible.
+
+Una espècie protegida legalment no és necessàriament una espècie amenaçada, i l’absència de dades no significa que estigui fora de perill.
+
+### 6.5. La importància de conservar la biodiversitat
+
+La biodiversitat té diferents valors:
+
+- **Evolutiu:** conserva una història genètica i evolutiva irrepetible.
+- **Ecològic:** contribueix al funcionament dels ecosistemes, la pol·linització, els cicles de nutrients i altres processos.
+- **Econòmic:** proporciona aliments, recursos i substàncies d’interès.
+- **Cultural:** forma part del patrimoni natural, científic i cultural dels territoris.
+
+Les principals amenaces actuals són la transformació dels hàbitats, la sobreexplotació, les espècies invasores, la contaminació i el canvi climàtic.
+
+Les espècies insulars amb distribucions reduïdes poden ser especialment vulnerables a determinats canvis ambientals.
+
+Actualment les taxes d’extinció són molt superiors a les taxes de fons estimades per a molts grups. Per això es parla sovint d’una possible **sisena extinció massiva**.
+
+Tanmateix, encara no s’ha assolit una pèrdua global d’espècies comparable a la magnitud que caracteritza les grans extincions del registre geològic.
+
+Conservar la biodiversitat implica mantenir espècies, poblacions, diversitat genètica, ecosistemes i processos evolutius.
+
+### 6.6. Com estudiam la biodiversitat actual?
+
+Per documentar una espècie és necessari obtenir informació fiable sobre:
+
+- Nom científic i grup taxonòmic.
+- Distribució geogràfica i hàbitat.
+- Caràcter autòcton, endèmic o introduït.
+- Estat de conservació i amenaces.
+
+Algunes fonts de referència són el Bioatles de les Illes Balears, el Servei de Protecció d’Espècies del Govern de les Illes Balears i la Llista Vermella de la UICN.
+
+Cal comprovar l’autoria, la data d’actualització i les evidències que sustenten les afirmacions, i contrastar les dades amb altres fonts adequades.
+
+### 6.7. Una biodiversitat dinàmica
+
+La biodiversitat actual és el resultat de la interacció entre l’evolució dels organismes i les transformacions del planeta al llarg del temps geològic.
+
+Conservar la biodiversitat significa conservar una part d’aquesta història evolutiva i la possibilitat que continuï.
 
 ![Figura 15 · De la història evolutiva a la biodiversitat actual](figures/ud03-guia-f15-sintesi-biodiversitat-actual.png)
-
-<!--
-FIGURA UD03-GUIA-F15
-Funció: tancament visual de tota la UD03.
-
-Disseny:
-- esquema net que connecti, sense una cadena determinista:
-  història de la vida;
-  ramificació de llinatges;
-  extincions i diversificacions;
-  dispersió i aïllament;
-  diversitat genètica / d'espècies / d'ecosistemes;
-  biodiversitat actual;
-- incloure una petita branca específica cap a:
-  insularitat → endemismes;
-- incloure una indicació de pèrdua actual de biodiversitat, però sense convertir la figura en material de la futura UD d'ecologia;
-- evitar una línia ascendent de "progrés";
-- aspecte de mapa conceptual científic, no de pòster.
--->
-
-### 6.15. La història que hem reconstruït
-
-Al començament de la unitat ens demanàvem com podíem passar del registre geològic a una història de la vida.
-
-Ara podem resumir el recorregut:
-
-**matèria i organització**  
-→ sistemes capaços de mantenir-se i evolucionar
-
-**vida primerenca**  
-→ una biosfera que comença a modificar el planeta
-
-**fotosíntesi oxigènica**  
-→ transformació progressiva dels oceans i de l’atmosfera
-
-**nous llinatges i noves formes d’organització**  
-→ eucariotes i pluricel·lularitat
-
-**evolució, extinció i diversificació**  
-→ una història amb crisis, supervivències i noves ramificacions
-
-**arbre de la vida**  
-→ parentius que podem reconstruir combinant evidències
-
-**biodiversitat actual**  
-→ diversitat genètica, d’espècies, d’ecosistemes i d’històries evolutives
-
-Aquesta seqüència no és una escala de progrés ni una cadena simple de causes.
-
-És una reconstrucció d’un sistema en què **vida i planeta han canviat conjuntament**, i en què cada espècie actual ocupa una branca d’una història molt més antiga que ella mateixa.
-
----
-
-> **Idees clau del bloc 6**
->
-> - La **biodiversitat** inclou diversitat genètica, diversitat d’espècies i diversitat d’ecosistemes; no és simplement el nombre d’espècies.
-> - La riquesa específica és útil, però comunitats amb la mateixa riquesa poden diferir en abundància relativa, endemismes, diversitat genètica, ecosistemes i història evolutiva.
-> - La **diversitat filogenètica** considera quanta història evolutiva representen els llinatges presents.
-> - Una espècie **endèmica** té una distribució natural restringida a un territori; endèmic no significa necessàriament rar ni amenaçat.
-> - L’aïllament insular pot afavorir divergència i especiació, però la biodiversitat d’una illa depèn també de colonització, extinció, superfície, distància, hàbitats i història geològica.
-> - Les Illes Balears combinen endemismes, poblacions insulars diferenciades, espècies mediterrànies compartides i una gran diversitat d’ambients.
-> - **Autòcton, endèmic, introduït i invasor** són conceptes diferents i no s’han d’utilitzar com a sinònims.
-> - El risc d’extinció s’avalua utilitzant dades sobre poblacions, distribució i amenaces; una distribució petita no implica per si sola que una espècie estigui amenaçada.
-> - Conservar biodiversitat pot implicar conservar gens, poblacions, espècies, llinatges, hàbitats i processos ecològics i evolutius.
-> - Per estudiar la biodiversitat actual cal **seleccionar fonts adequades, actualitzades i contrastables** i distingir entre dades, inferències i conclusions.
-> - La biodiversitat actual és el resultat d’una història evolutiva i continua essent **dinàmica**.
 
 ---
 
