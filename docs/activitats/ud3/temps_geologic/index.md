@@ -27,6 +27,7 @@ hide:
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="fotosintesi" data-bounds="0.721,0.828,0.102,0.061" aria-label="Informació: l’origen de la fotosíntesi oxigènica" title="L’origen de la fotosíntesi oxigènica"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="goe" data-bounds="0.581,0.872,0.134,0.032" aria-label="Informació: el gran esdeveniment d’oxidació" title="El gran esdeveniment d’oxidació"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="huronia" data-bounds="0.529,0.967,0.096,0.031" aria-label="Informació: les glaciacions huronianes" title="Les glaciacions huronianes"></button>
+    <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="eucariotes" data-bounds="0.377,0.892,0.113,0.032" aria-label="Informació: l’origen dels eucariotes" title="L’origen de les cèl·lules eucariotes"></button>
     <button type="button" class="bgca-visor-hotspot" data-visor-hotspot="oceans" data-bounds="0.593,0.121,0.144,0.032" aria-label="Informació: formació dels primers oceans" title="Formació dels primers oceans"></button>
   </div>
   <aside class="bgca-visor-info" aria-label="Informació sobre l’esdeveniment" hidden>
@@ -166,6 +167,61 @@ hide:
       <p><strong>Què encara no sabem?</strong> Es desconeix l’extensió exacta dels gels i es debat si algun d’aquests episodis va arribar a cobrir pràcticament tot el planeta. Tampoc no està establert que la disminució del metà fos l’única causa del refredament.</p>
       <p><strong>La biosfera no només s’adapta als canvis ambientals: també pot contribuir a provocar-los.</strong></p>
       <p><strong>Fonts científiques:</strong> <a href="https://doi.org/10.1073/PNAS.0504878102" target="_blank" rel="noopener noreferrer">Kopp et al. (2005) · PNAS</a> · <a href="https://doi.org/10.1073/PNAS.1608824114" target="_blank" rel="noopener noreferrer">Gumsley et al. (2017) · PNAS</a> · <a href="https://www.nature.com/articles/s43247-026-03518-8" target="_blank" rel="noopener noreferrer">Communications Earth &amp; Environment (2026)</a>.</p>
+    </div>
+    <div data-visor-entry="eucariotes" hidden>
+      <p class="visor-date">PROTEROZOIC · DATACIÓ INCERTA</p>
+      <h2>L’origen de les cèl·lules eucariotes</h2>
+      <p><strong>Què va passar?</strong> Al llarg d’un procés evolutiu anomenat eucariogènesi, un llinatge ancestral d’arqueus va adquirir les característiques pròpies de les cèl·lules eucariotes.</p>
+      <p>Un esdeveniment fonamental va ser l’establiment d’una endosimbiosi amb un bacteri que acabaria donant lloc als mitocondris.</p>
+      <p>Posteriorment, un llinatge eucariòtic que ja disposava de mitocondris va establir una endosimbiosi amb un cianobacteri, que va donar lloc als plastidis primaris, entre els quals trobam els cloroplasts.</p>
+      <svg class="bgca-visor-luca-tree" viewBox="0 0 340 550" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Les dues endosimbiosis: mitocondrial abans de LECA i plastidial primària posterior">
+<defs><marker id="arrow-euc" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#52756b"/></marker><marker id="arrow-plast" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#327f76"/></marker></defs>
+<rect x="10" y="12" width="145" height="65" rx="6" fill="#dce5db" stroke="#9eafa5"/>
+<text x="82" y="32" font-size="12" font-weight="bold" text-anchor="middle" fill="#233c39">Llinatge arqueà</text><text x="82" y="48" font-size="10" text-anchor="middle" fill="#526d64">Emparentat amb</text><text x="82" y="63" font-size="11" text-anchor="middle" fill="#526d64">els arqueus Asgard</text>
+<rect x="185" y="12" width="145" height="65" rx="6" fill="#ead5c5" stroke="#b48b74"/>
+<text x="257" y="32" font-size="12" font-weight="bold" text-anchor="middle" fill="#79513c">Llinatge bacterià</text><text x="257" y="48" font-size="10" text-anchor="middle" fill="#79513c">Emparentat amb</text><text x="257" y="63" font-size="11" text-anchor="middle" fill="#79513c">els alfaproteobacteris</text>
+<rect x="10" y="95" width="320" height="100" rx="6" fill="#ebece3" stroke="#9eafa5" stroke-dasharray="4 3"/>
+<path d="M82 77 V95 M257 77 V95" stroke="#52756b" stroke-width="1.7" marker-end="url(#arrow-euc)"/>
+<text x="170" y="116" font-size="13" font-weight="bold" text-anchor="middle" fill="#233c39">EUCARIOGÈNESI</text><text x="170" y="132" font-size="10" text-anchor="middle" fill="#526d64">Procés evolutiu prolongat</text>
+<rect x="22" y="143" width="141" height="39" rx="4" fill="#dce5db"/><text x="92" y="158" font-size="11" text-anchor="middle" fill="#233c39">Evolució de la</text><text x="92" y="172" font-size="11" text-anchor="middle" fill="#233c39">complexitat cel·lular</text>
+<rect x="178" y="143" width="140" height="39" rx="4" fill="#ead5c5"/><text x="248" y="158" font-size="11" text-anchor="middle" fill="#79513c">Endosimbiosi</text><text x="248" y="172" font-size="11" text-anchor="middle" fill="#79513c">mitocondrial</text>
+<path d="M170 195 V213" fill="none" stroke="#52756b" stroke-width="1.8" marker-end="url(#arrow-euc)"/>
+<ellipse cx="170" cy="251" rx="56" ry="33" fill="#dce5db" stroke="#52756b" stroke-width="2"/><circle cx="153" cy="249" r="15" fill="#9db8a8" stroke="#52756b"/>
+<ellipse cx="192" cy="237" rx="13" ry="7" fill="#e7c7ae" stroke="#9e684c"/><path d="M184 237 l4 -3 l4 6 l4 -6 l4 3" fill="none" stroke="#9e684c"/><ellipse cx="185" cy="265" rx="13" ry="7" fill="#e7c7ae" stroke="#9e684c"/><path d="M177 265 l4 -3 l4 6 l4 -6 l4 3" fill="none" stroke="#9e684c"/>
+<text x="170" y="300" font-size="13" font-weight="bold" text-anchor="middle" fill="#233c39">LECA</text>
+<path d="M170 307 V325 H80 V355 M170 325 H232 V353" stroke="#52756b" stroke-width="1.8" fill="none"/>
+<rect x="7" y="355" width="146" height="56" rx="5" fill="#e5e9e3" stroke="#9eafa5"/><text x="80" y="376" font-size="11" font-weight="bold" text-anchor="middle" fill="#233c39">Altres llinatges</text><text x="80" y="392" font-size="10" text-anchor="middle" fill="#526d64">eucariòtics</text>
+<ellipse cx="232" cy="379" rx="43" ry="26" fill="#dce5db" stroke="#52756b" stroke-width="1.5"/><circle cx="218" cy="379" r="11" fill="#9db8a8"/><ellipse cx="248" cy="379" rx="10" ry="5" fill="#e7c7ae" stroke="#9e684c"/>
+<rect x="299" y="369" width="29" height="17" rx="8" fill="#8fc7bd" stroke="#327f76"/><path d="M304 374 H323 M304 380 H323" stroke="#327f76"/><text x="300" y="355" font-size="9" text-anchor="middle" fill="#327f76">Cianobacteri</text>
+<path d="M313 387 Q313 410 249 435" stroke="#327f76" stroke-width="1.7" fill="none" stroke-dasharray="4 3" marker-end="url(#arrow-plast)"/><path d="M232 405 V435" stroke="#52756b" stroke-width="1.7" fill="none" marker-end="url(#arrow-euc)"/>
+<text x="166" y="420" font-size="10" font-weight="bold" text-anchor="middle" fill="#327f76">Endosimbiosi</text><text x="166" y="433" font-size="10" text-anchor="middle" fill="#327f76">plastidial primària</text>
+<ellipse cx="232" cy="469" rx="55" ry="31" fill="#dce5db" stroke="#52756b" stroke-width="2"/><circle cx="211" cy="467" r="12" fill="#9db8a8" stroke="#52756b"/><ellipse cx="237" cy="486" rx="12" ry="6" fill="#e7c7ae" stroke="#9e684c"/><ellipse cx="256" cy="460" rx="16" ry="9" fill="#8fc7bd" stroke="#327f76"/><path d="M246 456 H266 M246 460 H266 M246 464 H266" stroke="#327f76"/>
+<text x="232" y="518" font-size="12" font-weight="bold" text-anchor="middle" fill="#233c39">Arqueplàstids</text><text x="232" y="533" font-size="10" text-anchor="middle" fill="#526d64">Algues verdes i vermelles,</text><text x="232" y="546" font-size="10" text-anchor="middle" fill="#526d64">glaucòfits i plantes</text></svg>
+      <p><small><span style="color:#52756b">●</span> Nucli · <span style="color:#9e684c">●</span> Mitocondri · <span style="color:#327f76">●</span> Plastidi</small></p>
+      <p><small>Esquema conceptual de les dues grans endosimbiosis. No representa una escala temporal ni pressuposa l’ordre d’aparició del nucli, el citoesquelet i els mitocondris.</small></p>
+      <h3>Què és LECA?</h3>
+      <p><em>Last Eukaryotic Common Ancestor</em> · <strong>Darrer avantpassat comú dels eucariotes.</strong></p>
+      <p>LECA representa l’avantpassat comú més recent de tots els llinatges eucariòtics actuals. Ja disposava de nucli, mitocondris, citoesquelet i un sistema complex de membranes internes.</p>
+      <svg class="bgca-visor-luca-tree" viewBox="0 0 340 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arbre filogenètic de LUCA a LECA amb fletxa endosimbiòtica des dels bacteris cap al llinatge eucariòtic abans de LECA">
+<defs><marker id="endo-arrow" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7Z" fill="#ad7657"/></marker></defs>
+<g fill="none" stroke="#52756b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M170 278 V243 L60 170 V35"/><path d="M170 243 L275 165 V35"/><path d="M275 165 L195 120 V35"/></g>
+<path d="M60 155 C102 155 150 178 234 142" stroke="#ad7657" stroke-dasharray="5 4" stroke-width="2.2" fill="none" marker-end="url(#endo-arrow)"/>
+<circle cx="170" cy="243" r="5.5" fill="#365e54"/><circle cx="195" cy="86" r="5.5" fill="#365e54"/>
+<g font-size="12" fill="#233c39"><text x="60" y="23" text-anchor="middle" font-weight="bold">Bacteris</text><text x="195" y="23" text-anchor="middle" font-weight="bold">Eucariotes</text><text x="275" y="23" text-anchor="middle" font-weight="bold">Arqueus</text><text x="157" y="240" text-anchor="end" font-weight="bold">LUCA</text><text x="182" y="89" text-anchor="end" font-weight="bold">LECA</text><text x="137" y="123" font-size="11" text-anchor="middle" fill="#79513c" font-weight="bold">Endosimbiosi</text><text x="137" y="137" font-size="10" text-anchor="middle" fill="#79513c">Origen dels mitocondris</text><text x="170" y="298" text-anchor="middle" font-size="11" fill="#526d64">Evolució anterior a LUCA</text></g></svg>
+      <p><small>La línia contínua representa el parentiu evolutiu principal. La fletxa discontínua representa la contribució endosimbiòtica bacteriana al llinatge ancestral dels eucariotes.</small></p>
+      <p><strong>De la mateixa manera que LUCA no va ser necessàriament el primer ésser viu, LECA tampoc no va ser necessàriament el primer eucariota.</strong></p>
+      <p><strong>Com ho sabem?</strong> Tant els mitocondris com els cloroplasts conserven ADN propi i ribosomes d’origen bacterià. Les comparacions moleculars permeten relacionar els mitocondris amb els alfaproteobacteris i els cloroplasts amb els cianobacteris.</p>
+      <p>Molts gens relacionats amb el funcionament de les cèl·lules eucariotes tenen homòlegs en els arqueus Asgard.</p>
+      <p>El registre fòssil aporta evidències de l’existència d’eucariotes fa aproximadament 1.800–1.600 Ma, encara que la interpretació dels fòssils més antics presenta dificultats.</p>
+      <p><strong>Per què és important?</strong> L’evolució d’una organització cel·lular complexa va obrir noves possibilitats evolutives. Les endosimbiosis exemplifiquen com la integració de llinatges diferents pot originar noves formes d’organització biològica.</p>
+      <p><strong>Què encara no sabem?</strong> Es desconeix l’ordre exacte en què varen aparèixer les diferents característiques eucariòtiques. Alguns estudis suggereixen que una part important de la complexitat cel·lular podria haver evolucionat abans de la incorporació dels mitocondris.</p>
+      <h3>Una transició evolutiva excepcional</h3>
+      <p>Durant una gran part de la història de la Terra, la vida va estar constituïda exclusivament per organismes procariotes.</p>
+      <p>Tots els eucariotes actuals comparteixen un origen comú. Això suggereix que l’eucariogènesi podria haver constituït un dels grans colls d’ampolla de l’evolució biològica.</p>
+      <p>Encara no sabem fins a quin punt aquesta transició va dependre de coincidències evolutives poc probables o de l’establiment de condicions ambientals favorables.</p>
+      <p><strong>Si la història de la vida tornàs a començar, apareixerien necessàriament els eucariotes?</strong></p>
+      <p><strong>L’origen endosimbiòtic dels mitocondris i els cloroplasts està ben establert. La seqüència concreta d’esdeveniments que va originar la cèl·lula eucariota continua essent objecte d’investigació.</strong></p>
+      <p><strong>Fonts científiques:</strong> <a href="https://www.nature.com/articles/s41586-024-07677-6" target="_blank" rel="noopener noreferrer">Nature (2024) · The emerging view on the origin and early evolution of eukaryotic cells</a> · <a href="https://www.nature.com/articles/s41586-023-06186-2" target="_blank" rel="noopener noreferrer">Nature (2023) · Inference and reconstruction of the heimdallarchaeial ancestry of eukaryotes</a> · <a href="https://www.nature.com/articles/s41586-025-09808-z" target="_blank" rel="noopener noreferrer">Nature (2026) · Dated gene duplications elucidate the evolutionary assembly of eukaryotes</a>.</p>
     </div>
     <div data-visor-entry="oceans" hidden>
       <p class="visor-date">HADEÀ · 4.400–4.300 Ma (datació orientativa)</p>
