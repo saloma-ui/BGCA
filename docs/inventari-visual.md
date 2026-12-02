@@ -156,7 +156,7 @@ Les figures noves s'afegeixen automàticament al registre i inicialment queden p
 
 El sistema registra les figures noves, però no n'infereix l'autoria ni la llicència.
 
-**Fitxers actuals:** 122 · **Incorporacions:** 23 · **Pendents de verificar:** 23.
+**Fitxers actuals:** 125 · **Incorporacions:** 26 · **Pendents de verificar:** 26.
 
 | Fitxer | Tipus | Origen | Autor | Llicència | Escala / observacions | Estat |
 |:--|:--|:--|:--|:--|:--|:--|
@@ -179,7 +179,10 @@ El sistema registra les figures noves, però no n'infereix l'autoria ni la llic�
 | [05.webp](https://github.com/saloma-ui/BGCA/blob/main/docs/activitats/ud3/introduccio/figures/05.webp) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [06.webp](https://github.com/saloma-ui/BGCA/blob/main/docs/activitats/ud3/introduccio/figures/06.webp) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [Història de la Terra (1).svg](https://github.com/saloma-ui/BGCA/blob/main/docs/activitats/ud3/temps_geologic/figures/Hist%C3%B2ria%20de%20la%20Terra%20%281%29.svg) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f02-formacio.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article01/figures/f02-formacio.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [f02-formacio.svg](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article01/figures/f02-formacio.svg) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f04-materia-organica-dresser.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article01/figures/f04-materia-organica-dresser.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f05-datacio-dresser.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article01/figures/f05-datacio-dresser.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [f05-datacio.svg](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article01/figures/f05-datacio.svg) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [Biodiversitat de les Illes Balears.png](https://github.com/saloma-ui/BGCA/blob/main/docs/material/ud3/figures/Biodiversitat%20de%20les%20Illes%20Balears.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [Evidències de l’oxigenació terrestre.png](https://github.com/saloma-ui/BGCA/blob/main/docs/material/ud3/figures/Evide%CC%80ncies%20de%20l%E2%80%99oxigenacio%CC%81%20terrestre.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
