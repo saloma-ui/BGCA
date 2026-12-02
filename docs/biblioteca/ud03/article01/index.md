@@ -21,9 +21,9 @@ Aquestes estructures es coneixen com a **estromatòlits**.
 
 Quan els microorganismes desapareixen, l’estructura mineral pot conservar-se. Així, una comunitat formada per organismes microscòpics pot deixar una empremta visible durant milions d’anys.
 
-<figure markdown="span">
-  ![Secció d'un estromatòlit i ampliació del tapís microbià, amb una seqüència de creixement](figures/f02-formacio.svg)
-  <figcaption><strong>Figura 2.</strong> Model de formació d’un estromatòlit d’origen microbià. El tapís reté grans de sediment i pot afavorir la precipitació de carbonat de calci. El creixement continu a la superfície genera noves capes. Esquema didàctic, no a escala; no és una micrografia.</figcaption>
+<figure>
+  <img src="figures/f02-formacio.png" alt="Il·lustració científica de la formació d'un estromatòlit: secció general, ampliació del tapís microbià i seqüència de creixement" loading="lazy" onerror="this.onerror=null;this.src='figures/f02-formacio.svg';">
+  <figcaption><strong>Figura 2.</strong> Model de formació d’un estromatòlit d’origen microbià. El tapís reté grans de sediment i pot afavorir la precipitació de carbonat de calci. El creixement continu a la superfície genera noves capes. Il·lustració didàctica, no a escala; no és una micrografia.</figcaption>
 </figure>
 
 ## Les empremtes d’una biosfera desapareguda
@@ -68,9 +68,14 @@ Quan examinaren les mostres amb microscopis d’alta resolució i tècniques d�
 
 Part d’aquesta matèria orgànica presentava formes allargades i filamentoses, semblants a les restes que poden deixar els tapissos microbians actuals.
 
-**Figura 4 · Micrografies originals.** [Obre la figura 4 de Baumgartner et al. (2019), pàgina 6 del manuscrit accessible gratuïtament](https://discovery.ucl.ac.uk/10087275/1/Baumgartner%20et%20al%202019%20accepted.pdf#page=6). Les imatges de microscopi electrònic mostren filaments i fragments de matèria orgànica (OM) associats amb la pirita (Py). Les barres d’escala originals indiquen la mida de les estructures. Les imatges es consulten a la font, no es reprodueixen aquí.
+Les micrografies següents procedeixen d’un estudi posterior del mateix equip, publicat el 2024, que reforça els resultats de la investigació de 2019.
 
-La presència de matèria orgànica era una dada important, però no definitiva: també existeixen processos no biològics capaços de produir substàncies orgàniques.
+<figure>
+  <img src="figures/f04-materia-organica-dresser.png" alt="Micrografies electròniques originals de les estructures orgàniques filamentoses associades a la pirita de Dresser; panells a i b" loading="lazy" onerror="this.hidden=true;this.onerror=null;">
+  <figcaption><strong>Figura 4.</strong> Micrografies electròniques de matèria orgànica preservada dins la pirita dels estromatòlits de Dresser, de fa aproximadament 3.480 milions d’anys. Les estructures filamentoses recorden les substàncies que produeixen els microorganismes dels tapissos microbians actuals. OM: matèria orgànica; Py: pirita; Qtz: quars. Font: <a href="https://doi.org/10.1111/gbi.12610">Baumgartner et al. (2024), Geobiology, 22, e12610, figura 10a–b</a>. Selecció dels panells originals sense modificar les escales ni les anotacions. Llicència <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>; exclosa de la llicència general del web.</figcaption>
+</figure>
+
+La presència de matèria orgànica era una dada important, però no definitiva: també existeixen processos no biològics capaços de produir substàncies orgàniques. Fins i tot s’han obtingut experimentalment estructures semblants a alguns d’aquests filaments sense intervenció d’éssers vius.
 
 Els investigadors havien de considerar, a més, una altra possibilitat. La matèria orgànica podria haver penetrat dins la roca molt de temps després de la seva formació.
 
@@ -96,9 +101,9 @@ Aquest cristall havia d’existir abans de quedar incorporat al sediment. Per ta
 
 A escala regional, la formació de Dresser es troba entre roques volcàniques de fa aproximadament 3.490 milions d’anys i roques volcàniques de fa uns 3.470 milions d’anys. Combinant aquestes relacions estratigràfiques amb la datació del zircó, els investigadors poden situar la formació dels sediments fossilífers al voltant de fa 3.480 milions d’anys.
 
-<figure markdown="span">
-  ![Esquema estratigràfic regional de Dresser, amb el nivell de tuf datat i les roques volcàniques superior i inferior](figures/f05-datacio.svg)
-  <figcaption><strong>Figura 5.</strong> Relacions estratigràfiques regionals simplificades de Dresser. La data del zircó acota l’edat màxima de deposició del nivell mostrejat, no la data exacta de tots els estromatòlits de la formació. Ma = milions d’anys abans del present. Esquema didàctic basat en Van Kranendonk et al. (2008) i en la síntesi geològica regional de 2021 citada al final. No a escala.</figcaption>
+<figure>
+  <img src="figures/f05-datacio-dresser.png" alt="Columna estratigràfica il·lustrada de Dresser, amb el nivell volcanoclàstic datat mitjançant U-Pb i els estromatòlits" loading="lazy" onerror="this.onerror=null;this.src='figures/f05-datacio.svg';">
+  <figcaption><strong>Figura 5.</strong> Columna estratigràfica simplificada de la formació de Dresser. La datació U-Pb dels zircons proporciona una edat màxima de deposició del nivell mostrejat, no una datació directa dels estromatòlits. Les relacions estratigràfiques i les altres datacions permeten situar-ne la formació fa aproximadament 3.480 milions d’anys. Il·lustració didàctica basada en Van Kranendonk et al. (2008) i Baumgartner et al. (2024), a partir d’un esquema vectorial controlat. No és una fotografia ni una columna mesurada; no està a escala i la posició dels símbols fossilífers és orientativa.</figcaption>
 </figure>
 
 Les capes dels estromatòlits varen créixer mentre s’acumulaven els sediments. Aquesta relació és la que permet atribuir una antiguitat semblant a les estructures i a l’activitat microbiana que les hauria originat.
@@ -121,6 +126,7 @@ Quan es formaren els estromatòlits de Dresser, la vida probablement ja tenia un
 - Allwood, A. C. et al. (2009). *Controls on development and diversity of Early Archean stromatolites*. PNAS, 106, 9548–9555. [Text complet](https://pmc.ncbi.nlm.nih.gov/articles/PMC2700989/).
 - Van Kranendonk, M. J. et al. (2008). *Geological setting of Earth's oldest fossils in the ca. 3.5 Ga Dresser Formation, Pilbara Craton, Western Australia*. Precambrian Research, 167, 93–124. [DOI](https://doi.org/10.1016/j.precamres.2008.07.003).
 - Baumgartner, R. J. et al. (2019). *Nano-porous pyrite and organic matter in 3.5-billion-year-old stromatolites record primordial life*. Geology, 47, 1039–1043. [DOI](https://doi.org/10.1130/G46365.1) · [Manuscrit accessible](https://discovery.ucl.ac.uk/id/eprint/10087275/).
+- Baumgartner, R. J. et al. (2024). *Pyritic stromatolites from the Paleoarchean Dresser Formation, Pilbara Craton: Resolving biogenicity and hydrothermally influenced ecosystem dynamics*. Geobiology, 22, e12610. [DOI i article en accés obert](https://doi.org/10.1111/gbi.12610).
 - *The role of magmatic fluids in the ~3.48 Ga Dresser Caldera, Pilbara Craton: New insights from the geochemical investigation of hydrothermal alteration* (2021). Precambrian Research. [Fitxa de la publicació](https://www.sciencedirect.com/science/article/pii/S0301926821002278).
 
 *Article de divulgació elaborat amb finalitat didàctica a partir de publicacions científiques originals. Les fotografies de tercers conserven les seves llicències respectives; els esquemes didàctics no representen mostres reals.*
