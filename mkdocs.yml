@@ -48,7 +48,9 @@ nav:
       - UD02 · Una Terra dinàmica: activitats/ud2/index.md
       - UD03 · Història de la vida i de la biodiversitat: activitats/ud3/index.md
       - UD04 · Microorganismes, salut i malaltia: activitats/ud4/index.md
-  - Biblioteca científica: biblioteca/index.md
+  - Biblioteca científica:
+      - biblioteca/index.md
+      - Article 01 · Com sabem que hi havia vida fa 3.500 milions d’anys?: biblioteca/ud03/article01/index.md
   - Informació del curs:
       - programacio/index.md
       - Programació: programacio/programacio_didactica_BGCA_1r_batx_2026-2027_v10.md

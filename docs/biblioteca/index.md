@@ -8,6 +8,6 @@ Un mateix text podrà ser útil en diferents activitats i no haurà d'estar vinc
 
 ## Lectures
 
-**Encara no hi ha textos publicats en aquest apartat.**
+### Història de la vida i biodiversitat
 
-A mesura que incorporem lectures, les enllaçarem des d'aquest índex amb informació sobre la font i, quan correspongui, sobre les adaptacions o traduccions.
+- [Article 01 · Com sabem que hi havia vida fa 3.500 milions d’anys?](ud03/article01/index.md) — Els estromatòlits de Pilbara, les evidències de vida microbiana i la datació dels sediments. Text divulgatiu original a partir d’investigacions científiques.
