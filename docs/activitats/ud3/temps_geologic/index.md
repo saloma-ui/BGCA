@@ -560,7 +560,7 @@ hide:
 
 <link rel="stylesheet" href="../../../visor_svg.css?v=4">
 
-<script src="../../../visor_svg.js?v=4"></script>
+<script src="../../../visor_svg.js?v=5"></script>
 
 [Obre el vectorial original](figures/Hist%C3%B2ria%20de%20la%20Terra%20%281%29.svg)
 
