@@ -11,3 +11,4 @@ Un mateix text podrà ser útil en diferents activitats i no haurà d'estar vinc
 ### Història de la vida i biodiversitat
 
 - [Article 01 · Com sabem que hi havia vida fa 3.500 milions d’anys?](ud03/article01/index.md) — Els estromatòlits de Pilbara, les evidències de vida microbiana i la datació dels sediments. Text divulgatiu original a partir d’investigacions científiques.
+- [Article 02 · Com sabem quan es va oxigenar l'atmosfera terrestre?](ud03/article02/index.md) — Les formacions de ferro bandejat, les anomalies isotòpiques del sofre i les conseqüències evolutives de l'oxigenació. **En preparació.**

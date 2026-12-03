@@ -24,7 +24,7 @@ No és necessari cercar informació addicional a Internet: disposes del text i d
 | Article | Lectura a la Biblioteca científica | Feina que has de fer |
 |---|---|---|
 | 01 · Evidències de vida antiga | [Com sabem que hi havia vida fa 3.500 milions d'anys?](https://saloma-ui.github.io/BGCA/biblioteca/ud03/article01/) | [Fitxa de l'article 01](article01.md) |
-| 02 | Pendent | Pendent |
+| 02 · L'oxigenació de l'atmosfera | [Com sabem quan es va oxigenar l'atmosfera terrestre?](https://saloma-ui.github.io/BGCA/biblioteca/ud03/article02/) · En preparació | [Fitxa de l'article 02](article02.md) |
 | 03 | Pendent | Pendent |
 | 04 | Pendent | Pendent |
 | 05 | Pendent | Pendent |
