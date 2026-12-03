@@ -33,10 +33,15 @@ function init(root){
  hotspots.forEach(b=>b.addEventListener('click',()=>{if(!panel)return;stopVideo();activeHotspot=b;panel.querySelectorAll('[data-visor-entry]').forEach(entry=>entry.hidden=entry.dataset.visorEntry!==b.dataset.visorHotspot);panel.hidden=false;panel.scrollTop=0;panel.querySelector('[data-visor-close]').focus({preventScroll:true});}));
  if(panel){panel.querySelector('[data-visor-close]').addEventListener('click',closeInfo);panel.addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();closeInfo();}});}
 
+ // Marge virtual en píxels de pantalla: no altera les dimensions ni les coordenades de l’SVG.
  function clamp(){const W=stage.clientWidth,H=stage.clientHeight,iw=w*z,ih=h*z;
- x=iw<=W?(W-iw)/2:Math.min(0,Math.max(W-iw,x));y=ih<=H?(H-ih)/2:Math.min(0,Math.max(H-ih,y));}
+ const mx=Math.min(W*.25,480),my=Math.min(H*.25,240);
+ const cx=(W-iw)/2,cy=(H-ih)/2;
+ const minX=iw<=W?cx-mx:W-iw-mx,maxX=iw<=W?cx+mx:mx;
+ const minY=ih<=H?cy-my:H-ih-my,maxY=ih<=H?cy+my:my;
+ x=Math.min(maxX,Math.max(minX,x));y=Math.min(maxY,Math.max(minY,y));}
  function render(){if(!w||!h)return;clamp();img.style.width=w+'px';img.style.height=h+'px';img.style.transform='translate('+x+'px,'+y+'px) scale('+z+')';hotspots.forEach(b=>{const [l,t,bw,bh]=b.dataset.bounds.split(',').map(Number);Object.assign(b.style,{left:(x+l*w*z)+'px',top:(y+t*h*z)+'px',width:(bw*w*z)+'px',height:(bh*h*z)+'px'});});videos.forEach(b=>{const [l,t,bw,bh]=b.dataset.bounds.split(',').map(Number);Object.assign(b.style,{left:(b.dataset.visorSide==='left'?x+l*w*z-56:x+(l+bw)*w*z+30)+'px',top:(y+(t+bh/2)*h*z-10)+'px'});});label.textContent=Math.round(z/base*100)+' %';if(controls.in)controls.in.disabled=z>=base*16;if(controls.out)controls.out.disabled=z<=base;}
- function fit(){if(!img.naturalWidth||!img.naturalHeight||!stage.clientWidth||!stage.clientHeight)return;w=img.naturalWidth;h=img.naturalHeight;base=Math.min(stage.clientWidth/w,stage.clientHeight/h);z=base;x=0;y=0;render();}
+ function fit(){if(!img.naturalWidth||!img.naturalHeight||!stage.clientWidth||!stage.clientHeight)return;w=img.naturalWidth;h=img.naturalHeight;base=Math.min(stage.clientWidth/w,stage.clientHeight/h);z=base;x=(stage.clientWidth-w*z)/2;y=(stage.clientHeight-h*z)/2;render();}
  function zoom(f,px=stage.clientWidth/2,py=stage.clientHeight/2){if(!w)return;const next=Math.max(base,Math.min(base*16,z*f));x=px-(px-x)*next/z;y=py-(py-y)*next/z;z=next;render();}
  if(controls.in)controls.in.onclick=()=>zoom(1.35);if(controls.out)controls.out.onclick=()=>zoom(1/1.35);controls.fit.onclick=fit;
  controls.full.hidden=!root.requestFullscreen;controls.full.onclick=()=>{if(document.fullscreenElement===root)document.exitFullscreen().catch(()=>{});else root.requestFullscreen().catch(()=>{});};
