@@ -156,7 +156,7 @@ Les figures noves s'afegeixen automàticament al registre i inicialment queden p
 
 El sistema registra les figures noves, però no n'infereix l'autoria ni la llicència.
 
-**Fitxers actuals:** 126 · **Incorporacions:** 27 · **Pendents de verificar:** 27.
+**Fitxers actuals:** 132 · **Incorporacions:** 33 · **Pendents de verificar:** 33.
 
 | Fitxer | Tipus | Origen | Autor | Llicència | Escala / observacions | Estat |
 |:--|:--|:--|:--|:--|:--|:--|
@@ -185,6 +185,12 @@ El sistema registra les figures noves, però no n'infereix l'autoria ni la llic�
 | [f04-materia-organica-dresser.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article01/figures/f04-materia-organica-dresser.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [f05-datacio-dresser.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article01/figures/f05-datacio-dresser.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [f05-datacio.svg](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article01/figures/f05-datacio.svg) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f01a-ferro-bandejat-hamersley.webp](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article02/figures/f01a-ferro-bandejat-hamersley.webp) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f01b-oxidacio-ferro.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article02/figures/f01b-oxidacio-ferro.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f02-abundancies-isotopiques.svg](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article02/figures/f02-abundancies-isotopiques.svg) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f03-fraccionament-anomalia.svg](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article02/figures/f03-fraccionament-anomalia.svg) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f04-generacio-conservacio-smif.svg](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article02/figures/f04-generacio-conservacio-smif.svg) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f05-luo-et-al-2016-fig2.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article02/figures/f05-luo-et-al-2016-fig2.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [Biodiversitat de les Illes Balears.png](https://github.com/saloma-ui/BGCA/blob/main/docs/material/ud3/figures/Biodiversitat%20de%20les%20Illes%20Balears.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [Evidències de l’oxigenació terrestre.png](https://github.com/saloma-ui/BGCA/blob/main/docs/material/ud3/figures/Evide%CC%80ncies%20de%20l%E2%80%99oxigenacio%CC%81%20terrestre.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 <!-- FIGURES_AUTO_FI -->
