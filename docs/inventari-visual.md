@@ -156,7 +156,7 @@ Les figures noves s'afegeixen automàticament al registre i inicialment queden p
 
 El sistema registra les figures noves, però no n'infereix l'autoria ni la llicència.
 
-**Fitxers actuals:** 133 · **Incorporacions:** 34 · **Pendents de verificar:** 34.
+**Fitxers actuals:** 137 · **Incorporacions:** 38 · **Pendents de verificar:** 38.
 
 | Fitxer | Tipus | Origen | Autor | Llicència | Escala / observacions | Estat |
 |:--|:--|:--|:--|:--|:--|:--|
@@ -192,6 +192,10 @@ El sistema registra les figures noves, però no n'infereix l'autoria ni la llic�
 | [f04-generacio-conservacio-smif.svg](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article02/figures/f04-generacio-conservacio-smif.svg) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [f05-eba2-delta33s.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article02/figures/f05-eba2-delta33s.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [f05-luo-et-al-2016-fig2.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article02/figures/f05-luo-et-al-2016-fig2.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f01-endosimbiosi-mitocondrial.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article03/figures/f01-endosimbiosi-mitocondrial.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f02-organitzacio-genetica-burger.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article03/figures/f02-organitzacio-genetica-burger.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f03-duplicacions-geniques-kay.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article03/figures/f03-duplicacions-geniques-kay.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f04-cronologia-complexitat-eucariota.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article03/figures/f04-cronologia-complexitat-eucariota.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [Biodiversitat de les Illes Balears.png](https://github.com/saloma-ui/BGCA/blob/main/docs/material/ud3/figures/Biodiversitat%20de%20les%20Illes%20Balears.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [Evidències de l’oxigenació terrestre.png](https://github.com/saloma-ui/BGCA/blob/main/docs/material/ud3/figures/Evide%CC%80ncies%20de%20l%E2%80%99oxigenacio%CC%81%20terrestre.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 <!-- FIGURES_AUTO_FI -->
