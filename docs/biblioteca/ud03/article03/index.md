@@ -5,7 +5,7 @@
 **UD03 · Història de la vida i biodiversitat | Article 03**
 
 !!! note "Material en preparació"
-    Versió v04.1. Pendent de completar la incorporació de les figures, la fitxa de treball i l'auditoria didàctica.
+    Versió v04.1. Figures i fitxa de treball incorporades. Pendent de l'auditoria didàctica del conjunt i de la validació final.
 
 Si poguessis seguir el rastre de l'ADN d'una de les teves cèl·lules, no el trobaries tot dins el nucli. Els mitocondris, els orgànuls on té lloc gran part de la respiració cel·lular aeròbia, també contenen ADN propi.
 
