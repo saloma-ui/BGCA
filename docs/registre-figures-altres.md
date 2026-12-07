@@ -24,5 +24,6 @@ Les fonts i els drets de les figures noves requereixen una revisió individual.
 | [f02-abundancies-isotopiques.svg](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article02/figures/f02-abundancies-isotopiques.svg) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [f03-fraccionament-anomalia.svg](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article02/figures/f03-fraccionament-anomalia.svg) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [f04-generacio-conservacio-smif.svg](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article02/figures/f04-generacio-conservacio-smif.svg) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f05-eba2-delta33s.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article02/figures/f05-eba2-delta33s.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [f05-luo-et-al-2016-fig2.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article02/figures/f05-luo-et-al-2016-fig2.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 <!-- FIGURES_AUTO_FI -->
