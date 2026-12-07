@@ -5,42 +5,40 @@
 [Torna a les instruccions generals de l'activitat](index.md)
 
 !!! note "Material en preparació"
-    La fitxa encara està pendent de l'auditoria global de l'article.
+    Fitxa revisada individualment. Pendent de l'auditoria global de la col·lecció.
 
 ## 1. Lectura
 
-Llegeix l'article [**Com sabem quan es va oxigenar l'atmosfera terrestre?**](https://saloma-ui.github.io/BGCA/biblioteca/ud03/article02/) de la Biblioteca científica. Observa les figures i llegeix-ne els peus.
+Llegeix l'article [**Com sabem quan es va oxigenar l'atmosfera terrestre?**](https://saloma-ui.github.io/BGCA/biblioteca/ud03/article02/) de la Biblioteca científica. Observa les quatre figures principals i els seus peus. Els dos apartats desplegables són d'ampliació voluntària: no els necessites per resoldre les preguntes.
 
 ## 2. Preguntes per preparar la investigació
 
-Respon les preguntes amb les teves pròpies paraules. Utilitza el text, les dades i les figures per justificar les respostes. Aquestes anotacions t'ajudaran a preparar l'exposició oral.
+Respon amb les teves pròpies paraules i justifica les explicacions a partir del text i de les figures. Les respostes seran la base de la teva exposició oral.
 
-**1.** Explica, amb l'ajuda de la figura 1, per què l'aparició de la fotosíntesi oxigènica no va comportar necessàriament l'acumulació immediata d'oxigen a l'atmosfera.
+**1.** A partir de la figura 1, explica per què els microorganismes podien produir oxigen sense que aquest s'acumulàs immediatament a l'atmosfera.
 
-**2.** Amb l'ajuda de les figures 2 i 3, explica què significa una anomalia isotòpica positiva de Δ³³S i com pot aparèixer a partir del SO₂ volcànic sense que es formin nous isòtops.
+**2.** Com pot l'acció de la radiació ultraviolada sobre el SO₂ modificar les proporcions isotòpiques i generar una anomalia? Explica-ho sense fer càlculs ni suposar que es formen nous isòtops.
 
-**3.** Utilitza la figura 4 per explicar per què les anomalies isotòpiques del sofre es podien conservar en els sediments en una atmosfera molt pobra en oxigen i per què l'oxigenació en dificulta la conservació.
+**3.** Amb l'ajuda de la figura 3, compara el destí del sofre volcànic en una atmosfera molt pobra en oxigen i en una d'oxigenada. Per què és més difícil conservar les anomalies en el segon cas?
 
-**4.** Compara els valors de Δ³³S dels nivells inferiors i superiors estudiats per Luo i els seus col·laboradors (figura 5). Què permet inferir aquest canvi? Què aporta l'estudi de Poulton de 2021 a aquesta interpretació?
+**4.** A la figura 4, localitza un valor aproximat de Δ³³S als nivells antics i un altre als moderns. Quin canvi observes? Quina interpretació atmosfèrica permet fer? Amb l'ajuda del text, situa aproximadament aquesta transició en el temps.
 
-**5.** Imagina que trobam formacions de ferro bandejat en roques de la mateixa antiguitat que uns sediments amb anomalies S-MIF. Són contradictòries aquestes dues observacions? Justifica la resposta tenint en compte què indica cada evidència i els seus límits.
+**5.** Imagina que trobam formacions de ferro bandejat en roques de la mateixa antiguitat que uns sediments amb anomalies del sofre. Són contradictòries aquestes dues observacions? Justifica la resposta tenint en compte què indica cada evidència i els seus límits.
 
-**6.** Utilitza un exemple de l'article per explicar com l'oxigenació, provocada per l'activitat dels microorganismes, va modificar les condicions en què evolucionaven els organismes.
-
-<!-- Reincorporar la referència a la figura 6 quan estigui validada. -->
+**6.** Explica, amb un exemple de l'article, com una transformació del medi produïda pels éssers vius pot condicionar la seva evolució posterior.
 
 ## 3. Prepara la presentació
 
-Organitza les respostes en una exposició de quatre minuts, amb quatre diapositives. No és necessari incloure-hi totes les respostes per escrit: selecciona les idees que els companys necessiten per comprendre el descobriment.
+Organitza una exposició d'aproximadament quatre minuts. No cal explicar cadascuna de les preguntes per separat: selecciona les idees que necessitaran els companys per comprendre la investigació.
 
-| Diapositiva | Contingut | Preguntes de referència | Figures que et poden ajudar | Temps orientatiu |
+| Diapositiva | Contingut | Preguntes | Figures de suport | Temps orientatiu |
 |---|---|---|---|---:|
-| 1 | Producció d'oxigen i transformació dels oceans | 1 | 1 | 50 s |
-| 2 | Per què el sofre permet investigar l'atmosfera | 2 i 3 | 3 i 4 | 1 min 15 s |
-| 3 | Què ens mostren les roques i quins són els límits de les evidències? | 4 i 5 | 1 i 5 | 1 min 10 s |
-| 4 | La biosfera transforma el seu propi medi | 6 | — | 45 s |
+| 1 | Un gas que transforma els oceans | 1 | 1 | 50 s |
+| 2 | Una empremta de l'atmosfera antiga | 2 i 3 | 3 | 60 s |
+| 3 | Què ens mostren les roques, quan va passar i quins són els límits de les evidències? | 4 i 5 | 1 i 4 | 75 s |
+| 4 | La vida transforma les condicions en què evoluciona | 6 | — | 55 s |
 | | | | **Total** | **4 min** |
 
 Segueix les [instruccions generals de la presentació](index.md#4-prepara-la-presentacio).
 
-En acabar l'exposició, els companys haurien de poder distingir la producció local d'oxigen de la seva acumulació a l'atmosfera, comprendre com s'ha reconstruït l'oxigenació a partir de les roques i explicar per què aquesta transformació va tenir conseqüències evolutives. No és necessari que retinguin els percentatges isotòpics ni el significat matemàtic de Δ³³S.
+En acabar, els companys han de poder distingir producció i acumulació d'oxigen, comprendre per què les roques aporten evidències de l'oxigenació atmosfèrica i explicar una conseqüència evolutiva. No cal memoritzar abundàncies isotòpiques, fórmules, dates exactes ni el significat matemàtic de Δ³³S.
