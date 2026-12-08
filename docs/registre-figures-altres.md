@@ -33,4 +33,8 @@ Les fonts i els drets de les figures noves requereixen una revisió individual.
 | [f01.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article04/figures/f01.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [f02.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article04/figures/f02.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [f03.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article04/figures/f03.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f01-qingjiang.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article05/figures/f01-qingjiang.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f02-traces-fossils.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article05/figures/f02-traces-fossils.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f03-dos-processos.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article05/figures/f03-dos-processos.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f04-transformacio-fons-marins.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article05/figures/f04-transformacio-fons-marins.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 <!-- FIGURES_AUTO_FI -->

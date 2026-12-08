@@ -156,7 +156,7 @@ Les figures noves s'afegeixen automàticament al registre i inicialment queden p
 
 El sistema registra les figures noves, però no n'infereix l'autoria ni la llicència.
 
-**Fitxers actuals:** 140 · **Incorporacions:** 41 · **Pendents de verificar:** 41.
+**Fitxers actuals:** 144 · **Incorporacions:** 45 · **Pendents de verificar:** 45.
 
 | Fitxer | Tipus | Origen | Autor | Llicència | Escala / observacions | Estat |
 |:--|:--|:--|:--|:--|:--|:--|
@@ -199,6 +199,10 @@ El sistema registra les figures noves, però no n'infereix l'autoria ni la llic�
 | [f01.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article04/figures/f01.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [f02.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article04/figures/f02.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [f03.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article04/figures/f03.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f01-qingjiang.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article05/figures/f01-qingjiang.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f02-traces-fossils.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article05/figures/f02-traces-fossils.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f03-dos-processos.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article05/figures/f03-dos-processos.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f04-transformacio-fons-marins.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article05/figures/f04-transformacio-fons-marins.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [Biodiversitat de les Illes Balears.png](https://github.com/saloma-ui/BGCA/blob/main/docs/material/ud3/figures/Biodiversitat%20de%20les%20Illes%20Balears.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [Evidències de l’oxigenació terrestre.png](https://github.com/saloma-ui/BGCA/blob/main/docs/material/ud3/figures/Evide%CC%80ncies%20de%20l%E2%80%99oxigenacio%CC%81%20terrestre.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 <!-- FIGURES_AUTO_FI -->
