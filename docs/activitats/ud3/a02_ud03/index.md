@@ -26,7 +26,7 @@ No és necessari cercar informació addicional a Internet: disposes del text i d
 | 01 · Evidències de vida antiga | [Com sabem que hi havia vida fa 3.500 milions d'anys?](https://saloma-ui.github.io/BGCA/biblioteca/ud03/article01/) | [Fitxa de l'article 01](article01.md) |
 | 02 · L'oxigenació de l'atmosfera | [Com sabem quan es va oxigenar l'atmosfera terrestre?](https://saloma-ui.github.io/BGCA/biblioteca/ud03/article02/) | [Fitxa de l'article 02](article02.md) |
 | 03 · L'origen dels eucariotes | [Com es va originar la cèl·lula eucariota?](https://saloma-ui.github.io/BGCA/biblioteca/ud03/article03/) | [Fitxa de l'article 03](article03.md) |
-| 04 | Pendent | Pendent |
+| 04 · L'origen de la pluricel·lularitat | [De viure tot sol a viure en comunitat](https://saloma-ui.github.io/BGCA/biblioteca/ud03/article04/) | [Fitxa de l'article 04](article04.md) |
 | 05 · L'explosió cambriana | [Quan els animals varen transformar els oceans](https://saloma-ui.github.io/BGCA/biblioteca/ud03/article05/) | [Fitxa de l'article 05](article05.md) |
 | 06 | Pendent | Pendent |
 | 07 | Pendent | Pendent |
