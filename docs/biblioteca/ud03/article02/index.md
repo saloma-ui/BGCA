@@ -4,9 +4,6 @@
 
 **UD03 · Història de la vida i biodiversitat | Article 02**
 
-!!! note "Material en preparació"
-    Article revisat individualment. Pendent de l'auditoria global de la col·lecció.
-
 Cada vegada que respires, utilitzes un gas que durant bona part de la història de la Terra era molt escàs a l'atmosfera i hauria estat tòxic per a molts dels microorganismes que hi vivien. Avui, en canvi, en depenem per viure.
 
 L'oxigen atmosfèric és, en gran part, el resultat de l'activitat dels éssers vius. Però com podem saber quan es va començar a acumular, si no conservam mostres d'aire d'aquella època? La resposta es troba en unes roques molt antigues.
