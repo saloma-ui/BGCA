@@ -4,9 +4,6 @@
 
 [Torna a les instruccions generals de l'activitat](index.md)
 
-!!! note "Material en preparació"
-    Fitxa revisada individualment. Pendent de l'auditoria global de la col·lecció.
-
 ## 1. Lectura
 
 Llegeix l'article [**Com sabem quan es va oxigenar l'atmosfera terrestre?**](https://saloma-ui.github.io/BGCA/biblioteca/ud03/article02/) de la Biblioteca científica. Observa les quatre figures principals i els seus peus. Els dos apartats desplegables són d'ampliació voluntària: no els necessites per resoldre les preguntes.
