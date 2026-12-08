@@ -4,9 +4,6 @@
 
 **UD03 · Història de la vida i biodiversitat | Article 04**
 
-!!! note "Material en preparació"
-    Versió v07. Figures pendents de càrrega i auditoria global pendent.
-
 ## Les empremtes d'una nova manera de viure
 
 En algunes roques de fa uns 558 milions d'anys es conserven les empremtes d'uns organismes que habitaven els fons marins. Un dels més característics, *Dickinsonia*, presentava un cos aplanat, de contorn ovalat, amb una sèrie d'estructures repetides. Alguns exemplars superaven el metre de longitud.
