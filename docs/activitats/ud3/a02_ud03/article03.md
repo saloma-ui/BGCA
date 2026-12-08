@@ -4,9 +4,6 @@
 
 [Torna a les instruccions generals de l'activitat](index.md)
 
-!!! note "Material en preparació"
-    Fitxa validada individualment. Pendent de l'auditoria global de la col·lecció.
-
 ## 1. Lectura
 
 Llegeix l'article [**Com es va originar la cèl·lula eucariota?**](https://saloma-ui.github.io/BGCA/biblioteca/ud03/article03/) de la Biblioteca científica. Observa les quatre figures i llegeix-ne els peus.
