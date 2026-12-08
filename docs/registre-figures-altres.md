@@ -30,4 +30,7 @@ Les fonts i els drets de les figures noves requereixen una revisió individual.
 | [f02-organitzacio-genetica-burger.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article03/figures/f02-organitzacio-genetica-burger.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [f03-duplicacions-geniques-kay.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article03/figures/f03-duplicacions-geniques-kay.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [f04-cronologia-complexitat-eucariota.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article03/figures/f04-cronologia-complexitat-eucariota.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f01.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article04/figures/f01.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f02.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article04/figures/f02.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f03.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article04/figures/f03.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 <!-- FIGURES_AUTO_FI -->
