@@ -29,7 +29,7 @@ No és necessari cercar informació addicional a Internet: disposes del text i d
 | 04 · L'origen de la pluricel·lularitat | [De viure tot sol a viure en comunitat](https://saloma-ui.github.io/BGCA/biblioteca/ud03/article04/) | [Fitxa de l'article 04](article04.md) |
 | 05 · L'explosió cambriana | [Quan els animals varen transformar els oceans](https://saloma-ui.github.io/BGCA/biblioteca/ud03/article05/) | [Fitxa de l'article 05](article05.md) |
 | 06 · La conquesta del medi terrestre | [Abans de caminar per terra](https://saloma-ui.github.io/BGCA/biblioteca/ud03/article06/) | [Fitxa de l'article 06](article06.md) |
-| 07 | Pendent | Pendent |
+| 07 · La gran extinció del Permià | [Quan els oceans es varen quedar sense alè](https://saloma-ui.github.io/BGCA/biblioteca/ud03/article07/) | [Fitxa de l'article 07](article07.md) |
 | 08 | Pendent | Pendent |
 
 <!-- Registre d'edició: completar cada fila amb el títol validat, l'enllaç real de la Biblioteca i la fitxa article02.md ... article08.md quan estiguin disponibles. No publicar enllaços a fitxers inexistents. -->
