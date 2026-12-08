@@ -4,9 +4,6 @@
 
 **UD03 · Història de la vida i biodiversitat | Article 03**
 
-!!! note "Material en preparació"
-    Versió v04.1. Figures i fitxa de treball incorporades. Pendent de l'auditoria didàctica del conjunt i de la validació final.
-
 Si poguessis seguir el rastre de l'ADN d'una de les teves cèl·lules, no el trobaries tot dins el nucli. Els mitocondris, els orgànuls on té lloc gran part de la respiració cel·lular aeròbia, també contenen ADN propi.
 
 Aquesta particularitat és l'empremta d'una associació entre organismes. Com sabem que es va produir? Podem esbrinar quan va tenir lloc i com era la cèl·lula hoste?
@@ -109,4 +106,4 @@ L'evolució no consisteix només en la diversificació dels llinatges: també po
 - Gray, M. W. (2012). *Mitochondrial Evolution*. Cold Spring Harbor Perspectives in Biology, 4(9), a011403. [Text complet](https://pmc.ncbi.nlm.nih.gov/articles/PMC3428767/).
 - NCBI RefSeq. *Homo sapiens mitochondrion, complete genome*. [NC_012920.1](https://www.ncbi.nlm.nih.gov/nuccore/NC_012920.1).
 
-*Text divulgatiu elaborat amb finalitat didàctica a partir de publicacions científiques. Versió v04.1, pendent de l'auditoria i la validació del conjunt.*
+*Text divulgatiu elaborat amb finalitat didàctica a partir de publicacions científiques.*
