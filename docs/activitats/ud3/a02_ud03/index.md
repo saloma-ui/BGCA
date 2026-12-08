@@ -27,7 +27,7 @@ No és necessari cercar informació addicional a Internet: disposes del text i d
 | 02 · L'oxigenació de l'atmosfera | [Com sabem quan es va oxigenar l'atmosfera terrestre?](https://saloma-ui.github.io/BGCA/biblioteca/ud03/article02/) | [Fitxa de l'article 02](article02.md) |
 | 03 · L'origen dels eucariotes | [Com es va originar la cèl·lula eucariota?](https://saloma-ui.github.io/BGCA/biblioteca/ud03/article03/) | [Fitxa de l'article 03](article03.md) |
 | 04 | Pendent | Pendent |
-| 05 | Pendent | Pendent |
+| 05 · L'explosió cambriana | [Quan els animals varen transformar els oceans](https://saloma-ui.github.io/BGCA/biblioteca/ud03/article05/) | [Fitxa de l'article 05](article05.md) |
 | 06 | Pendent | Pendent |
 | 07 | Pendent | Pendent |
 | 08 | Pendent | Pendent |
