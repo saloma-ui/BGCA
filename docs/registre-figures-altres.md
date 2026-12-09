@@ -44,4 +44,7 @@ Les fonts i els drets de les figures noves requereixen una revisió individual.
 | [f02-intrusions-magmatiques.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article07/figures/f02-intrusions-magmatiques.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [f03-temperatura-oxigen.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article07/figures/f03-temperatura-oxigen.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [f04-prediccio-registre-fossil.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article07/figures/f04-prediccio-registre-fossil.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f01.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article08/figures/f01.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f02.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article08/figures/f02.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f03.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article08/figures/f03.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 <!-- FIGURES_AUTO_FI -->

@@ -156,7 +156,7 @@ Les figures noves s'afegeixen automàticament al registre i inicialment queden p
 
 El sistema registra les figures noves, però no n'infereix l'autoria ni la llicència.
 
-**Fitxers actuals:** 151 · **Incorporacions:** 52 · **Pendents de verificar:** 52.
+**Fitxers actuals:** 154 · **Incorporacions:** 55 · **Pendents de verificar:** 55.
 
 | Fitxer | Tipus | Origen | Autor | Llicència | Escala / observacions | Estat |
 |:--|:--|:--|:--|:--|:--|:--|
@@ -210,6 +210,9 @@ El sistema registra les figures noves, però no n'infereix l'autoria ni la llic�
 | [f02-intrusions-magmatiques.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article07/figures/f02-intrusions-magmatiques.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [f03-temperatura-oxigen.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article07/figures/f03-temperatura-oxigen.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [f04-prediccio-registre-fossil.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article07/figures/f04-prediccio-registre-fossil.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f01.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article08/figures/f01.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f02.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article08/figures/f02.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
+| [f03.png](https://github.com/saloma-ui/BGCA/blob/main/docs/biblioteca/ud03/article08/figures/f03.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [Biodiversitat de les Illes Balears.png](https://github.com/saloma-ui/BGCA/blob/main/docs/material/ud3/figures/Biodiversitat%20de%20les%20Illes%20Balears.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 | [Evidències de l’oxigenació terrestre.png](https://github.com/saloma-ui/BGCA/blob/main/docs/material/ud3/figures/Evide%CC%80ncies%20de%20l%E2%80%99oxigenacio%CC%81%20terrestre.png) | pendent | pendent | — | pendent (sense pressuposar drets de tercers) | —; — | **Pendent de verificar** |
 <!-- FIGURES_AUTO_FI -->
