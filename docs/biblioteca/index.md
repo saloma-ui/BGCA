@@ -17,3 +17,4 @@ Un mateix text podrà ser útil en diferents activitats i no haurà d'estar vinc
 - [Article 05 · Quan els animals varen transformar els oceans](ud03/article05/index.md) — L'explosió cambriana a través dels fòssils i les empremtes de l'activitat animal.
 - [Article 06 · Abans de caminar per terra](ud03/article06/index.md) — L'origen de les extremitats amb dits i la conquesta del medi terrestre.
 - [Article 07 · Quan els oceans es varen quedar sense alè](ud03/article07/index.md) — Les evidències de la gran extinció del Permià, el vulcanisme de Sibèria i els efectes de l'escalfament i la pèrdua d'oxigen als oceans.
+- [Article 08 · Quan sobreviure no era suficient](ud03/article08/index.md) — Els mamífers i les noves possibilitats evolutives després de l'extinció del Cretaci.
