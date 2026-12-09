@@ -1,3 +1,7 @@
+---
+pdf: false
+---
+
 # Com sabem que hi havia vida fa 3.500 milions d’anys?
 
 *Els estromatòlits i les empremtes de la primera biosfera.*
